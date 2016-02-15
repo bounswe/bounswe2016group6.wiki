@@ -13,8 +13,8 @@
 
 ## What was done before meeting
 
+* Each team member shared his/her Github username in Piazza and introduced himself/herself to other team members.
 * Whatsapp group has been created to communicate efficiently.
-* Research topics were distributed.
 
 ## What was done at meeting
 
@@ -29,6 +29,6 @@
 * **Ahmet Zorer**: Create _Google Drive_ for file sharing between group members.
 * **Esra Alınca, Muaz Ekici**: Gathering information about Git and sharing with team members.
 * **Eşref Özdemir, Utku Alhan**: General structure of our Wiki page.
-* Every team member: Git versioning system.
+* **Every team member**: Git versioning system.
 
 _(Deadline is Wednesday 13:00 for all tasks.)_
