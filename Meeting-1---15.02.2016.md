@@ -12,10 +12,10 @@
 
 ## What will be done after meeting
 
-* Erhan Çağırıcı, Ali Can Erkılıç: Learn more about **slack** work distribution tool.
-* Ahmet Zorer: Create **Google Drive** for file sharing between group members.
-* Esra Alınca, Muaz Ekici: Gathering information about Git and sharing with team members.
-* Eşref Özdemir, Utku Alhan: General structure of our Wiki page.
+* **Erhan Çağırıcı, Ali Can Erkılıç**: Learn more about _slack_ work distribution tool.
+* **Ahmet Zorer**: Create _Google Drive_ for file sharing between group members.
+* **Esra Alınca, Muaz Ekici**: Gathering information about Git and sharing with team members.
+* **Eşref Özdemir, Utku Alhan**: General structure of our Wiki page.
 * Every team member: Git versioning system.
 
 _(Deadline is Wednesday 13:00 for all tasks.)_
