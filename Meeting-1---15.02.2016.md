@@ -18,4 +18,4 @@
 * Eşref Özdemir, Utku Alhan: General structure of our Wiki page.
 * Every team member: Git versioning system.
 
-__(Deadline is Wednesday 13:00 for all tasks.)__
+_(Deadline is Wednesday 13:00 for all tasks.)_
