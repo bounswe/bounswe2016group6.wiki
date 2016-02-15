@@ -1,0 +1,12 @@
+Hello ,I am Muaz Ekici
+
+As of Feb 2016, I'm a 5th semester Computer Engineering student at Bogazici University.
+
+##### Programming Languages
+*Java  
+*Cpp
+
+##### Contact Information
+e-mail: muaz.ekici@gmail.com
+
+
