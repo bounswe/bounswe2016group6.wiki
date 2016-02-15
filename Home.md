@@ -11,7 +11,3 @@ Meetings here
 # Members
 
 Members 
-
-# Deneme
-
-DEneme
