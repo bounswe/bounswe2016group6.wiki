@@ -10,10 +10,12 @@
 * We added some issue labels.
 * Next meeting date was decided as at least one time in a week.
 
-## What will be done after meeting (Deadline is Wednesday 13:00 for all tasks.)
+## What will be done after meeting
 
 * Erhan Çağırıcı, Ali Can Erkılıç: Learn more about **slack** work distribution tool.
-* Ahmet Zorer: Create Google Drive for file sharing between group members.
+* Ahmet Zorer: Create **Google Drive** for file sharing between group members.
 * Esra Alınca, Muaz Ekici: Gathering information about Git and sharing with team members.
 * Eşref Özdemir, Utku Alhan: General structure of our Wiki page.
 * Every team member: Git versioning system.
+
+**(Deadline is Wednesday 13:00 for all tasks.)**
