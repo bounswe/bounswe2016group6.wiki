@@ -1,3 +1,13 @@
+## Attendies
+
+* Utku Alhan
+* Esra Alınca
+* Muaz Ekici
+* Ali Can Erkılıç
+* Erhan Çağırıcı
+* Ahmet Zorer
+* Eşref Özdemir
+
 ## What was done before meeting
 
 * Whatsapp group has been created to communicate efficiently.
