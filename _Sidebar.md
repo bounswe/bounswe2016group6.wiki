@@ -6,3 +6,4 @@
 * [Ahmet Zorer] (https://github.com/bounswe/bounswe2016group6/wiki/Ahmet-Zorer)  
 * [Eşref Özdemir] (https://github.com/bounswe/bounswe2016group6/wiki/E%C5%9Fref-%C3%96zdemir)  
 * [Muaz Ekici] (https://github.com/bounswe/bounswe2016group6/wiki/Muaz-Ekici)  
+* [Esra Alınca] (https://github.com/bounswe/bounswe2016group6/wiki/Esra-Alınca)  
