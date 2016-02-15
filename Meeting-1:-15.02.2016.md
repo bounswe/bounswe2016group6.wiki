@@ -1,3 +1,6 @@
+**Location**: Bogazici University Library - Study  
+**Date**: Mon Feb 15 2016 @ 18:30
+
 ## Attendies
 
 * Utku Alhan
