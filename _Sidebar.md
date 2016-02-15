@@ -1,6 +1,6 @@
 # Home
 # Meetings  
-* [Meeting 1 - 15.02.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-1)  
+* [Meeting 1 - 15.02.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-1---15.02.2016)  
 
 # Members
 * [Ahmet Zorer] (https://github.com/bounswe/bounswe2016group6/wiki/Ahmet-Zorer)  
