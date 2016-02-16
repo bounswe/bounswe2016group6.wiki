@@ -16,7 +16,11 @@ You can find issue related information such as how and when to use each issue la
 * [Work in Progress](#work_in_progress)
 
 ###### <a name="bug"></a>Bug
+When there is a bug in any part of the project be it in the source code, documentation, wiki, etc.
+
 ###### <a name="discussion"></a>Discussion
+When there is a need to discuss any part of the project such as design of the project. Discussion should also be used when you think some part of the project should change and want to ask the opinion of others.
+
 ###### <a name="duplicate"></a>Duplicate
 ###### <a name="enhancement"></a>Enhancement
 ###### <a name="help_wanted"></a>Help Wanted
