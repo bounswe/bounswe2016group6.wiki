@@ -1,6 +1,6 @@
 # Home
 # Tutorials  
-* [Issues: How To Use](https://github.com/bounswe/bounswe2016group6/wiki/Issues:-How-To-Use)
+* [Issues: How To Use](https://github.com/bounswe/bounswe2016group6/wiki/Issues:-How-To-Use)  
 # Meetings  
 * [Meeting 1 - 15.02.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-1:-15.02.2016)  
 
