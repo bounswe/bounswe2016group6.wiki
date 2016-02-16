@@ -1,4 +1,5 @@
 ### Home
+* [Introduction](https://github.com/bounswe/bounswe2016group6/wiki#introduction)
 
 ### Tutorials  
 * [Issues: How To Use](https://github.com/bounswe/bounswe2016group6/wiki/Issues:-How-To-Use)  
