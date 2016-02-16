@@ -1,13 +1,13 @@
-# Home
+### Home
 
-# Tutorials  
+### Tutorials  
 * [Issues: How To Use](https://github.com/bounswe/bounswe2016group6/wiki/Issues:-How-To-Use)  
 * [Git: General Information](https://github.com/bounswe/bounswe2016group6/wiki/Git:-General-Information)  
 
-# Meetings  
+### Meetings  
 * [Meeting 1 - 15.02.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-1:-15.02.2016)  
 
-# Members
+### Members
 * [Ahmet Zorer] (https://github.com/bounswe/bounswe2016group6/wiki/Ahmet-Zorer)  
 * [Eşref Özdemir] (https://github.com/bounswe/bounswe2016group6/wiki/E%C5%9Fref-%C3%96zdemir)  
 * [Muaz Ekici] (https://github.com/bounswe/bounswe2016group6/wiki/Muaz-Ekici)  
