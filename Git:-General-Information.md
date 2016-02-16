@@ -2,7 +2,7 @@
 #### Contents
 * [The “Git” in GitHub](#the-git-in-github)
 * [The “Hub” in GitHub](#the-hub-in-github)
-* [GitHub isn’t just for developers](#what_label)
+* [GitHub isn’t just for developers](#github-isnt-just-for-developers)
 
 ###The “Git” in GitHub
 
