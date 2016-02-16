@@ -1,7 +1,24 @@
 #### Announcement About the Issue System
 In this tutorial, you can find issue related information such as how and when to use each issue label. Current issue labels address general problems such as bugs, feature requests, etc. Since our projects is currently at its inception phase, our issue system is subject to change. As time passes and the general structure of our project gets clearer, the issue system will evolve to fit the needs and will address more project specific problems.
 
-#### List of Issue Labels
+#### Contents
+* [What is an Issue](#what_issue)
+* [Who Can Create an Issue](#who_issue)
+* [What Are Issue Labels](#what_label)
+* [List of Issue Labels](#list)
+
+#### <a name="what_issue"></a>What is an Issue
+Think of issue as a message related to the project that can be seen by anybody contributing or watching the project or simply inspecting the issues related to the project. Using issues are a great way to communicate about the problems, feature requests, design problems or improvements.
+
+#### <a name="who_issue"></a>Who Can Create an Issue
+Any github user can create an issue for a public repository. Because our project is a public one, if you have any kind of problem, idea, or anything really, feel free to create an issue.
+
+#### <a name="what_label"></a>What Are Issue Labels
+Issue labels are a way to categorize the issues. For a big project, there might be hundreds or even thousands of issues open at any time. If we don't have any way of categorizing them, this is not very helpful. Then comes the labels to the rescue! Issues can be labeled according to which category they belong to and this way, we can more easily reach to ones we are more interested in.
+
+Labels also have a secondary task which is to grab the attention to more important problems than the less important ones. As you will find examples below, there are specific labels, such as **priority-high**, that should get more attention than others. A good way to achieve this is to colorize the labels according to their importance so that more important issues grab more attention. You can find the colorings of our labels [here](https://github.com/bounswe/bounswe2016group6/labels)
+
+#### <a name="list"></a>List of Issue Labels
 * [Bug](#bug)
 * [Discussion](#discussion)
 * [Duplicate](#duplicate)
