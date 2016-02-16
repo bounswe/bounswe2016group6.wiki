@@ -1,7 +1,7 @@
 
 #### Contents
-* [The “Git” in GitHub](#The_“Git” in GitHub)
-* [The “Hub” in GitHub](#who_issue)
+* [The “Git” in GitHub](#the-git-in-github)
+* [The “Hub” in GitHub](#the-hub-in-github)
 * [GitHub isn’t just for developers](#what_label)
 
 ###The “Git” in GitHub
