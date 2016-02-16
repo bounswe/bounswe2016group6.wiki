@@ -3,27 +3,27 @@ You can find issue related information such as how and when to use each issue la
 
 #### List of Issue Labels
 * [Bug](#bug)
-* Discussion
-* Duplicate
-* Enhancement
-* Help Wanted
-* Invalid
-* Priority-High
-* Priority-Low
-* Question
-* Request
-* Wontfix
-* Work in Progress
+* [Discussion](#discussion)
+* [Duplicate](#duplicate)
+* [Enhancement](#enhancement)
+* [Help Wanted](#help_wanted)
+* [Invalid](#invalid)
+* [Priority-High](#priority_high)
+* [Priority-Low](#priority_low)
+* [Question](#question)
+* [Request](#request)
+* [Wontfix](#wontfix)
+* [Work in Progress](#work_in_progress)
 
 ###### <a name="bug"></a>Bug
 ###### <a name="discussion"></a>Discussion
-###### <a name="head1234"></a>Duplicate
-###### <a name="head1234"></a>Enhancement
-###### <a name="head1234"></a>Help Wanted
-###### <a name="head1234"></a>Invalid
-###### Priority-High
-###### Priority-Low
-###### Question
-###### Request
-###### Wontfix
-###### Work in Progress
+###### <a name="duplicate"></a>Duplicate
+###### <a name="enhancement"></a>Enhancement
+###### <a name="help_wanted"></a>Help Wanted
+###### <a name="invalid"></a>Invalid
+###### <a name="priority_high"></a>Priority-High
+###### <a name="priority_low"></a>Priority-Low
+###### <a name="question"></a>Question
+###### <a name="request"></a>Request
+###### <a name="wontfix"></a>Wontfix
+###### <a name="work_in_progress"></a>Work in Progress
