@@ -31,23 +31,25 @@ It is a platform used for the collection of user stories focusing on the ideas o
     * Decides which items will be chosen in the backlog.
 
 2. Scrum Master 
-			§ Project manager checks if the project is progressing smoothly.
-			§ Decides on who is working on what.
+    * Project manager checks if the project is progressing smoothly.
+    * Decides on who is working on what.
+
 3. Developer
 4. Tester
 5. Customer
 6. Executives
 
 #### Release planning
-		○ Choose some of the backlog that will be implemented which called as release backlog.
-		○ Prioritize them and estimate the amount of the work that will be needed for each of them.
-		○ Estimate work in hours.
-		○ Put estimated hours in buckets like 2, 4 or 8 hours.
-		○ For large amounts of backlogs,  we may use days or months representations.
-		○ And then we can estimate the total amount of time that will be spent on the project.
-		○ Put those backlog items into sprints.
-		○ At the end of each sprint, we have actually a milestone which means the product is ready to be shipped.
-		○ Another important point is deadline because in the case of possible latency, we should be able to take an action on the system.
-		○ This is possible with using burndown chart to estimate the necessary speed for finishing the project just in time.
-		○ One can also use daily scrum meetings to make sure everything is on time.
-		○ At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective 
+
+* Choose some of the backlog that will be implemented which called as release backlog.
+* Prioritize them and estimate the amount of the work that will be needed for each of them.
+* Estimate work in hours.
+* Put estimated hours in buckets like 2, 4 or 8 hours.
+* For large amounts of backlogs,  we may use days or months representations.
+* And then we can estimate the total amount of time that will be spent on the project.
+* Put those backlog items into sprints.
+* At the end of each sprint, we have actually a milestone which means the product is ready to be shipped.
+* Another important point is deadline because in the case of possible latency, we should be able to take an action on the system.
+* This is possible with using burndown chart to estimate the necessary speed for finishing the project just in time.
+* One can also use daily scrum meetings to make sure everything is on time.
+* At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective 
