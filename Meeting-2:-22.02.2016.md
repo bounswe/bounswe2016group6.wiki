@@ -46,13 +46,12 @@ Furkan Erdem for posting the related link to the Piazza course page!
 * Everybody shared their notes and ideas about the videos with each other.
 * We compared traditional and agile software development methodologies.
 * We've started working on the documentation about agile software development. The document can be found [here][agile].
-
-scrum hakkind detayli bilgi competitirlara bak
-industri de hangi uruler kullaniliyor
+* Confirmed last meeting's tasks were completed.
 
 ## What will be done after meeting
 
-* **All team members**: Update the documentation about HW2 videos.
+* **All team members**: Update the documentation about HW2 videos.  
+Research detailed info about Scrum and competing alternatives in the software development industry.
 * **Eşref Özdemir**: Software development, requirements
 * **Utku Alhan**: Software development, lifecycles 
 * **Ali Can Erkılıç**: Software development, teamwork
