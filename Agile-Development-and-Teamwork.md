@@ -20,7 +20,7 @@ Scrum itself is a simple framework for effective team collaboration on complex s
 
 _From <https://www.scrum.org/Resources/What-is-Scrum>_
 
-### THE PERSPECTIVE OF OUR TEAM ON SCRUM
+### OUR PERSPECTIVE ON SCRUM
 
 #### The Backlog System
 It is a platform used for the collection of user stories focusing on the ideas of the customers, developers and executives.  
