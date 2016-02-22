@@ -10,22 +10,23 @@
 ## Five Dysfunctions Of a Team
 
 ## Scrum: A new perspective on agile development
-### WHAT IS SCRUM
+### WHAT IS SCRUM?
   
-Scrum is a management and control process that cuts through complexity to focus on building software that meets
+"Scrum is a management and control process that cuts through complexity to focus on building software that meets
 business needs. Management and teams are able to get their hands around the requirements and technologies, never let go,
 and deliver working software, incrementally and empirically. 
 
 Scrum itself is a simple framework for effective team collaboration on complex software projects."
 
-From <https://www.scrum.org/Resources/What-is-Scrum>
+_From <https://www.scrum.org/Resources/What-is-Scrum>_
 
 ### THE PERSPECTIVE OF OUR TEAM ON SCRUM
 
 #### The Backlog System
 It is a platform used for the collection of user stories focusing on the ideas of the customers, developers and executives.  
 	
-####The Roles of People Using Scrum
+#### The Roles of People Using Scrum
+
 1. Product Owner
     * Represents the users and customers of the product.
     * Decides which items will be chosen in the backlog.
@@ -53,3 +54,16 @@ It is a platform used for the collection of user stories focusing on the ideas o
 * This is possible with using burndown chart to estimate the necessary speed for finishing the project just in time.
 * One can also use daily scrum meetings to make sure everything is on time.
 * At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective 
+
+### CONCLUSION
+
+According to our research, there are actually two methodologies regarding project development: Traditional and Agile
+
+In traditional methodology, one only can interfere in process after a case is completed; that's why it is difficult deal with a problem on time.
+
+On the other hand, i.e. in an agile methodology, in the case of a problem or a release, it is not needed to return back of the beginning of the process.
+
+Since scrum uses agile methodology, many companies especially the ones building large amounts of software projects prefer to use this system.
+One can act as a vendor of the Scrum and set tasks to the all members of the project, therefore distribution of tasks can be done in an efficient manner.
+
+When we take all the aspects of the Scrum into consideration, we decided to use it in our current software project.
