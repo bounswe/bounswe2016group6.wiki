@@ -47,14 +47,20 @@ Furkan Erdem for posting the related link to the Piazza course page!
 * We compared traditional and agile software development methodologies.
 * We've started working on the documentation about agile software development. The document can be found [here][agile].
 
+scrum hakkind detayli bilgi competitirlara bak
+industri de hangi uruler kullaniliyor
+
 ## What will be done after meeting
 
-* **Erhan Çağırıcı, Ali Can Erkılıç**: Learn more about _slack_ work distribution tool.
-* **Ahmet Zorer**: Create _Google Drive_ for file sharing between group members.
-* **Esra Alınca, Muaz Ekici**: Gathering information about Git and sharing with team members.
-* **Eşref Özdemir, Utku Alhan**: General structure of our Wiki page.
-* **Every team member**: Git versioning system.
-
+* **All team members**: Update the documentation about HW2 videos.
+* **Eşref Özdemir**: Software development, requirements
+* **Utku Alhan**: Software development, lifecycles 
+* **Ali Can Erkılıç**: Software development, teamwork
+* **Erhan Çağırıcı**: Software development, good and bad practices
+* **Muaz Ekici**: Software development, communication
+* **Esra Alınca**: The puzzle of motivation, video review
+* **Ahmet Zorer**: Toyota Production System, video review
+(All team members are encouraged to contribute to each other's topics)  
 _(Deadline is Wednesday 13:00 for all tasks.)_
 
 [contribution]: https://help.github.com/articles/helping-people-contribute-to-your-project/
