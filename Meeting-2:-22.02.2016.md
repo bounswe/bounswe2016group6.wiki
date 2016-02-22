@@ -19,6 +19,8 @@ Furkan Erdem for posting the related link to the Piazza course page!
   * **ISSUE_TEMPLATE.md** file
   * **PULL_REQUEST_TEMPLATE.md** file  
 
+---
+
 **Location**: Bogazici University Library - Study  
 **Date**: Mon Feb 22 2016 @ 19:00
 
