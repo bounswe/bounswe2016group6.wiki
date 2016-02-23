@@ -1,4 +1,6 @@
-In this tutorial like documentation, you can find our research results and comments regarding some software engineering issues. Additionally, we have some summaries and comments on some resources (mostly video) about software engineering and team management.
+In this tutorial like documentation, you can find our research results and comments regarding some software engineering issues. Additionally, we have some summaries and comments on some resources (mostly video) about software engineering and team management.  
+
+_You can reach any page you want from links listed below._
 
 #### Contents
 * **Issues Regarding Software Development**
