@@ -1,4 +1,9 @@
   ![alt text](http://www.zenexmachina.com/assets/themes/zxm/images/page-artefacts/scrum-process-01.png "Head")  
+####Contents
+* [_What is Scrum?_](#scrum_what)
+* [_Our Perspective on Scrum_](#scrum_perspective)
+* [_Conclusion_](#scrum_conclusion)  
+
 The video resource giving a short and fast introduction on Scrum can be found [here](https://www.youtube.com/watch?v=XU0llRltyFM).
 ##### <a name="scrum_what"></a>What is Scrum?
   
