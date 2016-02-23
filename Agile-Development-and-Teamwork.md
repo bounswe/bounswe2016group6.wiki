@@ -148,7 +148,9 @@ According to the book Putting Agile Teamwork to the Test, to improve teamwork, w
 * Redundancy
 * Learning
 * Autonomy
+
 ---
+
 ### <a name="issue_communication"></a>Communication
 Communication is the act of transmitting information between individuals. The need to communicate effectively pervades software development, operations, and support. Developers and end users must communicate with one another. Developers and operations staff must communicate. Developers and management must communicate. And so on.
 
