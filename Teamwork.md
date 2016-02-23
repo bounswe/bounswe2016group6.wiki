@@ -5,7 +5,7 @@
 Teamwork is the process of working collaboratively with a group of people in order to achieve a goal. Like the great Ken Blanchard said "None of us is as smart as all of us." In order to understand teamwork, we should look into the concept of a team.
 
 ####What is a team?
-A team is a small group of people with complimentary skills who are committed to a common purpose and goals and approach for which they hold themselves and each other accountable. Here are shared aspects of the team members:
+A team is a small group of people with complimentary skills who are committed to a common purpose and goals and approach for which they hold themselves and each other accountable. Here are some important aspects of the team members in order to maximize teamwork:
 
 ##### Complimentary Skills
 
@@ -23,6 +23,9 @@ The members of a real team must also make a commitment to a common approach. Wha
 
 The members of the team must also share a sense of mutual accountability. In other words, they must hold themselves and each other answerable for meeting the team's goals. All of them must know what they are responsible for both individually and as a team.
 
+##### Established Roles
+
+The importance of establishing roles often comes to the surface as the project goes further. Every team member can have a different approach on a subject. It is important to clarify the roles of each team member within the team while not dismissing other member's ideas. 
 
 ####Phases of the team
 During the development of the project, teams often go through some phases. In 1965 Bruce Tuckman developed a model of phases to describe how the members of small groups(like ours) tend to act as the team develops. These phases are: forming, storming, norming and performing.
@@ -38,3 +41,8 @@ In this phase, team members start offering ideas and suggestions, sometimes usin
 
 ##### Performing
 This phase is the ideal phase for a team. They work hard and play hard together, using humor to help ease tensions. Team members anticipate problems, changes in direction and each other's moves. The focus of the team is on accomplishing their goals and not on blaming each other.
+
+
+####Acknowledgments
+[5 Essential Aspects of Productive Teams](http://www.bschool.com/blog/2009/5-essential-aspects-of-productive-teams/)
+[Understanding the Stages of Team Formation](https://www.mindtools.com/pages/article/newLDR_86.htm)
