@@ -134,10 +134,10 @@ Communication is the act of transmitting information between individuals. The ne
 
 In this article I explore the issues surrounding communication, and in particular focus on how to become more agile in your documentation efforts. For many people modeling and documentation go hand in hand, a concept that I argue is questionable at best, and therefore is a topic that needs to be addressed. This article is organized into the following sections:
 
-* How do we communicate?  
-* Factors effecting communication  
-* Communication and Agile Modeling  
-* Effective communication  
+* [How do we communicate?](#how-do-we-communicate)  
+* [Factors effecting communication](#factors-effecting-communication)  
+* [Communication and Agile Modeling](#communication-and-agile-modeling) 
+* [Effective communication](#effective-communucation) 
 
 ####How Do We Communicate?
 
