@@ -39,5 +39,4 @@ Research detailed info about Scrum and competing alternatives in the software de
 (All team members are encouraged to contribute to each other's topics)  
 _(Deadline is Wednesday 13:00 for all tasks.)_
 
-[contribution]: https://help.github.com/articles/helping-people-contribute-to-your-project/
-[here]: https://github.com/bounswe/bounswe2016group6/wiki/Agile-Development-and-Teamwork
+[agile]: https://github.com/bounswe/bounswe2016group6/wiki/Agile-Development-and-Teamwork
