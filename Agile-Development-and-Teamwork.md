@@ -133,21 +133,42 @@ After all these information on software requirements and how to gather them, I h
 ### <a name="issue_teamwork"></a>Teamwork
 
 ####What is teamwork?
-Teamwork is the process of working collaboratively with a group of people in order to achieve a goal. Teamwork is a very important thing for any business because it is often necessary for colleagues to work well together. 
+Teamwork is the process of working collaboratively with a group of people in order to achieve a goal. Like the great Ken Blanchard said "None of us is as smart as all of us."
 
-Whether or not a group is effective depends, to some extent, on the nature of the project and the organization doing the work. If an organization is in an unstable state with constant reorganizations and job insecurity, it will be very difficult for team members to focus on software development. However apart from project and organizational issues, there are other factors that affects team working:
-The people in the group
-The group organization
-Technical and managerial communications
+####What is a team?
+A team is a small group of people with complimentary skills who are committed to a common purpose and goals and approach for which they hold themselves and each other accountable. Here are shared aspects of the team members:
 
-####How to improve teamwork?
-According to the book Putting Agile Teamwork to the Test, to improve teamwork, we need a way to diagnose the status of teams and a means of tracing and engaging with change processes. For this purpose the author suggests an instrument which is based on 5 dimensions:
+##### Complimentary Skills
 
-* Shared Leadership
-* Team Orientation
-* Redundancy
-* Learning
-* Autonomy
+Complimentary skills are important for a team. Necessary skills include: technical, problem-solving, decision-making and interpersonal skills. Technical skills are needed to provide the expertise to meet the goals of the team. The other skills are necessary for the team to work effectively together.
+
+##### Commitment
+
+High performance teams must make a strong commitment to a common purpose and goals. A common, meaningful purpose sets the tone and aspirations of the team. The team's purpose must then be translated into specific, measurable goals, often called milestones. The milestones help to focus the team and make it more productive. Meeting milestones also gives the team small victories that are crucial to its commitment and morale. This combination of purpose and goals is important for the success of the team.
+
+##### Common Approach
+
+The members of a real team must also make a commitment to a common approach. What are the standards of behavior? How will the team go about its tasks? Who will perform which task? How will schedules be assigned and how are decisions made? These are the nuts-and-bolts issues that need to be agreed upon by all members of the team.
+
+##### Accountability
+
+The members of the team must also share a sense of mutual accountability. In other words, they must hold themselves and each other answerable for meeting the team's goals. All of them must know what they are responsible for both individually and as a team.
+
+
+
+During the development of the project, teams often go through some phases. In 1965 Bruce Tuckman developed a model of phases to describe how the members of small groups(like ours) tend to act as the team develops. These phases are: forming, storming, norming and performing.
+
+##### Forming
+This phase occurs when a team first comes together, or when membership changes. Sometimes this phase is called the "honeymoon" period because everyone is so nice to each other. Team members are usually cautious and polite with each other, while exploring their new circumstances. A good way to expedite this phase is to have "icebreaker" activities that allow team members to understand each member's capabilities and motivations.
+
+##### Storming
+During this phase, team members begin challenging and disagreeing with one another. They often jockey for position and use their expertise as weapons. Teams can get stuck in this phase and then fail. They key to moving quickly through this phase is explicitly defining the roles and responsibilities of each team member.
+
+##### Norming
+In this phase, team members start offering ideas and suggestions, sometimes using humor to get their points across. They reveal their preferences for performing tasks. Standards of behavior and team processes are defined. By defining team processes, one can move on to performing.
+
+##### Performing
+This phase is the ideal phase for a team. They work hard and play hard together, using humor to help ease tensions. Team members anticipate problems, changes in direction and each other's moves. The focus of the team is on accomplishing their goals and not on blaming each other.
 
 ---
 
