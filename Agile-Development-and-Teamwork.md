@@ -132,6 +132,22 @@ After all these information on software requirements and how to gather them, I h
 ---
 ### <a name="issue_teamwork"></a>Teamwork
 
+####What is teamwork?
+Teamwork is the process of working collaboratively with a group of people in order to achieve a goal. Teamwork is a very important thing for any business because it is often necessary for colleagues to work well together. 
+
+Whether or not a group is effective depends, to some extent, on the nature of the project and the organization doing the work. If an organization is in an unstable state with constant reorganizations and job insecurity, it will be very difficult for team members to focus on software development. However apart from project and organizational issues, there are other factors that affects team working:
+The people in the group
+The group organization
+Technical and managerial communications
+
+####How to improve teamwork?
+According to the book Putting Agile Teamwork to the Test, to improve teamwork, we need a way to diagnose the status of teams and a means of tracing and engaging with change processes. For this purpose the author suggests an instrument which is based on 5 dimensions:
+
+* Shared Leadership
+* Team Orientation
+* Redundancy
+* Learning
+* Autonomy
 ---
 ### <a name="issue_communication"></a>Communication
 Communication is the act of transmitting information between individuals. The need to communicate effectively pervades software development, operations, and support. Developers and end users must communicate with one another. Developers and operations staff must communicate. Developers and management must communicate. And so on.
