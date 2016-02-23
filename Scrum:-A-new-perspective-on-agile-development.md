@@ -31,8 +31,11 @@ It is a platform used for the collection of user stories focusing on the ideas o
     * Decides on who is working on what.
 
 3. Developer
+
 4. Tester
+
 5. Customer
+
 6. Executives
 
 ###### Release Planning
