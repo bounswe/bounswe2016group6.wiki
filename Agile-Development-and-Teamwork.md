@@ -382,10 +382,29 @@ According to the above scenario the experiment is conducted and results are some
 Glucksberg has also conducted a modified version of this experiment in which the box in the candle problem is not filled. In this case, the results are as anticipated: **Group 2 solved the problem much faster than Group 1 on average**.
 
 ###### Conclusions Drawn From These Experiment Results
-main conclusions here
+* Conventional reward-punish mechanism do not work as expected in all cases. The main reason for this phenomenon is that using a reward-punish mechanism to incentivize people narrows down their focus and keeps them focused on a very small subset of things they should do.
+* Narrowing down our focus may be beneficial if the task we are trying to accomplish involves only mechanical skills and not much creativity.
+* However, narrowing down our focus is not always the necessary thing we need to accomplish a task. When the work to be done requires some creativity, we need a much wider focus so that we can see solutions of many different kinds, see the big picture and make the necessary connections between different parts of the problem in order to solve it.
+* Since most, maybe nearly all, of engineering tasks require some level of creativity, using a reward-punishment mechanism to incentivize engineers do their jobs better may not be a good idea.
+* Although the above results are scientifically well-established, business generally ignores them and goes down the traditional approach of reward-punishment mechanism. This is the main problem Dan Pink is trying to adhere and propose a solution.
 
 ###### Dan Pink's Solution to the Problem
-proposed solutions here
+Dan Pink proposes the fundamental concepts of a possible operating system to incentivize people on tasks requiring creativity. The three fundamentals are:
+* **Autonomy**: "Urge to direct our own lives"
+* **Mastery**: "Desire to get better and better at particular tasks"
+* **Purpose**: "Yearning to work in the service of something greater than ourselves"  
+all described in his own words.
+
+Although he admits that his proposal may seem utopic, he suggests the following example as the proof of his proposed operating system working:
+  
+| Wikipedia                                 | Encarta                           |
+| ----------------------------------------- | --------------------------------- |
+| Community driven                          | Traditional management approach   |
+| Non-profit                                | Hire professional and pay them    |
+| Do it for fun                             | Get paid for the effort           |
+| Intrinsic motivation                      | Extrinsic motivation              |
+| The most well-known encyclopedia on Earth | Heard its name for the first time |
+
 
 ##### Acknowledgments
 [Functional fixedness on Wikipedia](https://en.wikipedia.org/wiki/Functional_fixedness)  
