@@ -160,6 +160,7 @@ Overall, the above is what a classic lifecycle looks like. As with any system th
 ##### Acknowledgements
 
 [An easy-to-read explanation of lifecycle parts](https://airbrake.io/blog/insight/what-is-system-development-life-cycle)
+
 [A slightly technical site on SDLC and different methodologies](http://www.tutorialspoint.com/sdlc/sdlc_overview.htm)
 
 
