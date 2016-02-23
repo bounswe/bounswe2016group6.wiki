@@ -44,6 +44,8 @@ Even just one member of the team has a trouble, he/she hurts the entire team.
 
 All team members should not forget that face-to-face communication is also critical for building trust and a sense of community. So make time to get out there and talk with team members in person.
 
+---
+
 ### <a name="scrum"></a>Scrum: A new perspective on agile development
 The video resource giving a short and fast introduction on Scrum can be found [here](https://www.youtube.com/watch?v=XU0llRltyFM).
 ##### <a name="scrum_what"></a>What is Scrum?
@@ -104,5 +106,7 @@ Since scrum uses an agile methodology, many companies especially the ones buildi
 One can act as a vendor of the Scrum and set tasks to the all members of the project, therefore distribution of tasks can be done in an efficient manner.
 
 When we take all the aspects of the Scrum into consideration, we decided to use it in our current software project.
+
+---
 
 ### <a name="puzzle_motivation"></a>The Puzzle of Motivation
