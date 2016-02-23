@@ -117,13 +117,25 @@ After all these information on software requirements and how to gather them, I h
 
 ---
 ### <a name="issue_lifecycles"></a>Lifecycles
-The term **lifecycle** (also known as **SDLC** - "Software Development Life Cycle")  in software engineering refers to the entire process of what happens to a software system from its conception and onward. This process is composed of several parts: planning, analysis, design, implementation, and maintenance. The exact composition of these parts differs from one development methodology to the next, but the main idea is that this process is a _cycle_, so what happens in one step always affects the other steps eventually.
+The term **lifecycle** (also known as **SDLC** - "Software Development Life Cycle")  in software engineering refers to the entire process of what happens to a software system from its conception and onward. This process is composed of several parts: planning, analysis, design, implementation, testing, and maintenance. The exact composition of these parts differs from one development methodology to the next, but the main idea is that this process is a _cycle_, so what happens in one step always affects the other steps eventually.
 
 Let us now take a closer look at what a conventional SDLC looks like:
 
 #### Planning
 
-This is the most vital step regarding the whole SDLC. In this step, project members first _define_ what they are trying to solve - the objective. Then, they 
+This is the most vital step regarding the whole SDLC. In this step, the problem, the objectives, and the resources at the team's disposal are defined. Different solutions to the given problem are considered. At the end of this phase, it should be clear whether a new system should be developed, or a current system should be improved (remember, this is a _cycle_, so it is entirely possible that we are reconsidering a readily functional system).
+
+#### Analysis
+
+In this step, project members define _what_ they are trying to solve - the objectives and [requirements](#issue_requirements). Furthermore, project senior members gather information from customers, conduct a market survey and meet with domain experts to conduct an overall feasibility study - i.e. if the task as hand is practical to accomplish given the current situation. When the analysis phase is complete, members and customers should have a clear, shared vision of what the product will look like in its final state.
+
+#### Design
+
+This step is the _how_ step. After all, knowing _what_ must be done does not necessarily mean that one knows _how_ one can best do it. This is where the hardware and software people come together and design the elements of the system: the components, the modules, the interfaces, and the architecture specifying how these different parts will interact with one another. By the end of this step, a **DDS** (Design Document Specification), agreed on by the chief stakeholders, should be at the ready. A good DDS is very detailed and leaves no questions as to how a certain part of the system will look like even for the most nitty-gritty of people.
+
+#### Implementation & Deployment
+
+This is the part where the code is actually written, and hardware is tuned, if necessary. If the design process was well thought-out and a good DDS came out, this part should be overcome with relative ease. Then the product is deployed, that is, made [alive](https://www.rivaliq.com/blog/wp-content/uploads/2015/03/its-alive-content.jpg) and ready to work on the customer's platform. When this step is done and over with, a customer is able to use the product, possibly after a certain time of training and orientation.
 
 ### <a name="issue_good_bad_practices"></a>Good and bad practices
 
