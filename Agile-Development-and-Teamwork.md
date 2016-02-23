@@ -13,6 +13,7 @@ In this tutorial like documentation, you can find our research results and comme
   * [Scrum: A new perspective on agile development](#scrum)  
     * [_What is Scrum?_](#scrum_what)
     * [_Our Perspective on Scrum_](#scrum_perspective)
+    * [_Comparison with Traditional Project Management_](#scrum_compare_traditional)
     * [_Conclusion_](#scrum_conclusion)
   * [The Puzzle of Motivation](#puzzle_motivation)  
 
@@ -241,18 +242,16 @@ It is a platform used for the collection of user stories focusing on the ideas o
 * Another important point is deadline because in the case of possible latency, we should be able to take an action on the system.
 * This is possible with using burndown chart to estimate the necessary speed for finishing the project just in time.
 * One can also use daily scrum meetings to make sure everything is on time.
-* At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective. 
-
-##### Comparison with Traditional Project Management
+* At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective.
 
 
 ##### <a name="scrum_conclusion"></a>Conclusion
 
 As a result of our debate, there are actually two methodologies regarding project development: Traditional and Agile.
 
-In traditional methodology, one only can interfere in process after a case is completed; that's why it is difficult deal with a problem on time.
-
-On the other hand, i.e. in an agile methodology, in the case of a problem or a release, it is not needed to return back of the beginning of the process.
+In traditional methodology, one only can interfere in process after a case is completed; that's why it is difficult deal with a problem on time. On the other hand, i.e. in an agile methodology, in the case of a problem or a release, it is not needed to return back of the beginning of the process. For a detailed comparison of scrum and the traditional project management, check out these links:  
+* [Scrum vs Traditional](https://qastation.wordpress.com/2010/09/02/how-scrum-methodology-is-different-from-the-traditional-methodology/)  
+* [Scrum vs Traditional - Table comparison](http://www.scrumstudy.com/scrum-vs-traditional-PM.asp)
 
 Since scrum uses an agile methodology, many companies especially the ones building large amounts of software projects prefer to use this system.
 
