@@ -35,7 +35,7 @@ Research detailed info about Scrum and competing alternatives in the software de
 * **Erhan Çağırıcı**: Software development, good and bad practices
 * **Muaz Ekici**: Software development, communication
 * **Esra Alınca**: The puzzle of motivation, video review
-* **Ahmet Zorer**: Toyota Production System, video review
+* **Ahmet Zorer**: Toyota Production System, video review  
 (All team members are encouraged to contribute to each other's topics)  
 _(Deadline is Wednesday 13:00 for all tasks.)_
 
