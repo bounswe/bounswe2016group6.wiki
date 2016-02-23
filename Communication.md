@@ -1,4 +1,6 @@
 
+![alt text](http://mobidev.biz/upload/blog/blog_660xauto_228_tips-on-building-good-communication-in-software-outsourcing.jpg "Head")  
+
 Communication is the act of transmitting information between individuals. The need to communicate effectively pervades software development, operations, and support. Developers and end users must communicate with one another. Developers and operations staff must communicate. Developers and management must communicate. And so on.
 
 In this article I explore the issues surrounding communication, and in particular focus on how to become more agile in your documentation efforts. For many people modeling and documentation go hand in hand, a concept that I argue is questionable at best, and therefore is a topic that needs to be addressed. This article is organized into the following sections:
