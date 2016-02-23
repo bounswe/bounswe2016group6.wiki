@@ -1,15 +1,34 @@
-# Issues Regarding Software Development
-## Requirements
-## Teamwork
-## Communication
-## Lifecycles
-## Good and bad practices
+In this tutorial like documentation, you can find our research results and comments regarding some software engineering issues. Additionally, we have some summaries and comments on some resources (mostly video) about software engineering and team management.
 
-# Resources Regarding Software Development
+#### Contents
+* [**Issues Regarding Software Development**](#issue_sofware)  
+  * [Requirements](#issue_requirements)  
+  * [Teamwork](#issue_teamwork)  
+  * [Communication](#issue_communication)  
+  * [Lifecycles](#issue_lifecycles)  
+  * [Good and bad practices](#issue_good_bad_practices)  
+* [**Resources Regarding Software Development**](#resource_software)  
+  * [Five Dysfunctions of a Team](#five_dysfunctions)  
+    * [_The Role of the Leader_](#scrum_what)
+  * [Scrum: A new perspective on agile development](#scrum)  
+    * [_What is Scrum?_](#scrum_what)
+    * [_Our Perspective on Scrum_](#scrum_perspective)
+    * [_Conclusion_](#scrum_conclusion)
+  * [The Puzzle of Motivation](#puzzle_motivation)  
 
-## Five Dysfunctions Of a Team
+## <a name="issue_software"></a>Issues Regarding Software Development
+### <a name="issue_requirements"></a>Requirements
+### <a name="issue_teamwork"></a>Teamwork
+### <a name="issue_communication"></a>Communication
+### <a name="issue_lifecycles"></a>Lifecycles
+### <a name="issue_good_bad_practises"></a>Good and bad practices
 
-### The Role of the Leader
+## <a name="resource_software"></a>Resources Regarding Software Development
+
+### <a name="five_dysfunctions"></a>Five Dysfunctions Of a Team
+The talk "Five Dysfunctions of a Team" by Patrick Lencioni can be found [here](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10).
+
+##### The Role of the Leader
 
 According to speaker, leaders are people who run teams.
 
@@ -25,8 +44,9 @@ Even just one member of the team has a trouble, he/she hurts the entire team.
 
 All team members should not forget that face-to-face communication is also critical for building trust and a sense of community. So make time to get out there and talk with team members in person.
 
-## Scrum: A new perspective on agile development
-### WHAT IS SCRUM?
+### <a name="scrum"></a>Scrum: A new perspective on agile development
+The video resource giving a short and fast introduction on Scrum can be found [here](https://www.youtube.com/watch?v=XU0llRltyFM).
+##### WHAT IS SCRUM?
   
 "Scrum is a management and control process that cuts through complexity to focus on building software that meets
 business needs. Management and teams are able to get their hands around the requirements and technologies, never let go,
@@ -36,12 +56,12 @@ Scrum itself is a simple framework for effective team collaboration on complex s
 
 _From <https://www.scrum.org/Resources/What-is-Scrum>_
 
-### OUR PERSPECTIVE ON SCRUM
+##### OUR PERSPECTIVE ON SCRUM
 
-#### The Backlog System
+###### The Backlog System
 It is a platform used for the collection of user stories focusing on the ideas of the customers, developers and executives.  
 	
-#### The Roles of People Using Scrum
+###### The Roles of People Using Scrum
 
 1. Product Owner
     * Represents users and customers of the product.
@@ -56,7 +76,7 @@ It is a platform used for the collection of user stories focusing on the ideas o
 5. Customer
 6. Executives
 
-#### Release Planning
+###### Release Planning
 
 * Choose some of the backlog that will be implemented which called as release backlog.
 * Prioritize them and estimate the amount of the work that will be needed for each of them.
@@ -71,7 +91,7 @@ It is a platform used for the collection of user stories focusing on the ideas o
 * One can also use daily scrum meetings to make sure everything is on time.
 * At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective. 
 
-### CONCLUSION
+##### CONCLUSION
 
 As a result of our debate, there are actually two methodologies regarding project development: Traditional and Agile.
 
@@ -84,3 +104,5 @@ Since scrum uses an agile methodology, many companies especially the ones buildi
 One can act as a vendor of the Scrum and set tasks to the all members of the project, therefore distribution of tasks can be done in an efficient manner.
 
 When we take all the aspects of the Scrum into consideration, we decided to use it in our current software project.
+
+### <a name="puzzle_motivation"></a>The Puzzle of Motivation
