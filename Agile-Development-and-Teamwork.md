@@ -243,6 +243,9 @@ It is a platform used for the collection of user stories focusing on the ideas o
 * One can also use daily scrum meetings to make sure everything is on time.
 * At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective. 
 
+##### Comparison with Traditional Project Management
+
+
 ##### <a name="scrum_conclusion"></a>Conclusion
 
 As a result of our debate, there are actually two methodologies regarding project development: Traditional and Agile.
