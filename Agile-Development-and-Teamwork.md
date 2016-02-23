@@ -16,6 +16,7 @@ In this tutorial like documentation, you can find our research results and comme
     * [_Conclusion_](#scrum_conclusion)
   * [The Puzzle of Motivation](#puzzle_motivation)  
 
+---
 ## <a name="issue_software"></a>Issues Regarding Software Development
 In this subsection, we discuss some of the fundamental concepts about software engineering.
 ### <a name="issue_requirements"></a>Requirements
