@@ -149,11 +149,13 @@ This part of the lifecycle is there to make ensure that the product stays alive.
 
 Overall, the above is what a classic lifecycle looks like. As with any system though, this model has evolved and changed throughout time, in order to spend less time, money, or effort; or better adapt to customers' needs. The basic steps are always there (perchance under different guises) - what changes is the topology, i.e. which steps affect which ones in what order. Below are some methodologies and their different approaches to the lifecycle.
 
-#### Waterfall Lifecycle
+#### Example Lifecycle Models
 
-#### Iterative Lifecycle
+##### Waterfall Lifecycle
 
-#### Agile Lifecycle
+##### Iterative Lifecycle
+
+##### Agile Lifecycle
 
 ##### Acknowledgements
 
