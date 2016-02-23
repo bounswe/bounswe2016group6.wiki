@@ -298,4 +298,4 @@ proposed solutions here
 ##### Acknowledgments
 [Functional fixedness on Wikipedia](https://en.wikipedia.org/wiki/Functional_fixedness)  
 [Candle Problem on Wikipedia][candle]  
-[candle]: (https://en.wikipedia.org/wiki/Candle_problem)
+[candle]: https://en.wikipedia.org/wiki/Candle_problem
