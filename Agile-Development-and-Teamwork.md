@@ -160,7 +160,7 @@ Cockburn contends that the most effective communication is person-to-person, fac
 
 The Ambysoft 2008 Agile Principles and Practices survey, amongst many issues, explored the concepts captured in Figure 1. Two of the questions explored the effectiveness of communication strategies between developers within an agile software development team and between team members and stakeholders. The results are summarized in Table 1, with answers rated on a range of -5 (very ineffective) to +5 (very effective), aligning fairly well with what Figure 1 predicts. It is interesting to note that overview documentation was perceived as being reasonably effective although detailed documentation was not. Also, online chat was thought to be effective between developers but not with stakeholders, likely a reflection of cultural differences and experiences between the two communities. 
 
-Table 1. Effectiveness of communication strategies on agile development teams. 
+**Table 1. Effectiveness of communication strategies on agile development teams.** 
 
 | Communication Strategy | Within Team | With Stakeholders |
 | ---------------------- |:-----------:| -----------------:|
