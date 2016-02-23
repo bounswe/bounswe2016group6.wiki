@@ -137,6 +137,10 @@ This step is the _how_ step. After all, knowing _what_ must be done does not nec
 
 This is the part where the code is actually written, and hardware is tuned, if necessary. If the design process was well thought-out and a good DDS came out, this part should be overcome with relative ease. Then the product is deployed, that is, made [alive](https://www.rivaliq.com/blog/wp-content/uploads/2015/03/its-alive-content.jpg) and ready to work on the customer's platform. When this step is done and over with, a customer is able to use the product, possibly after a certain time of training and orientation.
 
+#### Testing
+
+In this part of the lifecycle, the product is subjected to different inputs and its outputs are analyzed. Is the system working correctly? Is it fulfilling expectations? Did it actually meet the requirements it was supposed to meet? These questions are answered either by customers, a specialized testing team, or automated testing tools.
+
 ### <a name="issue_good_bad_practices"></a>Good and bad practices
 
 ## <a name="resource_software"></a>Resources Regarding Software Development
