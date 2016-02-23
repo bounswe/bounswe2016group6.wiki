@@ -9,7 +9,7 @@ In this tutorial like documentation, you can find our research results and comme
   * [Good and bad practices](#issue_good_bad_practices)  
 * [**Resources Regarding Software Development**](#resource_software)  
   * [Five Dysfunctions of a Team](#five_dysfunctions)  
-    * [_The Role of the Leader_](#scrum_what)
+    * [_The Role of the Leader_](#role_leader)
   * [Scrum: A new perspective on agile development](#scrum)  
     * [_What is Scrum?_](#scrum_what)
     * [_Our Perspective on Scrum_](#scrum_perspective)
@@ -28,7 +28,7 @@ In this tutorial like documentation, you can find our research results and comme
 ### <a name="five_dysfunctions"></a>Five Dysfunctions Of a Team
 The talk "Five Dysfunctions of a Team" by Patrick Lencioni can be found [here](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10).
 
-##### The Role of the Leader
+##### <a name="role_leader"></a>The Role of the Leader
 
 According to speaker, leaders are people who run teams.
 
@@ -46,7 +46,7 @@ All team members should not forget that face-to-face communication is also criti
 
 ### <a name="scrum"></a>Scrum: A new perspective on agile development
 The video resource giving a short and fast introduction on Scrum can be found [here](https://www.youtube.com/watch?v=XU0llRltyFM).
-##### WHAT IS SCRUM?
+##### <a name="scrum_what"></a>What is Scrum?
   
 "Scrum is a management and control process that cuts through complexity to focus on building software that meets
 business needs. Management and teams are able to get their hands around the requirements and technologies, never let go,
@@ -56,7 +56,7 @@ Scrum itself is a simple framework for effective team collaboration on complex s
 
 _From <https://www.scrum.org/Resources/What-is-Scrum>_
 
-##### OUR PERSPECTIVE ON SCRUM
+##### <a name="scrum_perspective"></a>Our Perspective on Scrum
 
 ###### The Backlog System
 It is a platform used for the collection of user stories focusing on the ideas of the customers, developers and executives.  
@@ -91,7 +91,7 @@ It is a platform used for the collection of user stories focusing on the ideas o
 * One can also use daily scrum meetings to make sure everything is on time.
 * At the end of each sprint, one can look behind and improve the project which is called as sprint retrospective. 
 
-##### CONCLUSION
+##### <a name="scrum_conclusion"></a>Conclusion
 
 As a result of our debate, there are actually two methodologies regarding project development: Traditional and Agile.
 
