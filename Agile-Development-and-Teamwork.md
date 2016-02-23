@@ -17,10 +17,26 @@ In this tutorial like documentation, you can find our research results and comme
   * [The Puzzle of Motivation](#puzzle_motivation)  
 
 ## <a name="issue_software"></a>Issues Regarding Software Development
+In this subsection, we discuss some of the fundamental concepts about software engineering.
 ### <a name="issue_requirements"></a>Requirements
+Suppose we are part of a software team and have a brilliant idea. We want to write the code, build the project
+and get it done. However, although having a brilliant idea about what to build is the first and maybe one of the
+most important steps in software development, we should not get ahead of ourselves. Having a rough idea of what
+to build generally doesn't translate itself into code immediately. In this case, we need some kind of a
+specification of what we will be building. This is the part where software requirements come into play.
+
+Here is the formal definition of software requirements taken from the related [Wikipedia page](
+
+---
 ### <a name="issue_teamwork"></a>Teamwork
+
+---
 ### <a name="issue_communication"></a>Communication
+
+---
 ### <a name="issue_lifecycles"></a>Lifecycles
+
+---
 ### <a name="issue_good_bad_practices"></a>Good and bad practices
 
 ## <a name="resource_software"></a>Resources Regarding Software Development
