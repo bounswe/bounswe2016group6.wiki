@@ -155,6 +155,12 @@ Overall, the above is what a classic lifecycle looks like. As with any system th
 
 #### Agile Lifecycle
 
+##### Acknowledgements
+
+[An easy-to-read explanation of lifecycle parts](https://airbrake.io/blog/insight/what-is-system-development-life-cycle)
+[A slightly technical site on SDLC and different methodologies](http://www.tutorialspoint.com/sdlc/sdlc_overview.htm)
+
+
 ### <a name="issue_good_bad_practices"></a>Good and bad practices
 
 ## <a name="resource_software"></a>Resources Regarding Software Development
