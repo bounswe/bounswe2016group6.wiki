@@ -212,6 +212,12 @@ Another important success factor is your ability to pick the right mode of commu
 
 Finally, you need a positive view of documentation. Documentation can either be good or bad, therefore you should strive to stick with the good and avoid the bad. Documentation can come in many forms, including both paper and video recordings, as you saw in Figure 1. The point is that you shouldn't forget that documentation can often be versatile and perhaps not even very painful to create. Agile Modeling's fundamental message regarding documentation is that you should write it only when it's your best choice and only when it adds the best possible value to your project.
 
+####Source
+* [www.agilemodeling.com](http://www.agilemodeling.com/essays/communication.htm)
+
+####Further Reading
+There are many other documents about it but I prefer a topic to read and I think it is very important to read.
+* [10 Reasons Development Teams Don’t Communicate](http://blog.smartbear.com/management/10-reasons-development-teams-dont-communicate/)
 
 
 ---
