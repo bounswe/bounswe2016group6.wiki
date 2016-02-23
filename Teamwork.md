@@ -44,5 +44,5 @@ This phase is the ideal phase for a team. They work hard and play hard together,
 
 
 ####Acknowledgments
-[5 Essential Aspects of Productive Teams](http://www.bschool.com/blog/2009/5-essential-aspects-of-productive-teams/)
-[Understanding the Stages of Team Formation](https://www.mindtools.com/pages/article/newLDR_86.htm)
+* [5 Essential Aspects of Productive Teams](http://www.bschool.com/blog/2009/5-essential-aspects-of-productive-teams/)
+* [Understanding the Stages of Team Formation](https://www.mindtools.com/pages/article/newLDR_86.htm)
