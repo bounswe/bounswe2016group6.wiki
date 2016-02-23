@@ -21,7 +21,7 @@ In this tutorial like documentation, you can find our research results and comme
 ### <a name="issue_teamwork"></a>Teamwork
 ### <a name="issue_communication"></a>Communication
 ### <a name="issue_lifecycles"></a>Lifecycles
-### <a name="issue_good_bad_practises"></a>Good and bad practices
+### <a name="issue_good_bad_practices"></a>Good and bad practices
 
 ## <a name="resource_software"></a>Resources Regarding Software Development
 
