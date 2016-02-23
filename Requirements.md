@@ -1,4 +1,4 @@
-### <a name="issue_requirements"></a>Requirements
+
 Suppose we are part of a software team and have a brilliant idea. We want to write the code, build the project
 and get it done. However, although having a brilliant idea about what to build is the first and maybe one of the
 most important steps in software development, we should not get ahead of ourselves. Having a rough idea of what
