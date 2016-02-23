@@ -14,7 +14,7 @@ In this tutorial like documentation, you can find our research results and comme
     * [_What is Scrum?_](#scrum_what)
     * [_Our Perspective on Scrum_](#scrum_perspective)
     * [_Conclusion_](#scrum_conclusion)
-  * [The Puzzle of Motivation](#puzzle_motivation)  
+  * [The Puzzle of Motivation](#puzzle_motivation)
 
 
 ## <a name="issue_software"></a>Issues Regarding Software Development
