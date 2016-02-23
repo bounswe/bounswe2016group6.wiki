@@ -13,7 +13,6 @@ In this tutorial like documentation, you can find our research results and comme
   * [Scrum: A new perspective on agile development](#scrum)  
     * [_What is Scrum?_](#scrum_what)
     * [_Our Perspective on Scrum_](#scrum_perspective)
-    * [_Comparison with Traditional Project Management_](#scrum_compare_traditional)
     * [_Conclusion_](#scrum_conclusion)
   * [The Puzzle of Motivation](#puzzle_motivation)  
 
@@ -262,3 +261,41 @@ When we take all the aspects of the Scrum into consideration, we decided to use 
 ---
 
 ### <a name="puzzle_motivation"></a>The Puzzle of Motivation
+The talk "The Puzzle of Motivation" by Dan Pink can be found [here](https://www.youtube.com/watch?v=rrkrvAUbU9Y).
+
+##### Introduction
+The Puzzle of Motivation is a talk that discusses the ways of incentivizing people whose work involves some kind of creativity. The talker Dan Pink proves his points on motivations that drive people through experiment results and at the end, he suggests a new way of motivating employees so that they work better.
+
+##### Experiments on Incentives
+The experiments that Dan Pink shows are related to the functional fixedness which is a state of the mind that fixes the person to a single outcome and limits his/her creativity.
+
+###### [The Candle Problem][candle]
+Candle problem is a problem that doesn't have an immediate and obvious answer. Dan Pink uses the results of an experiment conducted by Sam Glucksberg using the candle problem to demonstrate that incentives don't work as anticipated.
+
+###### [Experiment by Sam Glucksberg](https://en.wikipedia.org/wiki/Candle_problem#Glucksberg)
+Experiment by Glucksberg is the real part where incentives play a big role. Here is a summary of the experiment:
+* We have the previous candle problem.
+* This time, we have two groups of people. Call them Group 1 and Group 2.
+* Group 1 is told that:
+  * Experiment is being conducted to measure the average time it takes for a person to solve the problem.
+  * There is no competition.
+  * There is no rewards of any kind given to the participants.
+* Group 2 is told that:
+  * We are going to measure everyone's time.
+  * Whoever is in top 25%, we will give them 5$.
+  * Whoever has the best time, we will give him/her 20$.
+
+According to the above scenario the experiment is conducted and results are somewhat surprising: **The people in Group 2 has solved the problem in three and a half minutes more time than the people in Group 1 on average**.
+
+Glucksberg has also conducted a modified version of this experiment in which the box in the candle problem is not filled. In this case, the results are as anticipated: **Group 2 solved the problem much faster than Group 1 on average**.
+
+###### Conclusions Drawn From These Experiment Results
+main conclusions here
+
+###### Dan Pink's Solution to the Problem
+proposed solutions here
+
+##### Acknowledgments
+[Functional fixedness on Wikipedia](https://en.wikipedia.org/wiki/Functional_fixedness)  
+[Candle Problem on Wikipedia][candle]  
+[candle]: (https://en.wikipedia.org/wiki/Candle_problem)
