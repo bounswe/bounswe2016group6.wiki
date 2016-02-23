@@ -2,20 +2,16 @@ In this tutorial like documentation, you can find our research results and comme
 
 #### Contents
 * [**Issues Regarding Software Development**](#issue_sofware)  
-  * [Requirements](#issue_requirements)  
-  * [Teamwork](#issue_teamwork)  
-  * [Communication](#issue_communication)  
-  * [Lifecycles](#issue_lifecycles)  
-  * [Good and bad practices](#issue_good_bad_practices)  
+  * [Requirements](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)  
+  * [Teamwork](https://github.com/bounswe/bounswe2016group6/wiki/Teamwork)  
+  * [Communication](https://github.com/bounswe/bounswe2016group6/wiki/Communication)  
+  * [Lifecycles](https://github.com/bounswe/bounswe2016group6/wiki/Lifecycles)  
+  * [Good and Bad Practices](https://github.com/bounswe/bounswe2016group6/wiki/Good-and-Bad-Practices)  
 * [**Resources Regarding Software Development**](#resource_software)  
-  * [Five Dysfunctions of a Team](#five_dysfunctions)  
-    * [_The Role of the Leader_](#role_leader)
-  * [Scrum: A new perspective on agile development](#scrum)  
-    * [_What is Scrum?_](#scrum_what)
-    * [_Our Perspective on Scrum_](#scrum_perspective)
-    * [_Conclusion_](#scrum_conclusion)
-  * [The Puzzle of Motivation](#puzzle_motivation)
-  * [Toyota Production System - 5S Just, Just in Time, Kaisen](#toyota_production_system)
+  * [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group6/wiki/Five-Dysfunctions-Of-a-Team)  
+  * [Scrum: A new perspective on agile development](https://github.com/bounswe/bounswe2016group6/wiki/Scrum:-A-new-perspective-on-agile-development)  
+  * [The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group6/wiki/The-Puzzle-of-Motivation)
+  * [Toyota Production System - 5S Just, Just in Time, Kaisen](https://github.com/bounswe/bounswe2016group6/wiki/Toyota-Production-System---5S-Just,-Just-in-Time,-Kaisen)
 
 
 ## <a name="issue_software"></a>Issues Regarding Software Development
