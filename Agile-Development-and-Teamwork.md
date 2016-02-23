@@ -133,7 +133,7 @@ After all these information on software requirements and how to gather them, I h
 ### <a name="issue_teamwork"></a>Teamwork
 
 ####What is teamwork?
-Teamwork is the process of working collaboratively with a group of people in order to achieve a goal. Like the great Ken Blanchard said "None of us is as smart as all of us."
+Teamwork is the process of working collaboratively with a group of people in order to achieve a goal. Like the great Ken Blanchard said "None of us is as smart as all of us." In order to understand teamwork, we should look into the concept of a team.
 
 ####What is a team?
 A team is a small group of people with complimentary skills who are committed to a common purpose and goals and approach for which they hold themselves and each other accountable. Here are shared aspects of the team members:
@@ -155,7 +155,7 @@ The members of a real team must also make a commitment to a common approach. Wha
 The members of the team must also share a sense of mutual accountability. In other words, they must hold themselves and each other answerable for meeting the team's goals. All of them must know what they are responsible for both individually and as a team.
 
 
-
+####Phases of the team
 During the development of the project, teams often go through some phases. In 1965 Bruce Tuckman developed a model of phases to describe how the members of small groups(like ours) tend to act as the team develops. These phases are: forming, storming, norming and performing.
 
 ##### Forming
