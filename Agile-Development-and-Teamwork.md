@@ -117,6 +117,10 @@ After all these information on software requirements and how to gather them, I h
 
 ---
 ### <a name="issue_lifecycles"></a>Lifecycles
+The term *lifecycle* (also known as *SDLC* - "Software Development Life Cycle")  in software engineering refers to the entire process of what happens to a software system from its conception and onward. This process is composed of several parts: planning, analysis, design, implementation, and maintenance. The exact composition of these parts differs from one development methodology to the next, but the main idea is that this process is a _cycle_, so what happens in one step always affects the other steps eventually.
+
+Let us now take a closer look at what a general SDLC looks like:
+
 
 ---
 ### <a name="issue_good_bad_practices"></a>Good and bad practices
