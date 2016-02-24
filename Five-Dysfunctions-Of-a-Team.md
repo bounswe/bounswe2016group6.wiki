@@ -13,6 +13,6 @@ One of the Five Dysfunctions Of a Team mentioned in the video is "Absence of TRU
 
 In order to create an environment of trust, each people in a team must be able to say "Sorry", "I was wrong", "I made a mistake", "I need your help", "I admire you", etc.
 
-Even if just one member of the team has a trouble, he/she hurts the entire team. 
+Even if just one member of the team has trouble, he/she hurts the entire team. 
 
 All team members should remember that face-to-face communication is also critical for building trust and a sense of community. So make time to get out there and talk with team members in person.
