@@ -13,6 +13,7 @@
 ### Meetings    
 * [Meeting 1 - 15.02.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-1:-15.02.2016)  
 * [Meeting 2 - 22.02.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-2:-22.02.2016)  
+* [Meeting 3 - 04.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-3:-04.03.2016)  
 
 ---  
 
