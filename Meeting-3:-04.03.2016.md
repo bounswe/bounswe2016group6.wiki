@@ -28,3 +28,12 @@
 * We've arranged a new meeting for two days later in which we will finalize our user story, theme and personas.
 
 ## What will be done after meeting
+* **Esra Alınca, Utku Alhan, Erhan Cagirici**: Domain analysis
+* **Ali Can Erkilic, Muaz Ekici**: Persona
+* **Azmi Ozgen, Ahmet Zorer**: Theme
+* **Esref Ozdemir**: Acceptance criteria preparation
+* **Every group member**: Addition of new user stories to Google Drive document
+
+_Every group member is encouraged to contribute to the works of other_
+
+All tasks will be completed until the next meeting.
