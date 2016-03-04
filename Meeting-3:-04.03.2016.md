@@ -16,7 +16,7 @@
 ## What was done before meeting
 * We've read the project description and gained a general idea about the project.
 * We've learned about the general terms about the project requirements such as user stories, themes, personas, etc.
-* We've prepared 3-5 user stories per group member.
+* We've prepared some user stories per group member.
 
 ## What was done at the meeting
 * We've read the project description again and discussed the features in detail.
