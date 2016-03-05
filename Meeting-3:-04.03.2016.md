@@ -1,4 +1,4 @@
-**Location**: Bogazici University Library - Study  
+**Location**: Bogazici University South Campus - Study  
 **Date**: Fri Mar 4 2016 @ 19:00
 
 ## Attendies
@@ -25,12 +25,12 @@
 * We've discussed about the user stories, themes and personas about our project.
 * According to the discussion we've written some new user stories.
 * We've made some research about the potential competitors.
-* We've arranged a new meeting for two days later in which we will finalize our user story, theme and personas.
+* We've arranged a new meeting for 07/03/2016, Monday at 7.00 pm in which we will finalize our user story, theme and personas.
 
 ## What will be done after meeting
-* **Esra Alınca, Utku Alhan, Erhan Cagirici**: Domain analysis
+* **Esra Alınca, Utku Alhan, Erhan Cagirici**: Domain Analysis
 * **Ali Can Erkilic, Muaz Ekici**: Persona
-* **Azmi Ozgen, Ahmet Zorer**: Theme
+* **Azmi Ozgen, Ahmet Zorer**: Theme/Features
 * **Esref Ozdemir**: Acceptance criteria preparation
 * **Every group member**: Addition of new user stories to Google Drive document
 
