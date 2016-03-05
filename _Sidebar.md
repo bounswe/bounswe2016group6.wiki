@@ -18,10 +18,10 @@
 ---  
 
 ### User Stories and Requirements
-* [Themes/Features] (https://github.com/bounswe/bounswe2016group6/wiki/themes)  
-* [Personas] (https://github.com/bounswe/bounswe2016group6/wiki/personas)  
-* [User Stories] (https://github.com/bounswe/bounswe2016group6/wiki/user-stories)  
-* [Domain Analysis] (https://github.com/bounswe/bounswe2016group6/wiki/domain-analysis)  
+* [Themes/Features] (https://github.com/bounswe/bounswe2016group6/wiki/Themes)  
+* [Personas] (https://github.com/bounswe/bounswe2016group6/wiki/Personas)  
+* [User Stories] (https://github.com/bounswe/bounswe2016group6/wiki/User-Stories)  
+* [Domain Analysis] (https://github.com/bounswe/bounswe2016group6/wiki/Domain-Analysis)  
 
 ---  
 
