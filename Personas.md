@@ -47,7 +47,7 @@
 | Persona 5 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|![alt text](http://i.imgur.com/IXhwAnc.jpg "Persona 1" height="150" width="120") Alpay Ozalan |
+|![alt text](http://i.imgur.com/IXhwAnc.jpg height="150" width="120") Alpay Ozalan |
 | **Details** | 
 |42 years old. He is a retired football player who played for the Turkish National Team . He likes to read books. After his retirement, he took interest in body building.|
 | **Goal** | 
@@ -58,7 +58,7 @@
 | Persona 6 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|![alt text](http://i.imgur.com/cMPG1Dk.jpg "Persona 6" height="150" width="120") Ayse Bickin |
+|![alt text](http://i.imgur.com/cMPG1Dk.jpg height="150" width="120") Ayse Bickin |
 | **Details** | 
 |26 years old. She is newly wed. She graduated from law department of Istanbul University. She is currently unemployed. She is enthusiastic for food. She likes to both eat them and make them.|
 | **Goal** | 
@@ -69,7 +69,7 @@
 | Persona 7 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|![alt text](http://i.imgur.com/IXhwAnc.jpg "Persona 1" height="150" width="120")  |
+|![alt text](http://i.imgur.com/qomue6s.jpg height="150" width="120")  |
 | **Details** | 
 |23 years old. He is graduated from Mimar Sinan. He plays guitar since he was 13 years old. He has a band named 'Sari' and every friday they took stage at AYI Pub.|
 | **Goal** | 
@@ -80,7 +80,7 @@
 | Persona 8 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|![alt text](http://i.imgur.com/i5NrWK6.jpg "Persona 8" height="150" width="120") Cansu Akin |
+|![alt text](http://i.imgur.com/i5NrWK6.jpg height="150" width="120") Cansu Akin |
 | **Details** | 
 |36 years old. She works at TEMA, a civil organization company. She likes to do outdoor sports. She has climbed the Everest Peak 2 times.|
 | **Goal** | 
