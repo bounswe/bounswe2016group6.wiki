@@ -4,7 +4,7 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/4v1y3DC.jpg" height="150" width="120"> Veli Atar |
 | **Details** | 
-|22 years old  C.S student. Loves to learn new technologies . Plays chess and he is galatasaray fun.|
+|22 years old  C.S student. Loves to learn new technologies . Plays chess and he is a galatasaray fan.|
 | **Goal** | 
 |Wants to learn new programming languages and test himself with short quizes.      |    
 
