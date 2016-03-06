@@ -4,7 +4,7 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/4v1y3DC.jpg" height="150" width="120"> Veli Atar |
 | **Details** | 
-|22 years old  C.S student. Lovest to learn new technologies . Plays chess and he is galatasaray fun.|
+|22 years old  C.S student. Loves to learn new technologies . Plays chess and he is galatasaray fun.|
 | **Goal** | 
 |Wants to learn new programming languages and test himself with short quizes.      |    
 
@@ -14,7 +14,7 @@
 | Persona 2 | 
 | ---------------------- |
 | **Picture & Name**  | 
-| <img src="http://i.imgur.com/IqEpIqO.jpg" height="150" width="120"> sdasdasd |
+| <img src="http://i.imgur.com/IqEpIqO.jpg" height="150" width="120"> Asena Erkin |
 | **Details** | 
 |27 years old . Spends time with her dog. interested in new trends and writes her views on fashion to her blog.|
 | **Goal** | 
@@ -25,7 +25,7 @@
 | Persona 3 | 
 | ---------------------- |
 | **Picture & Name**  | 
-| <img src="http://i.imgur.com/pYZCuJQ.jpg" height="150" width="120"> sdasdasd |
+| <img src="http://i.imgur.com/pYZCuJQ.jpg" height="150" width="120"> Merve Karapınar |
 | **Details** | 
 |35 years old . Works at Ankara Ataturk High School .Teachs science. Loves to spend time with children. In his spare time ,he likes to do salsa.|
 | **Goal** | 
@@ -36,7 +36,7 @@
 | Persona 4 | 
 | ---------------------- |
 | **Picture & Name**  | 
-| <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_neTlvyartLbHiJ3iWWbRB75qBBQQLpyKWZuYQVlvpPEZaqt0" height="150" width="120"> sdasdasd |
+| <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_neTlvyartLbHiJ3iWWbRB75qBBQQLpyKWZuYQVlvpPEZaqt0" height="150" width="120"> Hülya Mursal |
 | **Details** | 
 |42 years old. She is working at Coca-cola company as Marmara region sales chief . She has two children and likes to go to the vacations with them and likes to do yoga.|
 | **Goal** | 
@@ -47,7 +47,7 @@
 | Persona 5 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|<img src="http://i.imgur.com/IXhwAnc.jpg" height="150" width="120"> Alpay Ozalan |
+|<img src="http://i.imgur.com/IXhwAnc.jpg" height="150" width="120"> Alpay Özalan |
 | **Details** | 
 |42 years old. He is a retired football player who played for the Turkish National Team . He likes to read books. After his retirement, he took interest in body building.|
 | **Goal** | 
@@ -58,7 +58,7 @@
 | Persona 6 | 
 | ---------------------- |
 | **Picture & Name**  | 
-| <img src="http://i.imgur.com/cMPG1Dk.jpg" height="150" width="120"> Ayse Bickin |
+| <img src="http://i.imgur.com/cMPG1Dk.jpg" height="150" width="120"> Ayse Bıçkın |
 | **Details** | 
 |26 years old. She is newly wed. She graduated from law department of Istanbul University. She is currently unemployed. She is enthusiastic for food. She likes to both eat them and make them.|
 | **Goal** | 
@@ -69,7 +69,7 @@
 | Persona 7 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|<img src="http://i.imgur.com/qomue6s.jpg" height="150" width="120">  |
+|<img src="http://i.imgur.com/qomue6s.jpg" height="150" width="120"> Emre Kaya  |
 | **Details** | 
 |23 years old. He is graduated from Mimar Sinan. He plays guitar since he was 13 years old. He has a band named 'Sari' and every friday they took stage at AYI Pub.|
 | **Goal** | 
@@ -80,7 +80,7 @@
 | Persona 8 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|<img src="http://i.imgur.com/i5NrWK6.jpg" height="150" width="120"> Cansu Akin |
+|<img src="http://i.imgur.com/i5NrWK6.jpg" height="150" width="120"> Cansu Akın |
 | **Details** | 
 |36 years old. She works at TEMA, a civil organization company. She likes to do outdoor sports. She has climbed the Everest Peak 2 times.|
 | **Goal** | 
