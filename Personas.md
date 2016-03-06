@@ -47,7 +47,7 @@
 | Persona 5 | 
 | ---------------------- |
 | **Picture & Name**  | 
-|![alt text](http://i.imgur.com/IXhwAnc.jpg height="150" width="120") Alpay Ozalan |
+|<img src="http://i.imgur.com/IXhwAnc.jpg" height="150" width="120"> Alpay Ozalan |
 | **Details** | 
 |42 years old. He is a retired football player who played for the Turkish National Team . He likes to read books. After his retirement, he took interest in body building.|
 | **Goal** | 
