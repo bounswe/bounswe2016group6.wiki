@@ -29,7 +29,7 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/pYZCuJQ.jpg" height="150" width="120"> Merve Karapınar |
 | **Details** | 
-|35 years old . Works at Ankara Ataturk High School .Teachs science. Loves to spend time with children. In his spare time ,he likes to do salsa.|
+|35 years old . Works at Ankara Ataturk High School .Teachs science. Loves to spend time with children. In his spare time ,she likes to do salsa.|
 | **Goal** | 
 |Wants to make quizes and take feedback of them with graphical analysis.     |
 
