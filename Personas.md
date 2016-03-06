@@ -1,4 +1,4 @@
-[Here is how we did this page.](https://github.com/bounswe/bounswe2016group6/wiki/Making-the-Personas)
+
 
 
 | Persona 1 | 
@@ -89,7 +89,7 @@
 |Wants to make people aware of jungle fires and take donations for the TEMA company via the website.|
 
 
-
+[Here is how we did this page.](https://github.com/bounswe/bounswe2016group6/wiki/Making-the-Personas)
 
 
 
