@@ -1,3 +1,5 @@
+<img src="http://lrtcdn.linkresearchtools.com/wp-content/uploads/2015/11/Impactana-power-up.png" height="578" width="888">
+
 # 1. General knowledge about the domain
 
 This project involves creating a learning space for learners and teachers by enabling teachers to create material that exposes students to concepts and further exploration.
