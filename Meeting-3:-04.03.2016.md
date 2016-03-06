@@ -28,10 +28,10 @@
 * We've arranged a new meeting for 07/03/2016, Monday at 7.00 pm in which we will finalize our user story, theme and personas.
 
 ## What will be done after meeting
-* **Esra Alınca, Utku Alhan, Erhan Cagirici**: Domain Analysis
-* **Ali Can Erkilic, Muaz Ekici**: Persona
-* **Azmi Ozgen, Ahmet Zorer**: Theme/Features
-* **Esref Ozdemir**: Acceptance criteria preparation
+* **Esra Alınca, Utku Alhan, Erhan Çağırıcı**: Domain Analysis
+* **Ali Can Erkılıç, Muaz Ekici**: Persona
+* **Azmi Özgen, Ahmet Zorer**: Theme/Features
+* **Eşref Özdemir**: Acceptance criteria preparation
 * **Every group member**: Addition of new user stories to Google Drive document
 
 _Every group member is encouraged to contribute to the works of other_
