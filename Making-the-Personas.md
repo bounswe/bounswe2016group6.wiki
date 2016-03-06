@@ -6,5 +6,5 @@ We met at South campus at 20:00.
 * Did a brainstorm to come up with different personas.
 * Merged our new personas and the personas we found as a group at our last meeting.
 * Designed an id format on paper for personas and implemented it in Github wiki page. 
-* We put our photos using imgur.
+* We put our photos using imgur. [Here is our imgur album](http://imgur.com/a/FKiP4)
 
