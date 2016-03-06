@@ -4,6 +4,9 @@ Welcome to the wiki page of CMPE352 Spring 2016 course project at Bogazici Unive
 _**You can reach the associated page of each member or the list of meetings from sidebar on the right.**_
 
 # **An Exploratory Learning Platform**
+
+<img src="http://theleadershipprogram.com/wp-content/uploads/2015/04/puzzle.jpg" height="578" width="888">  
+
 ## Overview
 
 This project involves creating a learning space for learners and teachers. It focuses on the basic principles of material with a query based approach. It aims to be an engaging platform that motivates critical thinking and understanding the relations among concepts.
