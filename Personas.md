@@ -6,9 +6,9 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/4v1y3DC.jpg" height="150" width="120"> Veli Atar |
 | **Details** | 
-|22 years old  C.S student. Loves to learn new technologies . Plays chess and he is a galatasaray fan.|
+|22 years old Computer Science student. Loves to learn new technologies. Plays chess and he is a Galatasaray fan.|
 | **Goal** | 
-|Wants to learn new programming languages and test himself with short quizes.      |    
+|Wants to learn new programming languages and test himself with short quizzes.|    
 
 ---  
   
@@ -18,7 +18,7 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/IqEpIqO.jpg" height="150" width="120"> Asena Erkin |
 | **Details** | 
-|27 years old . Spends time with her dog. interested in new trends and writes her views on fashion to her blog.|
+|27 years old. Spends time with her dog. Interested in new trends and writes her views on fashion to her blog.|
 | **Goal** | 
 |Wants to share new trends with people and share her page on website in the social media.     |
 
@@ -29,7 +29,7 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/pYZCuJQ.jpg" height="150" width="120"> Merve Karapınar |
 | **Details** | 
-|35 years old . Works at Ankara Ataturk High School .Teachs science. Loves to spend time with children. In his spare time ,she likes to do salsa.|
+|35 years old. Works at Ankara Ataturk High School. Teaches science. Loves to spend time with children. In her spare time, she likes to do salsa.|
 | **Goal** | 
 |Wants to make quizes and take feedback of them with graphical analysis.     |
 
@@ -40,9 +40,9 @@
 | **Picture & Name**  | 
 | <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_neTlvyartLbHiJ3iWWbRB75qBBQQLpyKWZuYQVlvpPEZaqt0" height="150" width="120"> Hülya Mursal |
 | **Details** | 
-|42 years old. She is working at Coca-cola company as Marmara region sales chief . She has two children and likes to go to the vacations with them and likes to do yoga.|
+|42 years old. She is working at Coca-cola company as Marmara region sales chief. She has two children and likes to go to the vacations with them and likes to do yoga.|
 | **Goal** | 
-|Wants to promote company's new products and make surveys about these products.     |
+|Wants to promote her company's new products and make surveys about these products.     |
 
 ---  
 
@@ -51,7 +51,7 @@
 | **Picture & Name**  | 
 |<img src="http://i.imgur.com/IXhwAnc.jpg" height="150" width="120"> Alpay Özalan |
 | **Details** | 
-|42 years old. He is a retired football player who played for the Turkish National Team . He likes to read books. After his retirement, he took interest in body building.|
+|42 years old. He is a retired football player who played for the Turkish National Team. He likes to read books. After his retirement, he took interest in body building.|
 | **Goal** | 
 |Wants to share his knowledge and give tips on bodybuilding in order to attract people to gain more popularity.|
 
@@ -62,9 +62,9 @@
 | **Picture & Name**  | 
 | <img src="http://i.imgur.com/cMPG1Dk.jpg" height="150" width="120"> Ayse Bıçkın |
 | **Details** | 
-|26 years old. She is newly wed. She graduated from law department of Istanbul University. She is currently unemployed. She is enthusiastic for food. She likes to both eat them and make them.|
+|26 years old. She is newly wed. She graduated from law department of Istanbul University. She is currently unemployed. She is enthusiastic for food. She likes to both eat food and make it.|
 | **Goal** | 
-|Wants to learn new recipies from watching videos on the website using her android phone.|
+|Wants to learn new recipes from watching videos on the website using her Android phone.|
 
 ---  
 
@@ -73,7 +73,7 @@
 | **Picture & Name**  | 
 |<img src="http://i.imgur.com/qomue6s.jpg" height="150" width="120"> Emre Kaya  |
 | **Details** | 
-|23 years old. He is graduated from Mimar Sinan. He plays guitar since he was 13 years old. He has a band named 'Sari' and every friday they took stage at AYI Pub.|
+|23 years old. He is graduated from Mimar Sinan. He plays guitar since he was 13 years old. He has a band named 'Sari' and every friday they get on stage at AYI Pub.|
 | **Goal** | 
 |Wants to give guitar lessons from the website with LiveStream.|
 
