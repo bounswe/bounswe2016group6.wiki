@@ -3,7 +3,7 @@
 * [User Interaction](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#user-interaction)
 * [Recommendation](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#recommendation)
 * [Account](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#account)
-* [Login & Registration](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#login-&-registration)
+* [Login & Registration](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#login--registration)
 * [Search](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#search)
 * [Rating](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#rating)
 * [Notification](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#notification)
