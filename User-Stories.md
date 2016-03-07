@@ -19,7 +19,7 @@
 1. As a student, I want to specify my course preferences (science, software engineering...) so that I will be seeing courses according to my preferences on the main page unless I search for some other types of courses.
 * As a student, I want to be presented with a test about topics I choose (if I don’t choose any topic, the system will present a test based on my past activity) by the system so that I can check my understanding of the material by myself.
 * As a student, I want to see my own learning statistics such as activity reports, test results, graphs showing my performance overall as well as my performance in each course I have taken/am taking.
-* As a user, I want to get verified certificates for my completed courses (given or taken) so that I can share it on my CV.
+* As a user, I want to get verified certificates for my completed courses (given or taken) so that I can add it to my CV.
 * As a teacher, I want to see detailed graphics about exam grades so that I can prepare better exam questions. 
 
 # User Interaction 
