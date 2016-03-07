@@ -14,7 +14,7 @@
 
  
 ## What was done before meeting
-* General knowledge about the domain, Customers and Users, Competitor Analysis and Similarities to Other Domains are analyzed.
+* General knowledge about the domain, customers and users, competitor analysis and similarities to other domains are analyzed.
 * Several Personas are prepared.
 * We divided user stories as several themes. 
 * Acceptance criteria preparation
