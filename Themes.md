@@ -1,11 +1,11 @@
-* Course Management
-* Learning
-* User Interaction 
-* Recommendation
-* Account 
-* Login & Registration
-* Search
-* Rating
-* Notification
-* Comment
-* Availability
+* [Course Management](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#course-management)
+* [Learning](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#learning)
+* [User Interaction](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#user-interaction)
+* [Recommendation](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#recommendation)
+* [Account](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#account)
+* [Login & Registration](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#login&registration)
+* [Search](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#search)
+* [Rating](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#rating)
+* [Notification](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#notification)
+* [Comment](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#comment)
+* [Availability](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#availability)
