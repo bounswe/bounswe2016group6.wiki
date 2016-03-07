@@ -48,6 +48,10 @@ So far a number of different kinds of Web-based education platforms implemented 
 
 In that sense, our project has some similarities with the following applications:
 
+# 4. Similarities to Other Domains
+
+The system is similar to other domains in that it is one of many attempts to collect and categorize large amounts of information. It has a similar user structure to other domains in that users can create accounts, follow other users, and view the past posts and profile information of other users.
+
 ### Reddit
 
 * User generated website for news, information, discussion, questions, and entertaining posts
@@ -94,11 +98,6 @@ In that sense, our project has some similarities with the following applications
 **Advantages:**
 
 * Our system will be more interconnected instead of each post being very focused
-
-
-# 4. Similarities to Other Domains
-
-The system is similar to other domains in that it is one of many attempts to collect and categorize large amounts of information. It has a similar user structure to other domains in that users can create accounts, follow other users, and view the past posts and profile information of other users.
 
 # References
 
