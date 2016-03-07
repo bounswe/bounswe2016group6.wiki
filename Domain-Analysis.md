@@ -48,15 +48,6 @@ So far a number of different kinds of Web-based education platforms implemented 
 
 In that sense, our project has some similarities with the following applications:
 
-### Youtube
-
-* YouTube allows people to discover, watch and share originally-created videos using advanced search with tagging system. 
-* YouTube provides a forum for people to connect, inform, and inspire others across the globe and acts as a distribution platform for original content creators and advertisers large and small. 
-
-**Differences:**
-
-**Advantages:**
-
 ### Reddit
 
 * User generated website for news, information, discussion, questions, and entertaining posts
