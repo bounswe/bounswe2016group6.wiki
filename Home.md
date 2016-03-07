@@ -15,7 +15,7 @@ This platform will enable teachers to create material that exposes students to c
 
 Teachers will be able to create content in terms of the basic principles and questions relating to the basic principles. They will be able to specify keywords that students can use to tag material that they are being exposed to. They also need to be able to relate questions to topics. Teachers will also be able to create a glossary for their topic. Glossaries will be searchable, so that users of the system can share them if they like to. A teacher, can introduce another definition that is suitable for their topic (i.e. architecture means different things in different contexts). They can also add references related to the material they create. The same topic can be introduced by many different teachers – in their own way.
 
-A typical question may be: “Why has the lufer population reduced in the Bosphorus?”
+A typical question may be: “Why has the lüfer population reduced in the Bosphorus?”
 
 Students will be able to navigate and explore the material in terms of the basic principles and by answering questions. They will also be able to introduce content that is relevant to aspects of the topic. For example, photographs, articles, videos, etc. Students will be able to take self-tests. The system will present the user with a test based on their learning experience.
 
