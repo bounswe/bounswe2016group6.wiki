@@ -48,6 +48,67 @@ So far a number of different kinds of Web-based education platforms implemented 
 
 In that sense, our project has some similarities with the following applications:
 
+### [Coursera](https://www.coursera.org/)
+
+* Website for MOOCs (Massive Online Open Courses)
+* Institutions can create courses and multiple-course tracks to give verified certificates at the end
+* Students can enroll in the courses with tuition (financial aid may be available) or audit for free
+
+**Differences:**
+
+* Only verified partners (universities) can offer courses at Coursera
+* Exercises and quizzes are weekly
+
+**Advantages:**
+
+* Our platform will have a wider reach than universities
+* Students will be able to determine their own pace, enhancing their motivation
+
+### [Quora](https://www.quora.com/)
+
+* Crowdsourced question-and-answer based website
+* Users can ask, answer, upvote, tag and follow questions
+* Questions and answers can be supplemented by audiovisual media
+
+**Differences:**
+
+* Our platform will also include a course structure
+* Our platform will allow for students to have self-tests
+
+**Advantages:**
+
+* Having a course structure will better guide students to learn about related topics
+* The ability to have self-tests will motivate students to gauge their progress
+
+### [Khan Academy](https://www.khanacademy.org/)
+
+* Non-profit learning organization for a wide variety of fields and ages
+* Platform serves teachers, students and parents
+* Uses gamification (point and achievement system) to enhance learning
+
+**Differences:**
+
+* Topics are restricted to specific areas (math, art, economics, etc.)
+
+**Advantages:**
+
+* Our platform will allow for new concepts (such as lüfer analysis) to be introduced more easily
+
+### [Udacity](https://www.udacity.com)
+
+* Website for MOOCs and vocational courses for professionals
+* Supports "nanodegree programs" involving certain courses
+* Students can rate and comment on courses
+* Exercises completed at students' desired pace
+
+**Differences:**
+
+* Mainly focused on computer engineering and applications
+
+**Advantages:**
+
+* Our platform will allow learners to dig into a wider variety of fields
+
 # 4. Similarities to Other Domains
 
 The system is similar to other domains in that it is one of many attempts to collect and categorize large amounts of information. It has a similar user structure to other domains in that users can create accounts, follow other users, and view the past posts and profile information of other users.
