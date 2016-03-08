@@ -12,11 +12,10 @@
 
 ---  
   
-
 | Persona 2 | 
 | ---------------------- |
 | **Picture & Name**  | 
-| <img src="http://i.imgur.com/IqEpIqO.jpg" height="150" width="120"> Asena Erkin |
+| <img src="http://i.imgur.com/IqEpIqO.jpg" height="150" width="121"> Asena Erkin |
 | **Details** | 
 |27 years old. Spends time with her dog. Interested in new trends and writes her views on fashion to her blog.|
 | **Goal** | 
