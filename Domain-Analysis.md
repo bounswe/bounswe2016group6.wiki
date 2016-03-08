@@ -52,7 +52,7 @@ In that sense, our project has some similarities with the following applications
 
 The system is similar to other domains in that it is one of many attempts to collect and categorize large amounts of information. It has a similar user structure to other domains in that users can create accounts, follow other users, and view the past posts and profile information of other users.
 
-### Reddit
+### [Reddit](https://www.reddit.com/)
 
 * User generated website for news, information, discussion, questions, and entertaining posts
 * Users can create posts, comment on posts, view posts, rate posts
@@ -68,7 +68,7 @@ The system is similar to other domains in that it is one of many attempts to col
 * Because our system has a graph system, it will be easier to find related information with our system.
 * Our system will group relevant posts more cohesively by tags.
 
-### Stack Overflow
+### [Stack Overflow](http://stackoverflow.com/)
 
 * Question and answer website focused on programming
 * Users can ask questions, answer questions, add comments, rate posts, view posts, tag posts
@@ -83,7 +83,7 @@ The system is similar to other domains in that it is one of many attempts to col
 * Because our system has a graph system, it will be easier to find related information with our system.
 * Our system will group relevant posts more cohesively by tags.
 
-### Wikipedia
+### [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 
 * Collaborative online encyclopedia
 * Users can create posts, edit posts, view posts, link posts to other posts
