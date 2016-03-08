@@ -16,16 +16,16 @@
   - name of the course must be given
   - keywords and tags must be given
   - course description must be given
-  -year of the course must be given
-  -teacher of the course must be specified
+  - year of the course must be given
+  - teacher of the course must be specified
   - related topics and courses must be shown by the system
   - old courses must be archived
 * As a teacher, I want to be able to cooperate with other teachers and open courses together so that both of us can share his/her information on the topics and the students can be exposed to more than one way of thinking about the topics.
 * As a teacher, I want to be able to create course materials including documents as well as media such as images, videos, etc. so that I can share information with my audience.
-  -images can only be in .jpeg, .png, .bmp, .gif format.
-  -videos can only be in .mp4, .avi, .mpeg,  format 
-  -Max video size < 
-  -Documents must be in the .pdf, .doc, .docx, .txt format.
+  - images can only be in .jpeg, .png, .bmp, .gif format.
+  - videos can only be in .mp4, .avi, .mpeg,  format 
+  - Max video size should be less than 1 GB
+  - Documents must be in the .pdf, .doc, .docx, .txt format.
 * As a teacher, I want to be able to create assignments on the website and want an easy way of collecting them through the system so that assignment management can be done easily.
 * As a teacher, I want to be able to create small tests and share it with the students taking my course so that I can track their progress.
 * As a teacher, I want to be able to see the results of a test I gave to a class both in individual level and also in general level specified with means, standard deviations and graphs so that I can quickly have a general idea of how my class is doing and also see the result of each individual when needed.
@@ -33,7 +33,7 @@
 * As a teacher, I want to be able to create a glossary about my course in which students can find related terms they will need in order to understand the material so that we minimize any difficulties in understanding course specific terminology.
 * As a student, I want to be able to quickly search through a glossary by keyword searching, cross references and table of contents.
 * As a teacher, I want to be able to specify information about the content of my courses I give, through short descriptions and keyword tagging so that people interested in the related areas can find my course easily.
-  -Tags must be compliant with the standards specified at https://www.w3.org/TR/annotation-model/
+  - Tags must be compliant with the standards specified at https://www.w3.org/TR/annotation-model/
 * As a teacher, I want to see detailed statistics about the numbers of visitors, evaluations, comments and their change over time so that I can compare courses with each other and see the changes in a course through years.
   - Statistics must be visualized.
   - Visualizations must be downloadable as .jpeg or .png image files.
@@ -51,8 +51,8 @@
 * As a student, I want to be presented with a test about topics I choose (if I don’t choose any topic, the system will present a test based on my past activity) by the system so that I can check my understanding of the material by myself.
 * As a student, I want to see my own learning statistics such as activity reports, test results, graphs showing my performance overall as well as my performance in each course I have taken/am taking.
 * As a user, I want to get verified certificates for my completed courses (given or taken) so that I can add it to my CV.
-  -Certificates must include digital signatures.
-  -Certificate for a given course must specify course name, course year, instructor name, student name, grade
+  - Certificates must include digital signatures.
+  - Certificate for a given course must specify course name, course year, instructor name, student name, grade
 * As a teacher, I want to see detailed graphics about exam grades so that I can prepare better exam questions. 
 
 # User Interaction 
@@ -99,9 +99,9 @@
 
 # Notification
 
-1. As a teacher, I want to be notified in my account when someone rates me so that I am encouraged.
-  -This setting should be able to customized.
-  -Only registered students can rate. *already specified in rating theme*
+1. As a teacher, I want to be notified in my account when someone rates me so that I am encouraged. 
+  - This setting should be able to customized.
+  - Only registered students can rate. *already specified in rating theme*
 * As a teacher, I want to be notified about the progress of my students so that I can keep track of them.
 * As a student, I want the system to send notifications about my works to my teacher so that I get feedbacks from her/him.
 * As a user, I want to receive notifications on my phone when some chosen teachers put up a new content so that I can keep track of them.
@@ -110,7 +110,7 @@
 # Comment
 
 1. As a teacher, I want to get rid of the comments that contain foul language in order to maintain a peaceful environment.
-  -teacher can only delete comments belonging to his/her course
+  - Teacher can only delete comments belonging to his/her course
 * As a teacher, I want that students should not be able to delete or hide other students’ comments whereas only I am authorized to delete them so that I can prevent confusion about comments.
 * As a student, I want to put comments and questions on any material so that I enhance my learning.
 * As a student, I want to be able to save comments to my page so that I can quickly find an informative comment I have in mind without having to search for it.
@@ -118,8 +118,8 @@
 # Availability
 
 1. As a user, I want to visit the website from my phone via a mobile application in order to be able to reach the contents anywhere, anytime.
-  -Content must be responsive to properly fit in different devices.
-  -Android version 4.1 (or higher) should be supported. 
+  - Content must be responsive to properly fit in different devices.
+  - Android version 4.1 (or higher) should be supported. 
 * As a student, I want to reach my content even if I am offline so that I will be able to continue when I don’t have any wireless connection.
-  -Turkish and English must be supported.
-  -This change must be done anywhere in the app
+  - Turkish and English must be supported.
+  - This change must be done anywhere in the app
