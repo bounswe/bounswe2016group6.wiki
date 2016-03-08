@@ -1,3 +1,4 @@
+Below are user stories grouped in accordance with themes
 * [Course Management](#course-management)
 * [Learning](#learning)
 * [User Interaction](#user-interaction)
