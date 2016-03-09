@@ -1,7 +1,7 @@
 My name is Azmi Özgen.
 
 I am currently a master's student of Computer Engineering program of Boğaziçi University. 
-Main main interests are
+My main interests are
 
 * Machine Learning / Deep Learning
 * Computer Vision
@@ -10,7 +10,7 @@ Main main interests are
 I have Bachelor' s degree of Electronics and Communication Engineering and 
 Bachelor' degree of Physics Engineering both from Istanbul Technical University.
 
-Check my LinkedIn page [here](https://tr.linkedin.com/in/azmi-can-%C3%B6zgen-6a64b4b5).
+Check out my LinkedIn page [here](https://tr.linkedin.com/in/azmi-can-%C3%B6zgen-6a64b4b5).
 
 Contact:
 
