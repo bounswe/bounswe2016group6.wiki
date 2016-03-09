@@ -10,7 +10,7 @@ My main interests are
 I have Bachelor' s degree of Electronics and Communication Engineering and 
 Bachelor' degree of Physics Engineering both from Istanbul Technical University.
 
-Check out my LinkedIn page [here](https://tr.linkedin.com/in/azmi-can-%C3%B6zgen-6a64b4b5).
+Check out my GitHub page [here](https://github.com/owlynx) and LinkedIn page [here](https://tr.linkedin.com/in/azmi-can-%C3%B6zgen-6a64b4b5).
 
 Contact:
 
