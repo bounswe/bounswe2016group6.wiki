@@ -1,6 +1,6 @@
 My name is Azmi Özgen.
 
-I am currently a master's student of Computer Engineering program of Boğaziçi University. 
+I am currently a master's student of Computer Engineering program of Boğaziçi University. I am coding most of the time in Python but also I am able to write in C++.
 My main interests are
 
 * Machine Learning / Deep Learning
