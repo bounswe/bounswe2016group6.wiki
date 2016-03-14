@@ -55,6 +55,7 @@ Below are user stories grouped in accordance with themes
 1. As a user, I want a simply-designed 'deactivate your account' page so that I can have my account deleted when I no longer wanted to be a part of the system.
 * As a user, I want the system to list the courses I give or take so that people can have a better general idea about me and my interests.
 * As a user, I want a simply-designed and easily-accessed profile settings page so that I can edit my account and preferences with ease.
+* As a student, I want to be able to be promoted to a teacher if I have a good answering ranking so that I can teach my own topics to other students.
 
 # Login & Registration
 
@@ -62,6 +63,7 @@ Below are user stories grouped in accordance with themes
 * As a student, I want to log into the system so that I can share my comments about lectures.
 * As a user, I want a “forgot your password” page so that I can get a new password and I may be able to login again if I can't remember my password.
 * As a provider, I want to have a two-step sign-up for teachers in which the user has to provide the e-mail address first, then an e-mail should be sent to that address by the system and then user has to write the one-time-pass in the e-mail for the login page so that s/he can complete her/his registration. This will probably save me from dealing with fake accounts.
+* As a user, I want to be given the option to register as a teacher so that I can immediately start teaching topics.
 
 # Search 
 
