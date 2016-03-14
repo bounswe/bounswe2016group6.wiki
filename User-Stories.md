@@ -1,5 +1,5 @@
 Below are user stories grouped in accordance with themes
-* [Course Management](#course-management)
+* [Topic Management](#topic-management)
 * [Learning](#learning)
 * [User Interaction](#user-interaction)
 * [Recommendation](#recommendation)
@@ -11,13 +11,13 @@ Below are user stories grouped in accordance with themes
 * [Comment](#comment)
 * [Availability](#availability)
 
-# Course Management
+# Topic Management
 
 1. As a teacher, I want to be able to create new topics so that I can share my knowledge on the topic with my students.
-  - name of the course must be given
+  - name of the topic must be given
   - keywords and tags must be given
-  - course description must be given
-  - teacher of the course must be specified
+  - topic description must be given
+  - teacher of the topic must be specified
   - related topics must be shown by the system
 * As a teacher, I want to be able to cooperate with other teachers and teach topics together so that both of us can share his/her information on the topics and the students can be exposed to more than one way of thinking about the topics.
 * As a teacher, I want to be able to create materials in my topics including documents as well as media such as images, videos, etc. so that I can share information with my audience.
@@ -28,32 +28,32 @@ Below are user stories grouped in accordance with themes
 * As a teacher, I want to be able to create small tests and share it alongside the topic so that students learning the topic can test their knowledge level.
 * As a teacher, I want to be able to see the results of a test I gave under a topic both in individual level and also in general level specified with means, standard deviations and graphs so that I can quickly have a general idea of how the students are doing and can improve how I teach the topic.
 * As a teacher, I want to be able to see the number of correct and incorrect answers to a question in a test so that I can pinpoint the topics that my students didn’t understand well and can concentrate on them.
-* As a teacher, I want to be able to create a glossary about my topics in which students can find related terms they will need in order to understand the material so that we minimize any difficulties in understanding course specific terminology.
+* As a teacher, I want to be able to create a glossary about my topics in which students can find related terms they will need in order to understand the material so that we minimize any difficulties in understanding topic-specific terminology.
 * As a student, I want to be able to quickly search through a glossary by keyword searching, cross references and table of contents.
 * As a teacher, I want to be able to specify information about the content of my topics I teach, through short descriptions and keyword tagging so that people interested in the related areas can find my topics easily.
   - Tags must be compliant with the standards specified at https://www.w3.org/TR/annotation-model/
 * As a teacher, I want to see detailed statistics about the numbers of visitors, evaluations, comments and their change over time so that I can compare my topics with each other and see the changes in a topic through years.
   - Statistics must be visualized.
   - Visualizations must be downloadable as .jpeg or .png image files.
-  - Comparisons with different courses must be provided.
+  - Comparisons with different topics must be provided.
 * As a student, I want to be able to share content(articles; photographs, videos and similar media) about a topic in discussion areas.
 
 
 # Learning
 
-1. As a student, I want to specify my preferable topics (science, engineering, climate, ...) so that I will be seeing courses according to my preferences on the main page unless I search for some other types of courses.
+1. As a student, I want to specify my preferable topics (science, engineering, climate, ...) so that I will be seeing topics according to my preferences on the main page unless I search for some other types of topics.
 * As a student, I want to be presented with a test about topics I choose (if I don’t choose any topic, the system will present a test based on my past activity) by the system so that I can check my understanding of the material by myself.
-* As a student, I want to see my own learning statistics such as activity reports, test results, graphs showing my performance overall as well as my performance in each course I have taken/am taking.
+* As a student, I want to see my own learning statistics such as activity reports, test results, graphs showing my performance overall as well as my performance in each topic I have taken/am taking.
 
 # User Interaction 
 
 1. As a user, I want to follow other users who are interested in topics as mine so that I can see the topics other people preferring. 
-* As a student, I want to be able to follow topics, teachers and other students so that in case of new activity such as new course material, new discussion, new courses I can get notified.
+* As a student, I want to be able to follow topics, teachers and other students so that in case of new activity such as new topic material, new discussion, new topics I can get notified.
 
 # Account
 
 1. As a user, I want a simply-designed 'deactivate your account' page so that I can have my account deleted when I no longer wanted to be a part of the system.
-* As a user, I want the system to list the courses I give or take so that people can have a better general idea about me and my interests.
+* As a user, I want the system to list the topics I am following so that people can have a better general idea about me and my interests.
 * As a user, I want a simply-designed and easily-accessed profile settings page so that I can edit my account and preferences with ease.
 * As a student, I want to be able to be promoted to a teacher if I have a good answering ranking so that I can teach my own topics to other students.
 
@@ -67,7 +67,7 @@ Below are user stories grouped in accordance with themes
 
 # Search 
 
-1. As a user, I want to be able to search any topic I have in my mind and see related courses, discussions and materials about it in an easily searchable page.
+1. As a user, I want to be able to search any topic I have in my mind and see related topics, discussions and materials about it in an easily searchable page.
   - search term must contain more than 2, less than 100 characters.
   - single search item may contain spaces
   - boolean operators AND, OR, NOT must be supported.
@@ -80,7 +80,7 @@ Below are user stories grouped in accordance with themes
 
 # Rating
 
-1. As a teacher, I want to be rated by students (given some points from students to the teachers) so that I can get feedbacks about my courses.
+1. As a teacher, I want to be rated by students (given some points from students to the teachers) so that I can get feedbacks about my topics.
   - Rating system should be scaled as 1 to 5; 1 is insufficient, 5 is very good.
   - Ratings must include also summary and description.
   - Only registered students can rate.
@@ -101,7 +101,7 @@ Below are user stories grouped in accordance with themes
 # Comment
 
 1. As a teacher, I want to get rid of the comments that contain foul language in order to maintain a peaceful environment.
-  - Teacher can only delete comments belonging to his/her course
+  - Teacher can only delete comments belonging to his/her topic
 * As a teacher, I want that students should not be able to delete or hide other students’ comments whereas only I am authorized to delete them so that I can prevent confusion about comments.
 * As a student, I want to put comments and questions on any material so that I enhance my learning.
 * As a student, I want to be able to save comments to my page so that I can quickly find an informative comment I have in mind without having to search for it.
