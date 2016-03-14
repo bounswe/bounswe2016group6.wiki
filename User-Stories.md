@@ -28,7 +28,7 @@ Below are user stories grouped in accordance with themes
 * As a teacher, I want to be able to create small tests and share it alongside the topic so that students learning the topic can test their knowledge level.
 * As a teacher, I want to be able to see the results of a test I gave under a topic both in individual level and also in general level specified with means, standard deviations and graphs so that I can quickly have a general idea of how the students are doing and can improve how I teach the topic.
 * As a teacher, I want to be able to see the number of correct and incorrect answers to a question in a test so that I can pinpoint the topics that my students didn’t understand well and can concentrate on them.
-* As a teacher, I want to be able to create a glossary about my course in which students can find related terms they will need in order to understand the material so that we minimize any difficulties in understanding course specific terminology.
+* As a teacher, I want to be able to create a glossary about my topics in which students can find related terms they will need in order to understand the material so that we minimize any difficulties in understanding course specific terminology.
 * As a student, I want to be able to quickly search through a glossary by keyword searching, cross references and table of contents.
 * As a teacher, I want to be able to specify information about the content of my topics I teach, through short descriptions and keyword tagging so that people interested in the related areas can find my topics easily.
   - Tags must be compliant with the standards specified at https://www.w3.org/TR/annotation-model/
@@ -41,18 +41,14 @@ Below are user stories grouped in accordance with themes
 
 # Learning
 
-1. As a student, I want to specify my course preferences (science, software engineering...) so that I will be seeing courses according to my preferences on the main page unless I search for some other types of courses.
+1. As a student, I want to specify my preferable topics (science, engineering, climate, ...) so that I will be seeing courses according to my preferences on the main page unless I search for some other types of courses.
 * As a student, I want to be presented with a test about topics I choose (if I don’t choose any topic, the system will present a test based on my past activity) by the system so that I can check my understanding of the material by myself.
 * As a student, I want to see my own learning statistics such as activity reports, test results, graphs showing my performance overall as well as my performance in each course I have taken/am taking.
-* As a user, I want to get verified certificates for my completed courses (given or taken) so that I can add it to my CV.
-  - Certificates must include digital signatures.
-  - Certificate for a given course must specify course name, course year, instructor name, student name, grade
-* As a teacher, I want to see detailed graphics about exam grades so that I can prepare better exam questions. 
 
 # User Interaction 
 
-1. As a user, I want to follow other users who have the same courses as mine so that I can see the courses other people preferring. 
-* As a student, I want to be able to follow courses, teachers and other students so that in case of new activity such as new course material, new discussion, new courses I can get notified.
+1. As a user, I want to follow other users who are interested in topics as mine so that I can see the topics other people preferring. 
+* As a student, I want to be able to follow topics, teachers and other students so that in case of new activity such as new course material, new discussion, new courses I can get notified.
 
 # Account
 
@@ -75,10 +71,10 @@ Below are user stories grouped in accordance with themes
   - boolean operators AND, OR, NOT must be supported.
   - single search item cannot contain a “boolean operator”
   - separate search items must be “boolean operator” separated
-* As a teacher, I want to be able to quickly scan all the courses that I contribute to by means of listing and/or searching so that I can get to the page of a course I have in mind.
-* As a student, I want to see my search history so that I can see my previously searched course list.
-* As a student, I want to see the courses that I search most frequently at the top while I do my search so that the system will be easier to use.
-* As a user, I want to do browsing, searching so that I can easily find courses I want.
+* As a teacher, I want to be able to quickly scan all the topics that I contribute to by means of listing and/or searching so that I can get to the page of a topic I have in mind.
+* As a student, I want to see my search history so that I can see my previously searched topic list.
+* As a student, I want to see the topcs that I search most frequently at the top while I do my search so that the system will be easier to use.
+* As a user, I want to do browsing, searching so that I can easily find topics I want.
 
 # Rating
 
@@ -88,8 +84,8 @@ Below are user stories grouped in accordance with themes
   - Only registered students can rate.
   - Only students with a rating higher than a specified threshold can rate.
 * As a student, I also want to be rated by other students so that I can see whether I’m being helpful to discussions.
-* As a teacher, I want my courses that are highly rated by students to be displayed on my main page so that the visitors of my page can easily see which of my courses are more popular.
-* As a student, I want to get recommendations about courses and high rating users related to my learning activity  so that I can learn new topics related to my interests in a better way.
+* As a teacher, I want my topcs that are highly rated by students to be displayed on my main page so that the visitors of my page can easily see which of my topics are more popular.
+* As a student, I want to get recommendations about topics and high rating users related to my learning activity  so that I can learn new topics related to my interests in a better way.
 
 # Notification
 
@@ -97,9 +93,8 @@ Below are user stories grouped in accordance with themes
   - This setting should be able to customized.
   - Only registered students can rate. *already specified in rating theme*
 * As a teacher, I want to be notified about the progress of my students so that I can keep track of them.
-* As a student, I want the system to send notifications about my works to my teacher so that I get feedbacks from her/him.
+* As a student, I want the system to send notifications about my tests to my teacher so that I get feedbacks from her/him.
 * As a user, I want to receive notifications on my phone when some chosen teachers put up a new content so that I can keep track of them.
-* As a student, I want to be informed about coming due dates of homeworks and exam dates so that I can plan accordingly.
 
 # Comment
 
