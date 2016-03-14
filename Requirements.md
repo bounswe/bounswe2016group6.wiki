@@ -25,10 +25,10 @@
 2.The application shall give users opportunity to follow topics.
 
 ###Account Requirements
-1.The application shall give users opportunity to deactivate their accounts.
-2.The application should give users opportunity to list the topics they are following. (nonfunctional)
-3.The application shall give users opportunity to edit their profile settings.
-4.The application shall give users opportunity to be promoted to a teacher.
+1.The application shall give users opportunity to deactivate their accounts.  
+2.The application should give users opportunity to list the topics they are following. (nonfunctional)  
+3.The application shall give users opportunity to edit their profile settings.  
+4.The application shall give users opportunity to be promoted to a teacher.  
 
 
 
