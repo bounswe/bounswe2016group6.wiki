@@ -13,37 +13,30 @@ Below are user stories grouped in accordance with themes
 
 # Course Management
 
-1. As a teacher, I want to be able to create new courses so that I can share the course materials, announcements and all other necessary information with my students.
+1. As a teacher, I want to be able to create new topics so that I can share my knowledge on the topic with my students.
   - name of the course must be given
   - keywords and tags must be given
   - course description must be given
-  - year of the course must be given
   - teacher of the course must be specified
-  - related topics and courses must be shown by the system
-  - old courses must be archived
-* As a teacher, I want to be able to cooperate with other teachers and open courses together so that both of us can share his/her information on the topics and the students can be exposed to more than one way of thinking about the topics.
-* As a teacher, I want to be able to create course materials including documents as well as media such as images, videos, etc. so that I can share information with my audience.
+  - related topics must be shown by the system
+* As a teacher, I want to be able to cooperate with other teachers and teach topics together so that both of us can share his/her information on the topics and the students can be exposed to more than one way of thinking about the topics.
+* As a teacher, I want to be able to create materials in my topics including documents as well as media such as images, videos, etc. so that I can share information with my audience.
   - images can only be in .jpeg, .png, .bmp, .gif format.
   - videos can only be in .mp4, .avi, .mpeg,  format 
   - Max video size should be less than 1 GB
   - Documents must be in the .pdf, .doc, .docx, .txt format.
-* As a teacher, I want to be able to create assignments on the website and want an easy way of collecting them through the system so that assignment management can be done easily.
-* As a teacher, I want to be able to create small tests and share it with the students taking my course so that I can track their progress.
-* As a teacher, I want to be able to see the results of a test I gave to a class both in individual level and also in general level specified with means, standard deviations and graphs so that I can quickly have a general idea of how my class is doing and also see the result of each individual when needed.
+* As a teacher, I want to be able to create small tests and share it alongside the topic so that students learning the topic can test their knowledge level.
+* As a teacher, I want to be able to see the results of a test I gave under a topic both in individual level and also in general level specified with means, standard deviations and graphs so that I can quickly have a general idea of how the students are doing and can improve how I teach the topic.
 * As a teacher, I want to be able to see the number of correct and incorrect answers to a question in a test so that I can pinpoint the topics that my students didn’t understand well and can concentrate on them.
 * As a teacher, I want to be able to create a glossary about my course in which students can find related terms they will need in order to understand the material so that we minimize any difficulties in understanding course specific terminology.
 * As a student, I want to be able to quickly search through a glossary by keyword searching, cross references and table of contents.
-* As a teacher, I want to be able to specify information about the content of my courses I give, through short descriptions and keyword tagging so that people interested in the related areas can find my course easily.
+* As a teacher, I want to be able to specify information about the content of my topics I teach, through short descriptions and keyword tagging so that people interested in the related areas can find my topics easily.
   - Tags must be compliant with the standards specified at https://www.w3.org/TR/annotation-model/
-* As a teacher, I want to see detailed statistics about the numbers of visitors, evaluations, comments and their change over time so that I can compare courses with each other and see the changes in a course through years.
+* As a teacher, I want to see detailed statistics about the numbers of visitors, evaluations, comments and their change over time so that I can compare my topics with each other and see the changes in a topic through years.
   - Statistics must be visualized.
   - Visualizations must be downloadable as .jpeg or .png image files.
   - Comparisons with different courses must be provided.
-* As a student, I want to be able to share content(articles; photographs, videos and similar media) about a topic in a course discussion.
-* As a teacher, I want to be able to prepare a course evaluation document and share it with my students so that I can get feedback from them about my course and make it better the next time I give it.
-  - Course evaluation document must include a survey.
-  - Incoming data from participants must be anonymous.
-  - Feedback results should be able to be visualized via histograms or pie charts
+* As a student, I want to be able to share content(articles; photographs, videos and similar media) about a topic in discussion areas.
 
 
 # Learning
