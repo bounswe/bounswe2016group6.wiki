@@ -1,4 +1,5 @@
-reqs here
+##Functional Requirements
+###Topic Management Requirements
 
 1.The application shall give teachers opportunity to do quizzes to their students.
 
@@ -18,4 +19,22 @@ reqs here
 5.The application shall give users opportunity to share their thoughts on a discussion area.
 5.1.The application shall give users opportunity to share media files on discussion area.
 5.2.Videos shall only be in .mp4, .avi, .mpeg, format
+
+###User Interaction Requirements
+1.The application shall give users opportunity to follow other users.
+2.The application shall give users opportunity to follow topics.
+
+###Account Requirements
+1.The application shall give users opportunity to deactivate their accounts.
+2.The application should give users opportunity to list the topics they are following. (nonfunctional)
+3.The application shall give users opportunity to edit their profile settings.
+4.The application shall give users opportunity to be promoted to a teacher.
+
+
+
+
+
+
+
+
 
