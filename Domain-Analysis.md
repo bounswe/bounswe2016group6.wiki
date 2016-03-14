@@ -56,13 +56,26 @@ In that sense, our project has some similarities with the following applications
 
 **Differences:**
 
-* Our platform will also include a course structure
 * Our platform will allow for students to have self-tests
 
 **Advantages:**
 
-* Having a course structure will better guide students to learn about related topics
 * The ability to have self-tests will motivate students to gauge their progress
+
+### [ITU ANAEE](http://learn.anaee.com/)
+
+* A platform dedicated to increasing ecosystem science and research awareness in the EU
+* Users can read several key topics, consult relevant glossaries, view media and take self-tests
+
+**Differences:**
+
+* Our platform will not be limited to the topic of ecology
+* Our platform will allow for students to contribute to topics, not just view them
+
+**Advantages:**
+
+* Students will be more immersed in the learning process when they can generate their own content
+* A wider span of areas of interest will draw more people and generate further interaction
 
 # 4. Similarities to Other Domains
 
