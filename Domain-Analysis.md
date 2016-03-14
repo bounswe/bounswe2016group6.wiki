@@ -48,22 +48,6 @@ So far a number of different kinds of Web-based education platforms implemented 
 
 In that sense, our project has some similarities with the following applications:
 
-### [Coursera](https://www.coursera.org/)
-
-* Website for MOOCs (Massive Online Open Courses)
-* Institutions can create courses and multiple-course tracks to give verified certificates at the end
-* Students can enroll in the courses with tuition (financial aid may be available) or audit for free
-
-**Differences:**
-
-* Only verified partners (universities) can offer courses at Coursera
-* Exercises and quizzes are weekly
-
-**Advantages:**
-
-* Our platform will have a wider reach than universities
-* Students will be able to determine their own pace, enhancing their motivation
-
 ### [Quora](https://www.quora.com/)
 
 * Crowdsourced question-and-answer based website
@@ -79,35 +63,6 @@ In that sense, our project has some similarities with the following applications
 
 * Having a course structure will better guide students to learn about related topics
 * The ability to have self-tests will motivate students to gauge their progress
-
-### [Khan Academy](https://www.khanacademy.org/)
-
-* Non-profit learning organization for a wide variety of fields and ages
-* Platform serves teachers, students and parents
-* Uses gamification (point and achievement system) to enhance learning
-
-**Differences:**
-
-* Topics are restricted to specific areas (math, art, economics, etc.)
-
-**Advantages:**
-
-* Our platform will allow for new concepts (such as lüfer analysis) to be introduced more easily
-
-### [Udacity](https://www.udacity.com)
-
-* Website for MOOCs and vocational courses for professionals
-* Supports "nanodegree programs" involving certain courses
-* Students can rate and comment on courses
-* Exercises completed at students' desired pace
-
-**Differences:**
-
-* Mainly focused on computer engineering and applications
-
-**Advantages:**
-
-* Our platform will allow learners to dig into a wider variety of fields
 
 # 4. Similarities to Other Domains
 
@@ -164,6 +119,5 @@ The system is similar to other domains in that it is one of many attempts to col
 
 * [Technologies for E-Learning and Digital Environment](https://books.google.com.tr/books?id=X1rei66Qri8C&pg=PA33&lpg=PA33&dq=e+learning+platform+similarities+to+other+domains&source=bl&ots=rukxOAGEH2&sig=pWg4UGGka8vp_w3eh8p5K8a0PsQ&hl=tr&sa=X&ved=0ahUKEwiGn5364qnLAhUCDiwKHV-ICuoQ6AEIUTAD#v=onepage&q=e%20learning%20platform%20similarities%20to%20other%20domains&f=false )
 
-* [About Youtube](https://www.youtube.com/yt/about/) 
 
 
