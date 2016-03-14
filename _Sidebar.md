@@ -20,6 +20,7 @@
 ---  
 
 ### User Stories and Requirements
+* [Requirements] (https://github.com/bounswe/bounswe2016group6/wiki/Requirements) 
 * [Themes/Features] (https://github.com/bounswe/bounswe2016group6/wiki/Themes)  
 * [Personas] (https://github.com/bounswe/bounswe2016group6/wiki/Personas)  
 * [User Stories] (https://github.com/bounswe/bounswe2016group6/wiki/User-Stories)  
