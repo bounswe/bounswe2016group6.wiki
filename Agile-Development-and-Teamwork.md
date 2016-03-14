@@ -4,7 +4,7 @@ _You can reach any page you want from links listed below._
 
 #### Contents
 * **Issues Regarding Software Development**
-  * [Requirements](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)  
+  * [Requirements Concept in Software Engineering](https://github.com/bounswe/bounswe2016group6/wiki/Requirements-Concept-in-Software-Engineering)  
   * [Teamwork](https://github.com/bounswe/bounswe2016group6/wiki/Teamwork)  
   * [Communication](https://github.com/bounswe/bounswe2016group6/wiki/Communication)  
   * [Lifecycles](https://github.com/bounswe/bounswe2016group6/wiki/Lifecycles)  
