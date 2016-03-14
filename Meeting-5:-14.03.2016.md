@@ -29,5 +29,3 @@
 
 
 _Every group member is encouraged to contribute to the works of other_
-
-All tasks will be completed until 08.03.2016 23:59.
