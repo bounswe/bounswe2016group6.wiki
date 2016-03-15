@@ -43,7 +43,39 @@
     * 1.1.1.7.1 Feedback shall consist of number of visitors, popularity, rating.  
     * 1.1.1.7.2 Visualizations shall be downloadable as image files.  
           * 1.1.1.7.2.1 Image file may be in .jpeg or .png formats.  
-		
+
+### 1.1.2 Learning Requirements
+		1.1.2.1 The system shall take topic preferences from the students.
+			1.1.2.1.1 The system shall show the preferred topics on the homepage of the student.
+			1.1.2.1.2 Student shall set his/her preferred topic by searching for it.
+				1.1.2.1.2.1 If student’s searched topic exists as a tag, it is accepted. Else, it is rejected.
+		1.1.2.2 The system shall give user statistics to students.
+			1.1.2.2.1 Statistics may include activity reports, past test results, graphs showing overall performance of the student, graphs showing performance for each topic.
+		1.1.2.3 The system shall provide the student a self-test.
+			1.1.2.3.1 If user specifies the topics of the test, the system shall provide a test about those topics.
+			1.1.2.3.2 If user doesn’t specify any topics, the system shall provide a test about the user’s 5 most visited topics.
+
+### 1.1.3 User Interaction Requirements 
+		1.1.3.1 System shall allow users to follow other users.
+			1.1.3.1.1 Followed user shall accept the follow request from the follower.
+		1.1.3.2 System shall allow students to follow their selected topics.
+		1.1.3.3 System shall allow users tol send messages to other users and receive messages from other users.
+			1.1.3.3.1 Users can only send messages to users that they are following.
+
+### 1.1.4 Account
+1.1.4.1	Users shall be able to deactivate their accounts.		
+			1.1.4.1.1. The system shall provide users with a “deactivate your account” page, under profile page.
+			1.1.4.1.2. Users shall have to retype their password to deactivate their account.
+			1.1.4.1.3. The system shall delete all previous user information about deactivated accounts.
+		1.1.4.2 Users shall display the topics they follow on their account page, if they so desire.
+			1.1.4.2.1 The system will automatically display users’ topics in reverse chronological order of their recent activity.
+		1.1.4.3 Users shall edit their preferences on their account page.
+			1.1.4.3.1 Users shall select whether they want to share their real name.
+			1.1.4.3.2 Users shall select whether they want to share their e-mail address.
+			1.1.4.3.3 Users shall select whether they want to display their topics of interest.
+		1.1.4.4 Students shall be automatically promoted to teacher status if they have more than 10 answers which are teacher-endorsed, or upvoted by more than 50% of their classmates.
+			1.1.4.4.1 The system shall notify the user of their promotion.
+
 		
 
 ###User Interaction Requirements
