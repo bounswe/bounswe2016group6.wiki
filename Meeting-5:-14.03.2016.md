@@ -28,7 +28,9 @@
 
 ## What will be done after meeting
 Esra Alınca, Ahmet Zorer, Eşref Özdemir, Azmi Özgen, Utku Alhan: Communication plan will be prepared.
+
 Ali Can Erkılıç, Muaz Ekici, Erhan Çağırıcı: Software development project plan will be prepared.
+
 Every group member: RAM will be developed.
 
 Deadline is 16.03.2016
