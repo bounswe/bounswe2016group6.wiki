@@ -6,6 +6,7 @@
 1.1. The application shall let the student to see the results of his or hers quiz.
 1.2. The application shall let the teacher to see the total result of the quiz.
 
+**MOVE THIS to USER INTERACTION**  
 2.The application shall give teachers opportunity to communicate with their colleagues.
 2.1. The application shall let the teacher to see the messages of his or hers.
 
