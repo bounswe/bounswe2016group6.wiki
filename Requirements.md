@@ -136,21 +136,6 @@
 2.2.3 Android application shall be compatible with minimum API level 16.
 
 
-###User Interaction Requirements
-1.The application shall give users opportunity to follow other users.
-2.The application shall give users opportunity to follow topics.
-3.The application shall give teachers opportunity to communicate with their colleagues.
-3.1. The application shall let the teacher to see the messages of his or hers.
-
-###Account Requirements
-1.The application shall give users opportunity to deactivate their accounts.  
-2.The application should give users opportunity to list the topics they are following. (nonfunctional)  
-3.The application shall give users opportunity to edit their profile settings.  
-4.The application shall give users opportunity to be promoted to a teacher.  
-
-
-
-
 
 
 
