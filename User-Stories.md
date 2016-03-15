@@ -112,5 +112,5 @@ Below are user stories grouped in accordance with themes
   - Content must be responsive to properly fit in different devices.
   - Android version 4.1 (or higher) should be supported. 
 * As a student, I want to reach my content even if I am offline so that I will be able to continue when I don’t have any wireless connection.
-  - Turkish and English must be supported.
   - This change must be done anywhere in the app
+* As a user, I want the system to support Turkish so that I can reach content in my language.
