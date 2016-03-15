@@ -16,6 +16,7 @@
 * [Meeting 3 - 04.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-3:-04.03.2016)   
 * [Meeting 4 - 07.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-4:-07.03.2016)
 * [Meeting 5 - 14.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-5:-14.03.2016)
+* [Meeting 6 - 15.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-6:-15.03.2016)
 
 ---  
 
@@ -44,4 +45,3 @@
 * [Ali Can Erkilic] (https://github.com/bounswe/bounswe2016group6/wiki/Ali-Can-Erkilic)  
 * [Utku Alhan] (https://github.com/bounswe/bounswe2016group6/wiki/Utku-Alhan)  
 * [Azmi Özgen] (https://github.com/bounswe/bounswe2016group6/wiki/Azmi-Özgen)  
-
