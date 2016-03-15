@@ -59,11 +59,11 @@ Below are user stories grouped in accordance with themes
 
 # Login & Registration
 
-1. As a teacher, I want to login with my username as well as with my e-mail address so that login is flexible.
-* As a student, I want to log into the system so that I can share my comments about lectures.
+1. As a user, I want to login with my username as well as with my e-mail address so that login is flexible.
+* As a student, I want to log into the system so that I can share my comments about topics.
 * As a user, I want a “forgot your password” page so that I can get a new password and I may be able to login again if I can't remember my password.
-* As a provider, I want to have a two-step sign-up for teachers in which the user has to provide the e-mail address first, then an e-mail should be sent to that address by the system and then user has to write the one-time-pass in the e-mail for the login page so that s/he can complete her/his registration. This will probably save me from dealing with fake accounts.
-* As a user, I want to be given the option to register as a teacher so that I can immediately start teaching topics.
+* As a provider, I want to have a two-step sign-up for teachers in which the user has to provide the e-mail address first, then an e-mail should be sent to that address by the system and then user has to write the one-time-pass in the e-mail for the login page so that she/he can complete her/his registration. This will probably save me from dealing with fake accounts.
+* As a non-registered user, I want to be given the option to register as a teacher so that I can immediately start teaching topics.
 
 # Search 
 
