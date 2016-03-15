@@ -2,7 +2,6 @@ Below are user stories grouped in accordance with themes
 * [Topic Management](#topic-management)
 * [Learning](#learning)
 * [User Interaction](#user-interaction)
-* [Recommendation](#recommendation)
 * [Account](#account)
 * [Login & Registration](#login--registration)
 * [Search](#search)
@@ -88,7 +87,7 @@ Below are user stories grouped in accordance with themes
   - Only students with a rating higher than a specified threshold can rate.
 * As a student, I also want to be rated by other students so that I can see whether I’m being helpful to discussions.
 * As a teacher, I want my topcs that are highly rated by students to be displayed on my main page so that the visitors of my page can easily see which of my topics are more popular.
-* As a student, I want to get recommendations about topics and high rating users related to my learning activity  so that I can learn new topics related to my interests in a better way.
+* As a student, I want to get recommendations high rating about topics and users related to my learning activity  so that I can learn new topics related to my interests in a better way.
 
 # Notification
 
