@@ -29,9 +29,9 @@
 ---  
 
 ### Initial Plan
-* [Software Development Project Plan](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)
-* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)
-* [Communication Plan](https://github.com/bounswe/bounswe2016group6/wiki/Requirements)
+* [Software Development Project Plan](https://github.com/bounswe/bounswe2016group6/wiki/Software-Development-Project-Plan)
+* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group6/wiki/Responsibility-Assignment-Matrix)
+* [Communication Plan](https://github.com/bounswe/bounswe2016group6/wiki/Communication-Plan)
 
 ---  
 
