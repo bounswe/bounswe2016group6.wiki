@@ -6,10 +6,8 @@
 1.1. The application shall let the student to see the results of his or hers quiz.
 1.2. The application shall let the teacher to see the total result of the quiz.
 
-**MOVE THIS to USER INTERACTION**  
-2.The application shall give teachers opportunity to communicate with their colleagues.
-2.1. The application shall let the teacher to see the messages of his or hers.
 
+**MOVE THIS to SEARCH**
 3.The application shall give users opportunity to do keyword searching.
 3.1.Search term shall contain more than 2, less than 100 characters.
 3.2.The application searching system should support boolean operators.
@@ -24,6 +22,8 @@
 ###User Interaction Requirements
 1.The application shall give users opportunity to follow other users.
 2.The application shall give users opportunity to follow topics.
+3.The application shall give teachers opportunity to communicate with their colleagues.
+3.1. The application shall let the teacher to see the messages of his or hers.
 
 ###Account Requirements
 1.The application shall give users opportunity to deactivate their accounts.  
