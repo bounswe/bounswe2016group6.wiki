@@ -113,29 +113,27 @@
   * 1.1.9.3.1 Saved comments shall be accessed from user’s page.  
 
 
-## 1.2 Non-functional Requirements  
+## 1.2 Non-functional Requirements
+
 ### 1.2.1 Availability Requirements
-		1.2.1.1 The system shall have Turkish and English support.
-		1.2.1.2 Web client shall be compatible with Google Chrome, Mozilla Firefox, Safari and Internet Explorer.
+* **1.2.1.1 The system shall have Turkish and English support.**  
+* **1.2.1.2 Web client shall be compatible with Google Chrome, Mozilla Firefox, Safari and Internet Explorer.**  
+
 ### 1.2.2 Security Requirements
-		1.2.2.1 All materials uploaded to the system shall be encrypted.
+* **1.2.2.1 All materials uploaded to the system shall be encrypted.**  
 
 # 2.Mobile Application Requirements
 ### 2.1 Functional Requirements:
-2.1.1 Same as Website Functional Requirements, outlined in 1.1.
-2.1.2 The system shall provide a notification mechanism.
-2.1.2.1 Push notifications shall be used to inform the user instantly.
-2.1.2.2 Users shall be able to disable the system notifications through settings.
-2.1.3 Users shall be able to reach content offline.
-2.1.3.1 copyright of contents shall be protected by encryption mechanism for offline files. 
-2.1.3.2 Offline files should only be accessible by mobile application to prevent stealing contents.
-2.1.3.3 The content that user is currently working on should be accessed offline.
+* **2.1.1 Same as Website Functional Requirements, outlined in 1.1.**
+* **2.1.2 The system shall provide a notification mechanism.**
+  * 2.1.2.1 Push notifications shall be used to inform the user instantly.  
+  * 2.1.2.2 Users shall be able to disable the system notifications through settings.  
+* **2.1.3 Users shall be able to reach content offline.**
+  * 2.1.3.1 copyright of contents shall be protected by encryption mechanism for offline files.   
+  * 2.1.3.2 Offline files should only be accessible by mobile application to prevent stealing contents.  
+  * 2.1.3.3 The content that user is currently working on should be accessed offline.  
+
 ### 2.2 Non-Functional Requirements:
-2.2.1 The mobile application shall be run on ios and android.
-2.2.2 Android application shall be implemented using Java language.
-2.2.3 Android application shall be compatible with minimum API level 16.
-
-
-
-
-
+* **2.2.1 The mobile application shall be run on ios and android.**
+* **2.2.2 Android application shall be implemented using Java language.**
+* **2.2.3 Android application shall be compatible with minimum API level 16.**
