@@ -76,7 +76,42 @@
 		1.1.4.4 Students shall be automatically promoted to teacher status if they have more than 10 answers which are teacher-endorsed, or upvoted by more than 50% of their classmates.
 			1.1.4.4.1 The system shall notify the user of their promotion.
 
-		
+### 1.1.5. Login & Registration
+### 1.1.6 Search Requirements
+		1.1.6.1 Users shall search through all topics.
+			1.1.6.1.1 Filtering by tags will be allowed.
+			1.1.6.1.2 Users will select to search through followed/not followed topics (or both).
+			1.1.6.1.3 Combining multiple search terms with Boolean operators AND, OR, NOT will be supported.
+			1.1.6.1.4 Search results will be displayed in order of relevance to search terms and users’ interests.
+			1.1.6.1.5 Search term shall contain more than 2, less than 100 characters.
+		1.1.6.2 Users shall see their previous searches.
+			1.1.6.2.1 The system shall display a link to the previous search history on the users’ search page.
+
+### 1.1.7 Rating Requirements
+		1.1.7.1 Students shall rate teachers.
+			1.1.7.1.1 Rating system shall be scaled from 1 to 5. 1 is unsufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.
+			1.1.7.1.2 Rating shall consist of a brief summary and description.
+			1.1.7.1.3 Only registered users shall rate teachers.
+			1.1.7.1.4 
+		1.1.7.2 The system should give recommendations to students about topics and teachers.
+			1.1.7.2.1 Students should see their recommendations on their homepage.
+			1.1.7.2.2 The system give recommendations according to the past activity of the student.
+
+### 1.1.8 Notification Requirements
+		1.1.8.1 The sytem shall send rating notifications to users.
+			1.1.8.1.1 Users shall customize this setting.
+			1.1.8.1.2 Only registered students shall rate.
+		1.1.8.2 The sytem shall send teachers’ feedbacks to students
+		1.1.8.3 The system shall send notifications whenever a user’s followed teacher creates new content.
+
+### 1.1.9 Comment Requirements
+		1.1.9.1 Teachers shall delete comments that contain foul language.
+			1.1.9.1.1 Teachers shall delete comments belonging to only his/her courses.
+			1.1.9.1.2 Students shall not delete or hide comments.
+		1.1.9.2 The students shall put comments or questions on materials.
+			1.1.9.2.1 Only registered students can put comments or questions.
+		1.1.9.3 Users shall be able to save selected comments.
+			1.1.9.3.1 Saved comments shall be accessed from user’s page.
 
 ###User Interaction Requirements
 1.The application shall give users opportunity to follow other users.
@@ -89,7 +124,6 @@
 2.The application should give users opportunity to list the topics they are following. (nonfunctional)  
 3.The application shall give users opportunity to edit their profile settings.  
 4.The application shall give users opportunity to be promoted to a teacher.  
-
 
 
 
