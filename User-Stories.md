@@ -49,6 +49,7 @@ Below are user stories grouped in accordance with themes
 
 1. As a user, I want to follow other users who are interested in topics as mine so that I can see the topics other people preferring. 
 * As a student, I want to be able to follow topics, teachers and other students so that in case of new activity such as new topic material, new discussion, new topics I can get notified.
+* As a user, I want to be able to send messages to other users and get messages from other users so that I can instantly communicate about certain topics I have in my mind.
 
 # Account
 
