@@ -1,6 +1,6 @@
 # 1.Website Requirements  
 ## 1.1 Functional Requirements  
-### 1.1.1 Topic Management Requirements  
+### 1.1.1 Topic Management  
 * **1.1.1.1 Teachers shall create new topics**  
   * 1.1.1.1.1 Teacher shall give the name of the topic  
   * 1.1.1.1.2 Teacher shall give the keywords related to its topic  
@@ -44,7 +44,7 @@
   * 1.1.1.7.2 Visualizations shall be downloadable as image files.  
         * 1.1.1.7.2.1 Image file may be in .jpeg or .png formats.  
 
-### 1.1.2 Learning Requirements
+### 1.1.2 Learning
 * **1.1.2.1 The system shall take topic preferences from the students.**  
   * 1.1.2.1.1 The system shall show the preferred topics on the homepage of the student.  
   * 1.1.2.1.2 Student shall set his/her preferred topic by searching for it.  
@@ -55,7 +55,7 @@
   * 1.1.2.3.1 If user specifies the topics of the test, the system shall provide a test about those topics.  
   * 1.1.2.3.2 If user doesn’t specify any topics, the system shall provide a test about the user’s 5 most visited topics.  
 
-### 1.1.3 User Interaction Requirements 
+### 1.1.3 User Interaction 
 * **1.1.3.1 System shall allow users to follow other users.**  
   * 1.1.3.1.1 Followed user shall accept the follow request from the follower.  
 * **1.1.3.2 System shall allow students to follow their selected topics.**  
@@ -77,7 +77,15 @@
   * 1.1.4.4.1 The system shall notify the user of their promotion.  
 
 ### 1.1.5. Login & Registration
-### 1.1.6 Search Requirements
+* **1.1.5.1 Users should be able to login both with their usernames and their e-mail passwords accompanied by their passwords.**  
+* **1.1.5.2 Users should get a new password when they wish by going through the steps of _Forgot Your Password_ mechanism.**  
+  * 1.1.5.2.1 _Forgot Your Password_ mechanism should require e-mail confirmation.  
+* **1.1.5.3 Non-registered users shall be given the option to signup as a teacher to the system.**  
+* **1.1.5.4 The system require a two-step sign-up mechanism from teachers.**  
+  * 1.1.5.4.1 In the first step, the user shall provide his/her e-mail address.  
+  * 1.1.5.4.2 In the second step, the user shall enter the one-time-pass sent to his/her e-mail.  
+
+### 1.1.6 Search
 * **1.1.6.1 Users shall search through all topics.**  
   * 1.1.6.1.1 Filtering by tags will be allowed.  
   * 1.1.6.1.2 Users will select to search through followed/not followed topics (or both).  
@@ -87,7 +95,7 @@
 * **1.1.6.2 Users shall see their previous searches.**  
   * 1.1.6.2.1 The system shall display a link to the previous search history on the users’ search page.  
 
-### 1.1.7 Rating Requirements
+### 1.1.7 Rating
 * **1.1.7.1 Students shall rate teachers.**  
   * 1.1.7.1.1 Rating system shall be scaled from 1 to 5. 1 is unsufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.  
   * 1.1.7.1.2 Rating shall consist of a brief summary and description.  
@@ -96,14 +104,14 @@
   * 1.1.7.2.1 Students should see their recommendations on their homepage.  
   * 1.1.7.2.2 The system give recommendations according to the past activity of the student.  
 
-### 1.1.8 Notification Requirements
+### 1.1.8 Notification
 * **1.1.8.1 The sytem shall send rating notifications to users.**  
   * 1.1.8.1.1 Users shall customize this setting.  
   * 1.1.8.1.2 Only registered students shall rate.  
 * **1.1.8.2 The sytem shall send teachers’ feedbacks to students**  
 * **1.1.8.3 The system shall send notifications whenever a user’s followed teacher creates new content.**  
 
-### 1.1.9 Comment Requirements
+### 1.1.9 Comment
 * **1.1.9.1 Teachers shall delete comments that contain foul language.**  
   * 1.1.9.1.1 Teachers shall delete comments belonging to only his/her courses.  
   * 1.1.9.1.2 Students shall not delete or hide comments.  
@@ -115,11 +123,11 @@
 
 ## 1.2 Non-functional Requirements
 
-### 1.2.1 Availability Requirements
+### 1.2.1 Availability
 * **1.2.1.1 The system shall have Turkish and English support.**  
 * **1.2.1.2 Web client shall be compatible with Google Chrome, Mozilla Firefox, Safari and Internet Explorer.**  
 
-### 1.2.2 Security Requirements
+### 1.2.2 Security
 * **1.2.2.1 All materials uploaded to the system shall be encrypted.**  
 
 # 2.Mobile Application Requirements
