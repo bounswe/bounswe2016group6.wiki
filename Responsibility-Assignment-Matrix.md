@@ -1,1 +1,1 @@
-[RAM](https://drive.google.com/open?id=0B2Mz5sd5yWUTSE5LUVc5bkNiSGM)
+You can find Responsibility Assignment Matrix from here: [RAM](https://drive.google.com/open?id=0B2Mz5sd5yWUTSE5LUVc5bkNiSGM)
