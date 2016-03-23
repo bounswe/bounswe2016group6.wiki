@@ -88,11 +88,11 @@ The system is a Web and Android application that involves creating a learning sp
 * **1.1.3.1 System shall allow users to follow other users.**  
   * 1.1.3.1.1 Followed user shall accept the follow request from the follower.  
 * **1.1.3.2 System shall allow students to follow their selected topics.**  
-* **1.1.3.3 System shall allow users tol send messages to other users and receive messages from other users.**  
+* **1.1.3.3 System shall allow users to send messages to other users and receive messages from other users.**  
   * 1.1.3.3.1 Users can only send messages to users that they are following.  
 
 ### 1.1.4 Account
-* **1.1.4.1Users shall be able to deactivate their accounts.**  
+* **1.1.4.1 Users shall be able to deactivate their accounts.**  
   * 1.1.4.1.1. The system shall provide users with a “deactivate your account” page, under profile page.  
   * 1.1.4.1.2. Users shall have to retype their password to deactivate their account.  
   * 1.1.4.1.3. The system shall delete all previous user information about deactivated accounts.  
