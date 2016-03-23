@@ -102,7 +102,7 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.4.3.1 Users shall select whether they want to share their real name.  
   * 1.1.4.3.2 Users shall select whether they want to share their e-mail address.  
   * 1.1.4.3.3 Users shall select whether they want to display their topics of interest.  
-* **1.1.4.4 Students shall be automatically promoted to teacher status if they have more than 10 answers which are teacher-endorsed, or upvoted by more than 50% of their classmates.**  
+* **1.1.4.4 Students shall be automatically promoted to teacher status if they have more than 10 answers which are teacher-endorsed, or up-voted by more than 50% of their classmates.**  
   * 1.1.4.4.1 The system shall notify the user of their promotion.  
 
 ### 1.1.5. Login & Registration
@@ -126,7 +126,7 @@ The system is a Web and Android application that involves creating a learning sp
 
 ### 1.1.7 Rating
 * **1.1.7.1 Students shall rate teachers.**  
-  * 1.1.7.1.1 Rating system shall be scaled from 1 to 5. 1 is unsufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.  
+  * 1.1.7.1.1 Rating system shall be scaled from 1 to 5. 1 is insufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.  
   * 1.1.7.1.2 Rating shall consist of a brief summary and description.  
   * 1.1.7.1.3 Only registered users shall rate teachers.  
 * **1.1.7.2 The system should give recommendations to students about topics and teachers.**  
@@ -134,10 +134,10 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.7.2.2 The system give recommendations according to the past activity of the student.  
 
 ### 1.1.8 Notification
-* **1.1.8.1 The sytem shall send rating notifications to users.**  
+* **1.1.8.1 The system shall send rating notifications to users.**  
   * 1.1.8.1.1 Users shall customize this setting.  
   * 1.1.8.1.2 Only registered students shall rate.  
-* **1.1.8.2 The sytem shall send teachers’ feedbacks to students**  
+* **1.1.8.2 The system shall send teachers’ feedbacks to students**  
 * **1.1.8.3 The system shall send notifications whenever a user’s followed teacher creates new content.**  
 
 ### 1.1.9 Comment
@@ -166,7 +166,7 @@ The system is a Web and Android application that involves creating a learning sp
   * 2.1.2.1 Push notifications shall be used to inform the user instantly.  
   * 2.1.2.2 Users shall be able to disable the system notifications through settings.  
 * **2.1.3 Users shall be able to reach content offline.**
-  * 2.1.3.1 copyright of contents shall be protected by encryption mechanism for offline files.   
+  * 2.1.3.1 Copyright of contents shall be protected by encryption mechanism for offline files.   
   * 2.1.3.2 Offline files should only be accessible by mobile application to prevent stealing contents.  
   * 2.1.3.3 The content that user is currently working on should be accessed offline.  
 
