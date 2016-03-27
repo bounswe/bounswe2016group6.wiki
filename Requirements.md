@@ -4,8 +4,8 @@ The system is a Web and Android application that involves creating a learning sp
 ##Glossary
 **System:** Software that can be used through the web or mobile applications.  
 **Unregistered User (Guest):** A user who use the system without log in.  
-**Registered User1 (Student):** A user who use the system by registering and login to the system as a student.  
-**Registered User2(Teacher):** A user who use the system by registering and login to the system as a teacher.  
+**Registered User1 (Student):** A user who use the system by registering and login to the system as a student. Students do not have the privilege of creating new topics but can contribute to already created topics.  
+**Registered User2(Teacher):** A user who use the system by registering and login to the system as a teacher. Teachers can create new topics and can also contribute to topics created by other teachers.  
 **Profile:** A brief description that provides information about user with photos, personal interests, post history, etc.  
 **Administrator:** A person who has full access to the system and responsible for managing and supporting the system.  
 **Moderator:** A person who has a full access to monitor all the topics/contents and responsible for whether approve a content or a topic.  
