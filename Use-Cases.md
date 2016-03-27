@@ -39,6 +39,7 @@ to these keywords for better understanding of the use cases in our
 
 **Constraints**:  
 * Recommendation shouldn’t have a limit. As user asks for more recommendations, the system shall generate more.
+
 **Comments**:  
 * "Recommended for you" box should show one recommendation at a time. User should be able to skip through them by clicking next and previous buttons.  
 * Recommendation algorithm will choose posts with higher rating values among the related posts.  
@@ -524,7 +525,6 @@ rater user.
 * None  
   
 ###27. Change Language  
-24. Use Case :  
 **Actor(s)**: Everyone visiting the page
 
 **Goal**: To change the language of the system in order to understand what is going on.
