@@ -129,9 +129,12 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.7.1.1 Rating system shall be scaled from 1 to 5. 1 is insufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.  
   * 1.1.7.1.2 Rating shall consist of a brief summary and description.  
   * 1.1.7.1.3 Only registered users shall rate teachers.  
-* **1.1.7.2 The system should give recommendations to students about topics and teachers.**  
-  * 1.1.7.2.1 Students should see their recommendations on their homepage.  
-  * 1.1.7.2.2 The system give recommendations according to the past activity of the student.  
+* **1.1.7.2 Registered users shall rate topics and comments created by other users.**  
+  * 1.1.7.2.1 Rating of topics and comments shall be based on upvotes and downvotes.  
+  * 1.1.7.2.2 User must have contributed to at least 5 different topics in order to vote other user's topics or comments.  
+* **1.1.7.3 The system should give recommendations to students about topics and teachers.**  
+  * 1.1.7.3.1 Students should see their recommendations on their homepage.  
+  * 1.1.7.3.2 The system give recommendations according to the past activity of the student.  
 
 ### 1.1.8 Notification
 * **1.1.8.1 The system shall send rating notifications to users.**  
