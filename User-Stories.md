@@ -86,8 +86,10 @@ Below are user stories grouped in accordance with themes
   - Only registered students can rate.
   - Only students with a rating higher than a specified threshold can rate.
 * As a student, I also want to be rated by other students so that I can see whether I’m being helpful to discussions.
-* As a teacher, I want my topcs that are highly rated by students to be displayed on my main page so that the visitors of my page can easily see which of my topics are more popular.
+* As a teacher, I want my topics that are highly rated by students to be displayed on my main page so that the visitors of my page can easily see which of my topics are more popular.
 * As a student, I want to get recommendations high rating about topics and users related to my learning activity  so that I can learn new topics related to my interests in a better way.
+* As a registered user, I want my posts (topics or comments) to be rated by other registered users so that I can get feedback about the quality and informativeness of my posts.
+  - Feedback about topics and posts will be based on upvotes and downvotes.
 
 # Notification
 
