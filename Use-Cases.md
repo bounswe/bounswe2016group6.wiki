@@ -1,8 +1,8 @@
 ##Summary  
-Use cases for our project are shown in this document. In many of the use cases,  
-there are references to keywords that are defined for our project. You can refer  
-to these keywords for better understanding of the use cases in our  
-[glossary](https://github.com/bounswe/bounswe2016group6/wiki/Requirements#glossary).  
+Use cases for our project are shown in this document. In many of the use cases,
+there are references to keywords that are defined for our project. You can refer
+to these keywords for better understanding of the use cases in our
+[glossary](https://github.com/bounswe/bounswe2016group6/wiki/Requirements#glossary).
   
 ##Use Cases  
   
