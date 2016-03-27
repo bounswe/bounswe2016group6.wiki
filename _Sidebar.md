@@ -27,6 +27,11 @@
 * [User Stories] (https://github.com/bounswe/bounswe2016group6/wiki/User-Stories)  
 * [Domain Analysis] (https://github.com/bounswe/bounswe2016group6/wiki/Domain-Analysis)  
 
+---
+
+### Project Design
+* [Use Cases](https://github.com/bounswe/bounswe2016group6/wiki/Use-Cases)  
+
 ---  
 
 ### Initial Plan
