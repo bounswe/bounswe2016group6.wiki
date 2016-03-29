@@ -288,7 +288,7 @@ rater user.
 * Image format = .jpeg, .bmp, .png, .gif  
 * Document format = .pdf, .doc, .docx, .txt  
   
-![add_new_content](https://drive.google.com/open?id=0B2Mz5sd5yWUTMXllaDdFaFNHWTQ)
+![add_new_content](http://imgur.com/Rmdjq3a)
 
 ###14. Add a Comment  
 **Actor(s)**: Registered User
