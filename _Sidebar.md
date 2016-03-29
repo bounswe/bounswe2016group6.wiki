@@ -40,7 +40,12 @@
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group6/wiki/Responsibility-Assignment-Matrix)
 * [Communication Plan](https://github.com/bounswe/bounswe2016group6/wiki/Communication-Plan)
 
----  
+--- 
+
+### Diagrams
+* [Class Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Sequence-Diagrams)
+* [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)
 
 ### Members
 * [Ahmet Zorer] (https://github.com/bounswe/bounswe2016group6/wiki/Ahmet-Zorer)  
