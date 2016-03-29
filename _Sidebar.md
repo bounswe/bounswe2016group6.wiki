@@ -17,7 +17,7 @@
 * [Meeting 4 - 07.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-4:-07.03.2016)
 * [Meeting 5 - 14.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-5:-14.03.2016)
 * [Meeting 6 - 15.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-6:-15.03.2016)
-
+* [Meeting 7 - 29.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-7:-29.03.2016)
 ---  
 
 ### User Stories and Requirements
