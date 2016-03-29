@@ -5,7 +5,7 @@ to these keywords for better understanding of the use cases in our
 [glossary](https://github.com/bounswe/bounswe2016group6/wiki/Requirements#glossary).
 
 ##Use Case Diagram
-![Use Case Diagram](http://i.imgur.com/tFxcQK5.png)  
+![Use Case Diagram](http://i.imgur.com/ojoPff5.png)  
 
 ##Use Cases  
   
@@ -19,12 +19,12 @@ to these keywords for better understanding of the use cases in our
 
 **Steps**:  
 * User writes a title in the text box that is near search button to search a topic.  
-* User clicks the "search" button.
+* User clicks the **search** button.
 
 **Postconditions**:  
 * System returns topics that are related to the searched text according to title, tags and content.  
 * System also returns the topics which are semantically related to the searched text.  
-* If there is no topic that are related to this title, system returns an empty page which contains "not found any result" message.  
+* If there is no topic that are related to this title, system returns an empty page which contains **not found any result** message.  
   
 ###2. Getting Recommendations  
 **Actor(s)**: Registered user
@@ -32,10 +32,10 @@ to these keywords for better understanding of the use cases in our
 **Goal**: User gets recommendation from the system in order to find his preferred topics more easily
 
 **Preconditions**:  
-* User should’ve set topic preferences or should have viewed at least 5 different topics.
+* User should have set topic preferences or should have viewed at least 5 different topics.
 
 **Steps**:  
-* User will see recommended topics in “Recommended For You” part in his/her homepage.
+* User will see recommended topics in **Recommended For You** part in his/her homepage.
 
 **Postconditions**:  
 * Topics from recommendation part which the user is interested in will affect later reccomendations.
@@ -44,7 +44,7 @@ to these keywords for better understanding of the use cases in our
 * Recommendation shouldn’t have a limit. As user asks for more recommendations, the system shall generate more.
 
 **Comments**:  
-* "Recommended for you" box should show one recommendation at a time. User should be able to skip through them by clicking next and previous buttons.  
+* **Recommended for you** box should show one recommendation at a time. User should be able to skip through them by clicking next and previous buttons.  
 * Recommendation algorithm will choose posts with higher rating values among the related posts.  
   
 ###3. Topic Creation  
@@ -57,7 +57,7 @@ to these keywords for better understanding of the use cases in our
 * User must have teacher privilege.
 
 **Steps**:  
-* Teacher presses the “create topic” button in homepage to go to “topic creation page”.  
+* Teacher presses the **create topic** button in homepage to go to “topic creation page”.  
 * Teacher enters  
   * header of the topic  
   * short description of the topic  
@@ -87,16 +87,16 @@ to these keywords for better understanding of the use cases in our
 * Created post must belong to the user.
 
 **Steps**:  
-* User clicks the “edit post” button at the bottom of his/her post.  
+* User clicks the **edit post** button at the bottom of his/her post.  
 * The system goes to the page where user can edit his/her post.  
 * User edits/deletes the content he/she shared including all written information and media content.  
-* After the changes are done, user clicks “Save” button at the end of the edit page or presses “Enter” to save the changes.
+* After the changes are done, user clicks **Save** button at the end of the edit page or presses **Enter** to save the changes.
 
 **Postconditions**:  
 * The content in the previous topic/comment will be replaced by the new content.
 
 **Constraints**:  
-* User cannot delete all the content in a post. To delete a post, see “Delete own Post” use case.  
+* User cannot delete all the content in a post. To delete a post, see **Delete own Post** use case.  
   
 ###5. Delete Own Post  
 **Actor(s)**: Student, teacher
@@ -109,9 +109,9 @@ to these keywords for better understanding of the use cases in our
 * Created post must belong to the user.
 
 **Steps**:  
-* User clicks the “delete” button at the bottom of his/her post.  
+* User clicks the **delete** button at the bottom of his/her post.  
 * The system asks the user if he/she really wants to delete for confirmation.  
-* In case of “Yes”, the system deletes the post.
+* In case of **Yes**, the system deletes the post.
 
 **Postconditions**:  
 * The post will be deleted forever and no user will have access to it.  
@@ -133,9 +133,9 @@ to these keywords for better understanding of the use cases in our
 * Moderator should check the post and only if he/she finds it inappropriate, then the post may be deleted.
 
 **Steps**:  
-* Moderator clicks the “delete” button at the bottom of the post.  
+* Moderator clicks the **delete** button at the bottom of the post.  
 * The system asks if he/she really wants to delete for confirmation.  
-* In case of “Yes”, the system deletes the post.
+* In case of **Yes**, the system deletes the post.
 
 **Postconditions**:  
 * The post will be deleted forever and no user will have access to it.  
@@ -157,7 +157,7 @@ to these keywords for better understanding of the use cases in our
 * After topic creation, hosting teacher may press **invite collaborators** button in the topic page.  
 * An invitation will be sent to the specified user.  
 * If the user doesn’t accept the invitation, hosting teacher will be notified about the situation.  
-* If the user accepts the invation, invited teacher will be able to edit all the content in the topic he/she is invited to.
+* If the user accepts the invitation, invited teacher will be able to edit all the content in the topic he/she is invited to.
 
 **Postconditions**:  
 * The post will belong to both the hosting and the invited teacher.  
@@ -193,8 +193,8 @@ to these keywords for better understanding of the use cases in our
 
 **Steps**:  
 * User will go to the Edit page of a post  
-* User will click “edit tags” button in the Edit page  
-* User clicks “new tag” and adds a tag or clicks “remove tag” and removes a selected tag  
+* User will click **edit tags** button in the Edit page  
+* User clicks **new tag** and adds a tag or clicks **remove tag** and removes a selected tag  
 * The system will try to match the given tags with the tags in the database. If some tags differ, the system will create new tags.
 
 **Postconditions**:  
@@ -216,7 +216,7 @@ to these keywords for better understanding of the use cases in our
   * bad content  
   * unrelated tag  
   * other  
-* In case of “other”, user enters the reason behind report.  
+* In case of **other**, user enters the reason behind report.  
 * User clicks report button on the report box.  
 * Report is filed and sent for moderators to view.
 
@@ -276,9 +276,9 @@ rater user.
 
 **Steps**:  
 * Users goes to page where his/her topic/comment is.  
-* User clicks “edit” button at the end of the topic/comment.  
-* In the edit page, user clicks one of “add image”, “add video”, “add document” buttons to share the media.  
-* After the changes are done, the user clicks “save” button to save the changes made.
+* User clicks **edit** button at the end of the topic/comment.  
+* In the edit page, user clicks one of **add image**, **add video**, **add document** buttons to share the media.  
+* After the changes are done, the user clicks **save** button to save the changes made.
 
 **Postconditions**:  
 * Media is added to the post and can be seen by everyone using the system.
@@ -336,9 +336,9 @@ rater user.
 * User must have at least one topic which he/she can prepare a test for.
 
 **Steps**:  
-* User clicks “prepare a test” button in his topic’s page.  
-* A new “test preparation” page comes.  
-* User can click “add question” to add new questions  
+* User clicks **prepare a test** button in his topic’s page.  
+* A new test preparation page comes.  
+* User can click **add question** to add new questions  
   * Each question should have 5 options.  
   * User should specify at least 2 of the options for a question.  
   * Unspecified options will not be shown to the student.  
@@ -348,7 +348,7 @@ rater user.
 
 **Postconditions**:  
 * The created test will be visible to everybody.  
-* The created test will be shown under “tests” tab of the topic.
+* The created test will be shown under tests tab of the topic.
 
 **Constraints**:  
 * A test can have at most 25 questions.  
@@ -419,7 +419,7 @@ rater user.
 * User will click sign up button.  
 * User will be directed to sign up page.  
 * User will enter his e-mail address, password, desired username.  
-* If the user wants to immeadiately become a teacher, he/she will have the option to choose so.  
+* If the user wants to immediately become a teacher, he/she will have the option to choose so.  
 * User will click **sign up** button.  
 * An activation e-mail will be sent to the given e-mail address.  
 * When the user clicks to the sent link, the account will be created.
@@ -567,7 +567,8 @@ rater user.
 * Only English and Turkish languages will be supported.
 
 **Comments**:  
-* The system may remember the language preference of a user from the IP address and show all the pages in that language. (Store only the ones that change the language)  
+* The system may remember the language preference of a nonregistered user from the IP address and show all the pages in that language. (Store only the ones that change the default language)  
+* The system should remember the language preference registered user. (Store only the ones that change the default language)
   
 ###29. Save Content to Mobile App  
 **Actor(s)**: Registered user
@@ -599,11 +600,11 @@ rater user.
 **Steps**:  
 * User clicks the manage topic preferences in his profile page.  
 * To add a preference,   
-* User searches for a specific topic in the search block.  
-* User selects topics from the search results and adds them.  
+  * User searches for a specific topic in the search block.  
+  * User selects topics from the search results and adds them.  
 * To remove a preference,  
   * User selects the preferences from the list of current preferences.  
-  * User clicks remove button to remove the selected preferences.
+  * User clicks **remove** button to remove the selected preferences.
 
 **Postconditions**:  
 * User’s topic preferences must be updated according to the given input.
