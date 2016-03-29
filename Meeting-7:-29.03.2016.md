@@ -1,5 +1,5 @@
 **Location**: Bogazici University ETA roof  
-**Date**: Fri Mar 15 2016 @ 19:00
+**Date**: Tuesday Mar 29 2016 @ 19:00
 
 ## Attendies
 
