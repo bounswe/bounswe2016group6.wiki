@@ -1,3 +1,24 @@
+### Use Case 9  
+## Tagging  
+**Actor(s)**: Registered user, moderator
+
+**Goal**: To add related tags to a topic so that it can be found by other users searching for similar topics
+
+**Preconditions**:  
+* User must be logged in  
+* Only users that have edit access to a post can add/remove tags
+
+**Steps**:  
+* User will go to the Edit page of a post  
+* User will click **edit tags** button in the Edit page  
+* User clicks **new tag** and adds a tag or clicks **remove tag** and removes a selected tag  
+* The system will try to match the given tags with the tags in the database. If some tags differ, the system will create new tags.
+
+**Postconditions**:  
+* The tag will be added to the post.  
+
+![add_new_content](http://i.imgur.com/Rmdjq3a.png?1)
+
 ### Use Case 13
 ## Media Content Sharing
 **Actor(s)**: Student or teacher
