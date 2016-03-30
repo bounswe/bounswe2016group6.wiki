@@ -1,1 +1,1 @@
-[Here is our class diagram.](http://imgur.com/8WVSXUO)
+[Here is our class diagram.](http://i.imgur.com/8WVSXUO.jpg)
