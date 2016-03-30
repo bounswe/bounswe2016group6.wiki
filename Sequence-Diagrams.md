@@ -17,7 +17,7 @@
 **Postconditions**:  
 * The tag will be added to the post.  
 
-![add_new_content](http://i.imgur.com/Rmdjq3a.png?1)
+![add_remove_tag](http://imgur.com/KxMXrcL.png)
 
 ### Use Case 13
 ## Media Content Sharing
