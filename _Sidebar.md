@@ -32,6 +32,9 @@
 
 ### Project Design
 * [Use Cases](https://github.com/bounswe/bounswe2016group6/wiki/Use-Cases)  
+* [Class Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Class-Diagrams)  
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Sequence-Diagrams)  
+* [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)
 
 ---  
 
@@ -41,11 +44,6 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2016group6/wiki/Communication-Plan)
 
 --- 
-
-### Diagrams
-* [Class Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Class-Diagrams)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Sequence-Diagrams)
-* [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)
 
 ###Milestones
 * [Milestone Report 1](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Reports)
