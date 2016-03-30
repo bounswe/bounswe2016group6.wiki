@@ -21,6 +21,11 @@
 
 ---  
 
+### Customer Meetings    
+* [Customer Meeting 1 - 29.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Customer-Meeting-1:-29.03.2016) 
+
+---
+
 ### User Stories and Requirements
 * [Requirements] (https://github.com/bounswe/bounswe2016group6/wiki/Requirements) 
 * [Themes/Features] (https://github.com/bounswe/bounswe2016group6/wiki/Themes)  
