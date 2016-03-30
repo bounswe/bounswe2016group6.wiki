@@ -1,4 +1,4 @@
-# Milestone 1 at 01.04.2016
+# Milestone 1 at 15.03.2016
 ## Completion of Requirements and Initial Project Plan
 
 ####Motivation
@@ -18,7 +18,7 @@ Furthermore, we also included the initial project plan to the milestone as both 
 
 We met the objectives i.e. completed requirements and charts including Responsibility Assignment Matrix, Communication Plan and Project Plan.
 
-# Milestone 2 at 22.04.2016
+# Milestone 2 at 07.04.2016
 ## Completion of UML Diagrams
 
 ####Motivation
