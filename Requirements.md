@@ -4,8 +4,8 @@ The system is a Web and Android application that involves creating a learning sp
 ##Glossary
 **System:** Software that can be used through the web or mobile applications.  
 **Unregistered User (Guest):** A user who use the system without log in.  
-**Registered User1 (Student):** A user who use the system by registering and login to the system as a student. Students do not have the privilege of creating new topics but can contribute to already created topics.  
-**Registered User2(Teacher):** A user who use the system by registering and login to the system as a teacher. Teachers can create new topics and can also contribute to topics created by other teachers.  
+**Student:** A user who use the system by registering and login to the system as a student. Students do not have the privilege of creating new topics but can contribute to already created topics.  
+**Teacher:** A user who use the system by registering and login to the system as a teacher. Teachers can create new topics and can also contribute to topics created by other teachers.  
 **Profile:** A brief description that provides information about user with photos, personal interests, post history, etc.  
 **Administrator:** A person who has full access to the system and responsible for managing and supporting the system.  
 **Moderator:** A person who has a full access to monitor all the topics/contents and responsible for whether approve a content or a topic.  
@@ -38,16 +38,16 @@ The system is a Web and Android application that involves creating a learning sp
      * 1.1.1.1.4.1 Whenever a topic is viewed, its teacher shall be seen  
      * 1.1.1.1.4.2 Whenever a teacher is viewed, all of his/her topics shall be seen  
    * 1.1.1.1.5 The system shall associate related topics  
-   * 1.1.1.1.5.1 The system shall associate related topics via semantic tagging  
+     * 1.1.1.1.5.1 The system shall associate related topics via semantic tagging  
 * **1.1.1.2 Teachers shall teach topics cooperatively with other teachers.**  
   * 1.1.1.2.1 The system shall provide cooperative teaching mechanism.  
-  * 1.1.1.2.2 All teachers in the cooperation shall share materials.  
 * **1.1.1.3 Teachers shall create materials about a topic.**  
   * 1.1.1.3.1 Materials related to a topic shall only be seen under that topic.  
   * 1.1.1.3.2 Materials may be written documents.  
     * 1.1.1.3.2.1 Documents shall be in .pdf, .doc, .docx, .txt formats  
   * 1.1.1.3.3 Materials may be images.  
     * 1.1.1.3.3.1 Images shall be in .jpeg, .png, .bmp, .gif formats  
+    * 1.1.1.3.3.2 Image size shall be less than 10 Megabytes  
   * 1.1.1.3.4 Materials may be videos.  
     * 1.1.1.3.4.1 Videos shall be in .mp4, .avi, .mpeg formats.  
     * 1.1.1.3.4.2 Video size shall be less than 1 Gigabytes  
@@ -72,6 +72,7 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.1.7.1 Feedback shall consist of number of visitors, popularity, rating.  
   * 1.1.1.7.2 Visualizations shall be downloadable as image files.  
         * 1.1.1.7.2.1 Image file may be in .jpeg or .png formats.  
+* **1.1.1.8 The system shall send notifications whenever a user’s followed teacher creates new content.**  
 
 ### 1.1.2 Learning
 * **1.1.2.1 The system shall take topic preferences from the students.**  
@@ -86,7 +87,7 @@ The system is a Web and Android application that involves creating a learning sp
 
 ### 1.1.3 User Interaction 
 * **1.1.3.1 System shall allow users to follow other users.**  
-  * 1.1.3.1.1 Followed user shall accept the follow request from the follower.  
+  * 1.1.3.1.1 Followed user shall be able to accept or reject the follow request from the follower.  
 * **1.1.3.2 System shall allow students to follow their selected topics.**  
 * **1.1.3.3 System shall allow users to send messages to other users and receive messages from other users.**  
   * 1.1.3.3.1 Users can only send messages to users that they are following.  
@@ -104,13 +105,20 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.4.3.3 Users shall select whether they want to display their topics of interest.  
 * **1.1.4.4 Students shall be automatically promoted to teacher status if they have more than 10 answers which are teacher-endorsed, or up-voted by more than 50% of their classmates.**  
   * 1.1.4.4.1 The system shall notify the user of their promotion.  
+* **1.1.4.5 The system shall send rating notifications to users.**  
+  * 1.1.4.5.1 Users shall customize this setting.  
 
 ### 1.1.5. Login & Registration
-* **1.1.5.1 Users should be able to login both with their usernames and their e-mail passwords accompanied by their passwords.**  
+* **1.1.5.1 Users may login with either of**
+  * username and password
+  * e-mail and password
+  * Google account
+  * Facebook account
 * **1.1.5.2 Users should get a new password when they wish by going through the steps of _Forgot Your Password_ mechanism.**  
   * 1.1.5.2.1 _Forgot Your Password_ mechanism should require e-mail confirmation.  
+  TODO: Explain forgot your password mechanism
 * **1.1.5.3 Non-registered users shall be given the option to signup as a teacher to the system.**  
-* **1.1.5.4 The system require a two-step sign-up mechanism from teachers.**  
+* **1.1.5.4 The system shall require a two-step sign-up mechanism from users.**  
   * 1.1.5.4.1 In the first step, the user shall provide his/her e-mail address.  
   * 1.1.5.4.2 In the second step, the user shall enter the one-time-pass sent to his/her e-mail.  
 
@@ -136,28 +144,28 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.7.3.1 Students should see their recommendations on their homepage.  
   * 1.1.7.3.2 The system give recommendations according to the past activity of the student.  
 
-### 1.1.8 Notification
-* **1.1.8.1 The system shall send rating notifications to users.**  
-  * 1.1.8.1.1 Users shall customize this setting.  
-  * 1.1.8.1.2 Only registered students shall rate.  
-* **1.1.8.2 The system shall send teachers’ feedbacks to students**  
-* **1.1.8.3 The system shall send notifications whenever a user’s followed teacher creates new content.**  
-
-### 1.1.9 Comment
-* **1.1.9.1 Teachers shall delete comments that contain foul language.**  
-  * 1.1.9.1.1 Teachers shall delete comments belonging to only his/her courses.  
-  * 1.1.9.1.2 Students shall not delete or hide comments.  
-* **1.1.9.2 The students shall put comments or questions on materials.**  
-  * 1.1.9.2.1 Only registered students can put comments or questions.  
-* **1.1.9.3 Users shall be able to save selected comments.**  
-  * 1.1.9.3.1 Saved comments shall be accessed from user’s page.  
+### 1.1.8 Comment
+* **1.1.8.1 Teachers shall be able to delete comments belonging to his/her topic**
+  * 1.1.8.1.1 Teachers shall not delete comments not belonging to their topics.  
+* **1.1.8.2 The students shall put comments or questions on materials.**  
+  * 1.1.8.2.1 Only registered students can put comments or questions.  
+* **1.1.8.3 Users shall be able to save selected comments.**  
+  * 1.1.8.3.1 Saved comments shall be accessed from user’s page.  
 
 
 ## 1.2 Non-functional Requirements
 
 ### 1.2.1 Availability
 * **1.2.1.1 The system shall have Turkish and English support.**  
-* **1.2.1.2 Web client shall be compatible with Google Chrome, Mozilla Firefox, Safari and Internet Explorer.**  
+* **1.2.1.2 Web client shall be compatible with**
+  * Google Chrome version 49.0.2623
+  * Mozilla Firefox version 45.0.1
+  * Safari version 9.1
+  * Internet Explorer version 11
+* **1.2.1.3 The system shall be available to users 99% of the time.**
+* **1.2.1.4 In the event of a failure, the system shall be up within 2 hours.**
+* **1.2.1.5 There shall be weekly backups of the system.**
+* **1.2.1.6 All passwords stored in the database must be hashed and encrypted.**
 
 ### 1.2.2 Security
 * **1.2.2.1 All materials uploaded to the system shall be encrypted.**  
@@ -174,6 +182,6 @@ The system is a Web and Android application that involves creating a learning sp
   * 2.1.3.3 The content that user is currently working on should be accessed offline.  
 
 ### 2.2 Non-Functional Requirements:
-* **2.2.1 The mobile application shall be run on ios and android.**
-* **2.2.2 Android application shall be implemented using Java language.**
+* **2.2.1 The mobile application shall be able to run on Android.**
+* **2.2.2 Android application shall be implemented using Java.**
 * **2.2.3 Android application shall be compatible with minimum API level 16.**
