@@ -1,8 +1,11 @@
+# **An Exploratory Learning Platform**
+
+<img src="http://theleadershipprogram.com/wp-content/uploads/2015/04/puzzle.jpg" height="578" width="888">  
+
 ## Introduction
 Welcome to the wiki page of CMPE352 Spring 2016 course project at Bogazici University! We are developing a learning platform where students and teachers can interact in much more free and meaningful ways then the ways in traditional teaching methods. The concept of a teacher and student is much more loose in the sense that anyone teaching anything is a teacher and anyone learning anything is a student. These loose meanings in teacher and student concepts allow us to create much more creative learning environments.
 
 If you are interested in what you have heard so far, read on! You can see the [recent news](https://github.com/bounswe/bounswe2016group6/wiki#recent-news) about our project and follow what is going on, navigate our project index on the right or continue reading on to have a better idea of the project. Regardless, have fun in your stay and of course, you are very much welcomed to contribute to any part of the project, so don't hesitate to do so!
-
 ## Recent News
 * Work on website mockups have started! Keep up with it by checking the [mockup page](https://github.com/bounswe/bounswe2016group6/wiki/Website-Mockups).
 * We have started the work on the design of the project. You can follow the project design by following the links:
@@ -10,10 +13,6 @@ If you are interested in what you have heard so far, read on! You can see the [r
   * [Class Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Class-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Sequence-Diagrams)
   * [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)
-
-# **An Exploratory Learning Platform**
-
-<img src="http://theleadershipprogram.com/wp-content/uploads/2015/04/puzzle.jpg" height="578" width="888">  
 
 ## Overview
 
