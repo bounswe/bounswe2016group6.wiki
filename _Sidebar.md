@@ -39,7 +39,8 @@
 * [Use Cases](https://github.com/bounswe/bounswe2016group6/wiki/Use-Cases)  
 * [Class Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Class-Diagrams)  
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Sequence-Diagrams)  
-* [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)
+* [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)  
+* [Website Mockups](https://github.com/bounswe/bounswe2016group6/wiki/Website-Mockups)
 
 ---  
 
