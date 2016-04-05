@@ -25,6 +25,13 @@
 * Changes to the requirements has been underlined.
 
 ## What will be done after meeting
+
+* **Ahmet Zorer**: Combining all the final mockups
+* **Azmi Özgen**: Continue the work on reviewing the requirements
+* **Erhan Çağırıcı**: Updating the project plan
+* **Eşref Özdemir**: Updating customer meeting notes
+* **Utku Alhan**: Reviewing the class diagrams
+
 #### Mockups
 * **Erhan Cağırıcı**: Topic creation
 * **Ahmet Zorer**: Home page for logged in user and guest
@@ -32,12 +39,5 @@
 * **Muaz Ekici**: Viewing posts
 * **Eşref Özdemir**: Basic and advanced search
 * **Ali Can Erkılıç**: Reports
-
-* **Ahmet Zorer**: Combining all the final mockups
-* **Azmi Özgen**: Continue the work on reviewing the requirements
-* **Erhan Çağırıcı**: Updating the project plan
-* **Eşref Özdemir**: Updating customer meeting notes
-* **Utku Alhan**: Reviewing the class diagrams
-all team members review
 
 _Every group member should start the work on creation of missing sequence diagrams and reviewing the project design_ 
