@@ -8,6 +8,9 @@
 ![signup login](http://imgur.com/1IB4mPT.png)
 * signup part appears after an user clicks signup button on left side
 
+##Profile Page
+![profile page](http://imgur.com/AmaZhuL.jpg)
+
 ##Topic Page  
 ![topic](http://imgur.com/Ml2ycF6.jpg "Head") 
 
