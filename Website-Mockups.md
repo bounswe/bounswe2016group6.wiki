@@ -1,15 +1,8 @@
-##Home Page (Registered User)
+##Landing Page of Registered User
 ![home page](http://imgur.com/wGJM9BL.jpg)
 
-##Home Page (Guest)  
+##Landing Page of Guest User
 ![guest home page](http://imgur.com/OhpX3iK.jpg)
-
-##Signup & Login
-![signup login](http://imgur.com/1IB4mPT.png)
-* signup part appears after an user clicks signup button on left side
-
-##Profile Page
-![profile page](http://imgur.com/AmaZhuL.jpg)
 
 ##Topic Page  
 ![topic](http://imgur.com/Ml2ycF6.jpg "Head") 
@@ -19,4 +12,13 @@
 
 ##Search Page
 ![search](http://imgur.com/cFBt4y0.jpg)
+
+##Signup & Login
+![signup login](http://imgur.com/1IB4mPT.png)
+* signup part appears after an user clicks signup button on left side
+
+##Profile Page
+![profile page](http://imgur.com/AmaZhuL.jpg)
+
+
 
