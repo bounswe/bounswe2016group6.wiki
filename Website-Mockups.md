@@ -3,4 +3,4 @@
 ##Home Page (Guest)  
 ![guest home page](http://imgur.com/OhpX3iK.jpg)
 ##Topic Page  
-![alt text](http://i.imgur.com/zpQ2sLN.jpg "Head")  
+![topic](http://imgur.com/Ml2ycF6.jpg "Head")  
