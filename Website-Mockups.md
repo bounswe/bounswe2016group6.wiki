@@ -18,7 +18,7 @@
 * signup part appears after an user clicks signup button on left side
 
 ##Profile Page
-![profile page](http://imgur.com/AmaZhuL.jpg)
+![profile page](http://imgur.com/KpeLIjn.jpg)
 
 
 
