@@ -34,5 +34,6 @@ Completing the UML diagrams of is a major step in determining the overall design
 * Activity Diagram – The overall behavior of our system. 
 * Sequence Diagrams – Sequence diagrams for all use cases.
 
-
+####Assessment:
+We were 2 weeks behind in completing all the UML diagrams. Currently, use cases, class diagrams and some activity diagrams are finished. We weren't able to create sequence diagrams for all of the use cases. Instead, we have prepared sequence diagrams for three main use cases.
 
