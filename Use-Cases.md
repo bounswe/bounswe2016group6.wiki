@@ -18,7 +18,14 @@ to these keywords for better understanding of the use cases in our
 * None
 
 **Steps**:  
-* User writes a title in the text box that is near search button to search a topic.  
+* User selects either of basic or advanced search options.  
+* If user selects **basic search**, he/she enters what he/she wants to search for and clicks **search** button.
+* If user selects **advanced search**, he/she enters what he/she wants to search for and also selects any of the options below  
+  * User may select where to search for (users, topics, comments).  
+  * User may select which one of video, image, document to be included in the returned topics.  
+  * User may select min and max ratings to search for topics.  
+  * User may check the logical expression checkbox in order to use **AND**, **OR**, **NOT** logical operators.
+  * User may select an interval in which to search for topics.  
 * User clicks the **search** button.
 
 **Postconditions**:  
