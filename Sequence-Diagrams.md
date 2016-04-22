@@ -23,7 +23,7 @@
 * System also returns the topics which are semantically related to the searched text.  
 * If there is no topic that are related to this title, system returns an empty page which contains **not found any result** message.  
 
-![under construction](http://static1.squarespace.com/static/5403b8bae4b0903f2ff82cae/t/56de7015b09f95100c0c9580/1457418264905/)
+![search sequence diagram](http://i.imgur.com/Z1TpqqJ.png)
 
 ### Use Case 9  
 ## Tagging  
