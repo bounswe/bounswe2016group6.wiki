@@ -1,3 +1,30 @@
+###Use Case 1
+## Searching
+**Actor(s)**: Guest or Registered User.
+
+**Goal**: Searching a topic in the system.
+
+**Preconditions**:  
+* None
+
+**Steps**:  
+* User selects either of basic or advanced search options.  
+* If user selects **basic search**, he/she enters what he/she wants to search for and clicks **search** button.
+* If user selects **advanced search**, he/she enters what he/she wants to search for and also selects any of the options below  
+  * User may select where to search for (users, topics, comments).  
+  * User may select which one of video, image, document to be included in the returned topics.  
+  * User may select min and max ratings to search for topics.  
+  * User may check the logical expression checkbox in order to use **AND**, **OR**, **NOT** logical operators.
+  * User may select an interval in which to search for topics.  
+* User clicks the **search** button.
+
+**Postconditions**:  
+* System returns topics that are related to the searched text according to title, tags and content.  
+* System also returns the topics which are semantically related to the searched text.  
+* If there is no topic that are related to this title, system returns an empty page which contains **not found any result** message.  
+
+![under construction](http://static1.squarespace.com/static/5403b8bae4b0903f2ff82cae/t/56de7015b09f95100c0c9580/1457418264905/)
+
 ### Use Case 9  
 ## Tagging  
 **Actor(s)**: Registered user, moderator
