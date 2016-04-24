@@ -5,7 +5,7 @@
 ![guest home page](http://imgur.com/OhpX3iK.jpg)
 
 ##Topic Page  
-![topic](http://imgur.com/Ml2ycF6.jpg "Head") 
+![topic](http://i.imgur.com/Z2oZOup.jpg "Head") 
 
 ##Topic Creation
 ![topic creation](http://imgur.com/iJlJSYY.png) 
