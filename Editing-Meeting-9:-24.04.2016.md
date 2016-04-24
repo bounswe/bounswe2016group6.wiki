@@ -1,4 +1,4 @@
-**Location**: Bogazici University library study  
+**Location**: Bogazici University Library Study  
 **Date**: Sunday Apr 24 2016 @ 18:30  
 
 ## Attendies
@@ -15,29 +15,28 @@
  
 ## What was done before meeting
 
-* Every group member have done some preliminary work on the website mockups.
-* The work on project requirements review has started. It is still a work in progress.
+* Make some research about candidate implementation  and test environments.
 
 ## What was done at the meeting
-* We shared our ideas, foundings and drafts on website mockups.
+
+* Test plan interface is determined. 
+* Setup our development tomcat and MySQL servers on Amazon Web Services.
+* Setup our development environment which has:
+** GitHub Integration
+** Unit testing framework
+** Automatic documentation support (doxygen) 
 * Tasks are distributed.
-* We have determined a mockup style. Everyone will make their assigned mockups according to the determined style.
-* Changes to the requirements has been underlined.
+
 
 ## What will be done after meeting
 
-* **Ahmet Zorer**: Combining all the final mockups
-* **Azmi Özgen**: Continue the work on reviewing the requirements
-* **Erhan Çağırıcı**: Updating the project plan
-* **Eşref Özdemir**: Updating customer meeting notes
-* **Utku Alhan**: Reviewing the class diagrams
-
-#### Mockups
-* **Erhan Cağırıcı**: Topic creation
-* **Ahmet Zorer**: Home page for logged in user and guest
-* **Esra Alınca**: Profile page, Sign up, Sign in
-* **Muaz Ekici**: Viewing posts
-* **Eşref Özdemir**: Basic and advanced search
-* **Ali Can Erkılıç**: Reports
-
-_Every group member should start the work on creation of missing sequence diagrams and reviewing the project design_ 
+* **Everyone**: Make sure that everyone in our group will set the development environment in their personal computers. 
+* **Utku Alhan**: Complete activity diagram.
+* **Esra Alınca**: Prepare 5 of Test Cases.  
+* **Muaz Ekici**: Prepare 5 of Test Cases.  
+* **Alican Erkılıç**: Prepare 5 of Test Cases.  
+* **Azmi Özgen**: Prepare 5 of Test Cases.  
+* **Erhan Çağırıcı**: Prepare 5 of Test Cases. Updating the project plan.
+* **Eşref Özdemir, Ahmet Zorer**: Prepare a guide which teachs how to set the development environment in our personal computers and set a web interface with links to pages containing individual assignments of group members.
+ 
+_Every group member is encouraged to contribute all others' tasks._ 
