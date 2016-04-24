@@ -11,7 +11,7 @@
 ![topic creation](http://imgur.com/iJlJSYY.png) 
 
 ##Search Page
-![search](http://imgur.com/cFBt4y0.jpg)
+![search](http://i.imgur.com/rJ1MxH0.jpg)
 
 ##Signup & Login
 ![signup login](http://imgur.com/1IB4mPT.png)
