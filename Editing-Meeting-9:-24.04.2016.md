@@ -22,9 +22,9 @@
 * Test plan interface is determined. 
 * Setup our development tomcat and MySQL servers on Amazon Web Services.
 * Setup our development environment which has:
-** GitHub Integration
-** Unit testing framework
-** Automatic documentation support (doxygen) 
+* * GitHub Integration
+* * Unit testing framework
+* * Automatic documentation support (doxygen) 
 * Tasks are distributed.
 
 
