@@ -15,7 +15,7 @@ to these keywords for better understanding of the use cases in our
 **Goal**: Searching a topic in the system.
 
 **Preconditions**:  
-* None
+* User is viewing the page and able to see the search bar.
 
 **Steps**:  
 * User selects either of basic or advanced search options.  
