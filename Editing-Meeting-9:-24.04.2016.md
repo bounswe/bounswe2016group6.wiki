@@ -29,11 +29,15 @@
 
 * **Everyone**: Make sure that everyone in our group will set the development environment in their personal computers. 
 * **Utku Alhan**: Complete activity diagram.
-* **Esra Alınca**: Prepare 5 of Test Cases.  
-* **Muaz Ekici**: Prepare 5 of Test Cases.  
-* **Alican Erkılıç**: Prepare 5 of Test Cases.  
-* **Azmi Özgen**: Prepare 5 of Test Cases.  
-* **Erhan Çağırıcı**: Prepare 5 of Test Cases. Update the project plan.
-* **Eşref Özdemir, Ahmet Zorer**: Prepare a guide which teachs how to set the development environment in our personal computers and set a web interface with links to pages containing individual assignments of group members.
+* **Esra Alınca**: Prepare test cases for use cases #1 to #5.  
+* **Muaz Ekici**: Prepare test cases for use cases #6 to #10.  
+* **Alican Erkılıç**: Prepare test cases for use cases #11 to #15.  
+* **Azmi Özgen**: Prepare test cases for use cases #16 to #20.  
+* **Erhan Çağırıcı**:
+  * Prepare test cases for use cases #21 to #25.
+  * Update the project plan.
+* **Eşref Özdemir, Ahmet Zorer**:
+  * Prepare test cases for use cases #26 to #30.
+  * Prepare a guide which teachs how to set the development environment in our personal computers and set a web interface with links to pages containing individual assignments of group members.
  
 _Every group member is encouraged to contribute all others' tasks._ 
