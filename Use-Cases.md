@@ -294,8 +294,6 @@ rater user.
 * Video file size < 1 Gigabytes; format = .mpeg, .mp4, .avi  
 * Image format = .jpeg, .bmp, .png, .gif  
 * Document format = .pdf, .doc, .docx, .txt  
-  
-![add_new_content](http://i.imgur.com/Rmdjq3a.png?1)
 
 ###14. Add a Comment  
 **Actor(s)**: Registered User
