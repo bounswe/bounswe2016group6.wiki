@@ -115,3 +115,30 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Postconditions:**
   * The post will be deleted forever and no user will have access to it.
   * The post will be removed from the posts lists of the user who created it.
+
+---
+
+### Test Case 6###
+
+**Title:** Sign up  
+**Related Requirement(s):** User want to sign up to website
+
+**Precondition(s):**
+  * Non registered user must be on sign up page.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | Enter full name  | Mark Davis | full name is entered | N/A | N/A | N/A |
+| 2 | Enter your email | mark@creately.com | email is entered | N/A | N/A | N/A |
+| 3 | Check email | mark@creately.com | System check the email whether valid or not | N/A | N/A | N/A |
+| 4 | Enter your Password | 123456 | Password is entered | N/A | N/A | N/A |
+| 5 | Enter password again for validation | 123456 | Password is entered again | N/A | N/A | N/A |
+| 6 | Check passwords|  | System checks password | N/A | N/A | N/A |
+| 7 | Agree Terms and Conditions| Checkbox for validation | Non-registered user clicks that | N/A | N/A | N/A |
+| 8 | Press sign up button | Sign up button | Non-registered user clicks that | N/A | N/A | N/A |
+
+**Postconditions:**
+  * User will registered the system. 
+  * User should verify his email.
