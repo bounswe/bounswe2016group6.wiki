@@ -1,5 +1,5 @@
 # Test Cases #
-These are the test cases corresponding to the use cases in the Use Cases page. Each test case has an id: TC# which shows the use case number it belongs to.
+These are the test cases corresponding to the use cases in the Use Cases page. Each test case number shows the use case number it belongs to.
 
 ---
 
