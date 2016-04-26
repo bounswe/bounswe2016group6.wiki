@@ -346,6 +346,56 @@ One of the users clicks to the messaging tab of the website.
 
 ---  
 
+### Test Case 29 ###
+
+**Title:** Save Content to Mobile App
+
+**Description:** Saving documents and media content to mobile app for offline
+usage.
+
+**Precondition(s):**
+  * User must be logged in
+  * User must be in the mobile platform.
+
+**Steps**
+
+| **Step**   | **Test Steps**                                                 | **Test Data**                                        | **Expected Result**                                                                                                         | **Actual Result**   | **Status (Pass/Fail)**   | **Notes**                                                             |
+| :--------- | :---------------                                               | :--------------                                      | :--------------------                                                                                                       | :------------------ | :----------------------- | :----------                                                           |
+| 1          | User goes to the page of the topic he/she wants to download.   | URL of a topic page with documents and media content | Topic page with all relevant information, documents, media contents                                                         |                     |                          |                                                                       |
+| 2          | User clicks the **make available offline** button.             | **make available offline** button                    | All the data consisting the topic page (html files, documents, media contents, etc.) must be saved to the user's mobile app |                     |                          | All the stored data must be encrypted by AES-256 encryption algorithm |
+| 3          | User goes offline.                                             | None                                                 | All the saved data should persist on user's mobile app                                                                      |                     |                          |                                                                       |
+| 4          | User views the page of the topic he/she previously downloaded. | URL of the same page used in this test case          | User should be able to access all the data consisting the topic page                                                        |                     |                          |                                                                       |
+
+
+**Postconditions:**
+  * The topic and all its media must be stored in user's mobile device.
+
+---
+
+### Test Case 30 ###
+
+**Title:** Setting Topic Preferences
+
+**Description:** Choosing topics that the user is more interested in to get more related recommendations.
+
+**Precondition(s):**
+  * User must be logged in
+
+**Steps**
+
+| **Step**   | **Test Steps**                                                                                        | **Test Data**                                                   | **Expected Result**                                                                                                                                  | **Actual Result**   | **Status (Pass/Fail)**   | **Notes**   |
+| :--------- | :---------------                                                                                      | :--------------                                                 | :--------------------                                                                                                                                | :------------------ | :----------------------- | :---------- |
+| 1          | User goes to **edit profile** page and clicks **set topic preferences**.                              | **set topic preferences** button                                | User must see topic preferences edit page                                                                                                            |                     |                          |             |
+| 2          | User searches for the topics he/she wants to add to his/her preferences and clicks **add** button.    | **add** button, "pyhsics", "python", "bosphorus"                | "pyhsics", "python", "bosphorus" topics must be added to user's topic preferences temporarily.                                                       |                     |                          |             |
+| 3          | User removes the topics he/she wants to remove from his/her preferences and clicks **remove** button. | **remove** button, "weather", "chemistry", "photography"        | "weather", "chemistry", "photography" topics must be removed from user's topic Preferences temporarily.                                              |                     |                          |             |
+| 4          | User clicks **save changes** button.                                                                  | **save changes** button                                         | All the temporary topic preference changes must be saved.                                                                                            |                     |                          |             |
+| 5          | User goes to his/her profile page.                                                                    | Profile page of the user showing the current topic preferences. | "pyhsics", "python", "bosphorus" topics must be in topic preferences. "weather", "chemistry", "photography" topics must not be in topic preferences. |                     |                          |             |
+
+
+**Postconditions:**
+  * User's topic preferences must be updated according to the given input.
+
+---
 
 
   
