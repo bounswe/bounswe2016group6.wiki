@@ -163,22 +163,22 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 8###
 
-**Title:** Rate a post 
-
-**Precondition(s):**
-  * User must be loged in the system
-  * User must be on the relevant part 
+**Title:** View a post
+**Precondition(s):** 
+  * None
 
 **Steps**
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User clicks the up arrow or down arrow buttons to upvote or downvote the post. | up and down buttons | Rating of the contribution is incremented by 1 or decremented by 1 | N/A | N/A | N/A |
+| 1 | User will search for a topic according to Search use case.	|  | User will view  all the content of the topic | N/A | N/A | N/A |
+
 
 **Postconditions:**
-  * Rated post's new rating will be calculated based on the new upvote/downvote.
+ * none
 
----  
+---
+
 
 ### Test Case 9###
 
