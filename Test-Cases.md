@@ -121,7 +121,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 6###
 
 **Title:** Sign up  
-**Related Requirement(s):** User want to sign up to website
+**Related Requirement(s):** User wants to sign up to website
 
 **Precondition(s):**
   * Non registered user must be on sign up page.
@@ -142,3 +142,25 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Postconditions:**
   * User will registered the system. 
   * User should verify his email.
+
+--- 
+
+### Test Case 7###
+
+**Title:** Login 
+
+**Precondition(s):**
+  * User must be registered to system
+  * User must be on the login page
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | Enter your email | mark@creately.com | email is entered | N/A | N/A | N/A |
+| 2 | Enter your Password | 123456 | Password is entered | N/A | N/A | N/A |
+| 3 | Press sign in button | Sign in button |User clicks that | N/A | N/A | N/A |
+
+**Postconditions:**
+  * User will login the system. 
+  
