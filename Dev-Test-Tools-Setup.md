@@ -99,3 +99,8 @@ any time.
 * Click Finish.
 * If you see the main page of our test project where everyone's name can be seen,
 then you have successfully completed the setup!
+
+##### eclipse git workflow
+* After you make your changes, you can push to our remote repository by switching to Git perspective from eclipse, right-clicking bounswe2016group6 and choosing **commit**. After selecting which files to commit and editing your commit message, you can either commit or commit and push.
+* When you want to pull the changes done by others, switch to Git perspective, right-click bounswe2016group6 and choose **pull**.
+* For a more comprehensive tutorial on how to use git from eclipse, please refer to [Egit tutorial](http://eclipsesource.com/blogs/tutorials/egit-tutorial/).
