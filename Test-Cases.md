@@ -346,6 +346,135 @@ One of the users clicks to the messaging tab of the website.
 
 ---  
 
+### Test Case 16###
+
+**Title:** Test Preparation
+
+**Description:**  Preparing of a test which will be solved by the students to test their knowledge in the topic
+
+**Precondition(s):**
+
+  * User must be logged in
+  * User must have at least one topic which he/she can prepare a test for.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User clicks prepare a test button in his/her topic’s page. | 'Prepare a test' button  | A new test preparation page comes. | N/A | N/A | N/A |
+| 2 | User can click add question to add new questions. | 'Add questions' button | 5 options appear for each question and 2 of them are expected to be specified by the user | N/A | N/A | Unspecified options will not be shown to the student. |
+| 3 | User can add media content to his questions. | 'Add file' button | N/A | N/A | N/A | N/A |
+| 4 | User can remove question. | 'Remove question' button | N/A | N/A | N/A | N/A |
+| 5 | User creates test. | 'Create test' button | N/A | N/A | N/A | N/A |
+
+
+
+**Postconditions:**
+
+* Created tests will be visible to everybody.
+* Created tests will be shown under tests tab of the topic.
+
+---  
+
+### Test Case 17###
+
+**Title:** Solving a Test
+
+**Description:** Solving a test in order to assess the knowledge in the topic.
+
+**Precondition(s):**
+
+  * User must be logged in.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User either solves a test prepared by a teacher about a specific topic or asks the system for a test according to 'Getting Automatic Test' use case | N/A | N/A | N/A | N/A | N/A |
+| 2 | User chooses the options by clicking on checkboxes. | Option checkboxes | N/A | N/A | N/A | N/A |
+| 3 | After test is completed, user submits the test. | 'Submit' button | number of correct and wrong answers, each question with its correct answer and student's answer | N/A | N/A | N/A |
+
+**Postcondition:**
+
+* Student's performance statistics will be updated with the results taken from the test.
+
+---  
+
+### Test Case 18###
+
+**Title:** Getting Automatic Test from System
+
+**Description:** Getting automatic test for self-assessment.
+
+**Precondition(s):**
+
+  * User must be logged in.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User takes self test in his/her profile page. | 'Self test' button | A pop-up screen appears asking for topics. | N/A | N/A | N/A |
+| 2 | User chooses the options by clicking on checkboxes. | Option checkboxes | N/A | N/A | N/A | If user does not select any topic, the system generates a test according to user's past activity. |
+| 3 | After user clicks generate test in this pop-up screen, he/she is directed a test page. | 'Generate test' button | N/A | N/A | N/A | The rest is as 'Solving a Test' use case. |
+
+**Postcondition:**
+
+* After completion, according to the correct answer percentages with respect to topics, the system will use the algorithms for generating automatic tests.
+
+---  
+
+### Test Case 19###
+
+**Title:** Following
+
+**Description:** Following topics and users to get notifications about them and see what is going on.
+
+**Precondition(s):**
+
+  * User must be logged in.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User goes to a topic’s page or user’s page. | N/A | N/A | N/A | N/A | N/A |
+| 2 | User follows a topic or a user | 'Follow' button | N/A | N/A | N/A | N/A |
+
+**Postconditions:**
+
+*  Followed users will be added to the following list of the following user.
+*  Followed users will get notifications according to his/her notification preferences.
+
+---  
+
+### Test Case 20###
+
+**Title:** Registration
+
+**Description:** Signing up to the system.
+
+**Precondition(s):**
+
+  * User must give an e-mail address and password.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User wants to sign up. | 'Sign up' button | User will be directed to sign up page. | N/A | N/A | N/A |
+| 2 | User will enter his/her e-mail address, password, desired username. | N/A | N/A | N/A | N/A | Given e-mail must not be in the account database. Given password must be at least 5 characters, at most 20 characters. |
+| 3 | If the user wants to immediately become a teacher, he/she will have the option to choose so. | N/A | N/A | N/A | N/A | If the user chooses to become a teacher, he/she will have a 5 post trial time. If his/her posts are received with downvotes, teacher privilege will be taken away from the user. |
+| 4 | User signs up. | 'Sign up' button | An activation e-mail will be sent to the given e-mail address. | N/A | N/A | N/A |
+| 5 | User activates the account. | Activation link | N/A | N/A | N/A | N/A |
+
+
+**Postconditions:**
+
+* An account will be created for the user with the information provided by the user.
+
+---  
+
 ### Test Case 29 ###
 
 **Title:** Save Content to Mobile App
