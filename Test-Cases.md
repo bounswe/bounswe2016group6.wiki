@@ -121,7 +121,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 6###
 
 **Title:** Post Removal  
-**Precondition(s):** 
+**Precondition(s):**  
    *The post must be reported by at least one user.
    *Moderator should check the post and only if he/she finds it inappropriate, then the post may be deleted.
 
@@ -143,7 +143,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Teaching  Collaboration  
 **Precondition(s):** 
-  *User must be a teacher
+  * User must be a teacher.  
   * Inviting teacher should be following the invited teacher.
 
 
