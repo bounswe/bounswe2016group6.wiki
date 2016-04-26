@@ -204,6 +204,27 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ---
 
+### Test Case 10###
+
+**Title:** Report Post  
+**Precondition(s):** 
+   *User must be logged in
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User clicks the report button at the bottom of the post he/she wants to report.	|Report Button| A new report box appears.| N/A | N/A | N/A |
+| 2 | Users selects the report reason from the dropdown list and User clicks report button on the report box.	|Dropdown list ,report button  | Report is filed and sent for moderators to view.| N/A | N/A | N/A |
+| 3 |Adding or removing a tag and press conclude button	|Conclude Button |If a tag is added ,the system will try to match the given tags with the tags in the database. If some tags differ, the system will create new tags.| N/A | N/A | N/A |
+
+
+
+**Postconditions:**
+ * Reported user will not get notified about the report unless moderator finds the post inappropriate and contacts with the user directly.
+
+---
+
 
 ### Test Case 11 ###
 
