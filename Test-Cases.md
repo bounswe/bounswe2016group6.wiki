@@ -239,11 +239,11 @@ rater user.
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User votes the post  | Up arrow button or Down arrow button  |Rated post's new rating will be calculated based on the new upvote/downvote. |  |  |   |
+| 1 | User votes the post  | Up arrow button or down arrow button  | Rating of the contribution is incremented or decremented by 1 |  |  |   |
 
 
 **Postconditions:**
-  * Rated post's new rating will be calculated based on the new upvote/downvote.
+  * Rated post's new rating will be calculated based on the new up vote/down vote.
 
 ---  
 
