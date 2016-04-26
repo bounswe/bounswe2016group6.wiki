@@ -120,30 +120,24 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 6###
 
-**Title:** Sign up  
-**Related Requirement(s):** User wants to sign up to website
-
-**Precondition(s):**
-  * Non registered user must be on sign up page.
+**Title:** Post Removal  
+**Precondition(s):** 
+   *The post must be reported by at least one user.
+   *Moderator should check the post and only if he/she finds it inappropriate, then the post may be deleted.
 
 **Steps**
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Enter full name  | Mark Davis | full name is entered | N/A | N/A | N/A |
-| 2 | Enter your email | mark@creately.com | email is entered | N/A | N/A | N/A |
-| 3 | Check email | mark@creately.com | System check the email whether valid or not | N/A | N/A | N/A |
-| 4 | Enter your Password | 123456 | Password is entered | N/A | N/A | N/A |
-| 5 | Enter password again for validation | 123456 | Password is entered again | N/A | N/A | N/A |
-| 6 | Check passwords|  | System checks password | N/A | N/A | N/A |
-| 7 | Agree Terms and Conditions| Checkbox for validation | Non-registered user clicks that | N/A | N/A | N/A |
-| 8 | Press sign up button | Sign up button | Non-registered user clicks that | N/A | N/A | N/A |
+| 1 | Moderator clicks the delete button at the bottom of the post.| Delete Button | A confirmation box appears. | N/A | N/A | N/A |
+| 2 | The system asks if he/she really wants to delete for confirmation. | Confirmation Button | Post is deleted. | N/A | N/A | N/A |
 
 **Postconditions:**
-  * User will registered the system. 
-  * User should verify his email.
+ * The post will be deleted forever and no user will have access to it.
+ * The post will be removed from the posts lists of the user who created it.
 
---- 
+---
+
 
 ### Test Case 7###
 
