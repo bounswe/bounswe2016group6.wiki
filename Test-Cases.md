@@ -185,7 +185,24 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ---  
 
-### Test Case 11 ###
+### Test Case 9###
+
+**Title:** Change Language 
+
+**Precondition(s):**
+  
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User choose one of the flag top right corner of the any page | Flag Buttons | The website language changes into chosen  | N/A | N/A | N/A |
+
+**Postconditions:**
+  * Website's language changes
+
+---  
+
+### Test Case 10 ###
 
 **Test Title:** Rating another user
 
@@ -208,7 +225,7 @@ rater user. |  |  |   |
   * Rated user's new rating will be calculated based on the entered rating by the
 rater user.
 
-### Test Case 12 ###
+### Test Case 11 ###
 
 ---  
 
@@ -230,7 +247,7 @@ rater user.
 
 ---  
 
-### Test Case 13 ###
+### Test Case 12 ###
 
 **Title:** Sharing media contents
 
@@ -253,7 +270,7 @@ rater user.
 
 ---  
 
-### Test Case 14 ###
+### Test Case 13 ###
 
 **Title:** Adding a comment to a topic or comment
 
@@ -276,7 +293,7 @@ rater user.
 
 ---  
 
-### Test Case 15 ###
+### Test Case 14 ###
 
 **Title:** Messaging
 
