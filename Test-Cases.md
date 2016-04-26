@@ -8,7 +8,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Search a Topic
 
-**Related Requirement(s):** Guest or registered user attempts to search for a case.
+**Description:** Guest or registered user attempts to search for a case.
 
 **Precondition(s):**
   * User is viewing the page and able to see the search bar.
@@ -17,9 +17,10 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Search for the topic “Declining lufer population”  | Search="Declining lufer population" | System gives most related topics (or users) as a list.(Most related topic at the top) | N/A | N/A | N/A |
-| 2 | User clicks the top topic |  | System should directs user to a graph page which contains a graph with clicked topic at the centre. | N/A | N/A | N/A |
-| 3 | User clicks the centre node which is searched topic. |  | Posts in this topic is displayed. Posts are listed in descending order by their ratings. | N/A | N/A | N/A |
+| 1 | Find search bar in application home page. |  |  |  |  |  |
+| 2 | Type keyword | keyword="lufer" | Autocomplete offers "Declining Lufer Population" and "A Seasonal Cook in Turkey: Bluefish/Lufer" |  |  |  |
+| 3 | Choose "Declining lufer population from autocomplete and search for it |  | Loads search results screen |  |  |  |
+| 4 | View search results |  | Search results are displayed |  |  |  |
 
 **Postconditions:**
   * User sees a contribution that matches the given searching query.
@@ -30,7 +31,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Getting Recommendations
 
-**Related Requirement(s):** User gets recommendation from the system in order to find his preferred topics more easily.
+**Description:** User gets recommendation from the system in order to find his preferred topics more easily.
 
 **Precondition(s):**
   * User should have set topic preferences or should have viewed at least 5 different topics.
@@ -39,7 +40,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User goes to main page. | URL | Main page is shown & Right side of page shows the recommendations about the user's search history and cases which was visited by him/her. | N/A | N/A | N/A |
+| 1 | User goes to main page. | URL | Main page is shown & Right side of page shows the recommendations about the user's search history and cases which was visited by him/her. |  |  |  |
 
 **Postconditions:**
   * Topics from recommendation part which the user is interested in will affect later reccomendations.
@@ -50,7 +51,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Topic Creation
 
-**Related Requirement(s):** Create a topic to share information and create awareness about the created topic.
+**Description:** Create a topic to share information and create awareness about the created topic.
 
 **Precondition(s):**
   * User must be logged in to the system.
@@ -60,9 +61,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Registered user (teacher) goes to “topic creation page”.  | URL | The page of the event shows up. | The event page is showed | N/A | N/A |
-| 2 | Creates topic | "header = ‘Declining lufer population' description = 'Why is the lufer population declining in our area and what are the consequences for us' tag=’lufer' content=’ Increased human demand for fish and subsidies for fishing fleets have resulted in too many boats chasing too few fish. Two-thirds of the world's fish stocks are either fished at their limit or over fished. Balıkesir Water Production Header Işık estimated that 70 percent of the lufer population is fully used, overused or in crisis.’" | Registered user (teacher) prepares his/her topic. | Filled form is displayed | N/A | N/A |
-| 3 | Registered user (teacher)clicks the “create topic” button. | Submit button | The topic is published. | Topic is added and showed under of the event. | N/A | N/A |
+| 1 | Registered user (teacher) finds “topic creation page” in the application home screen.  | URL | The page of the event shows up. |  |  |  |
+| 2 | Creates topic | "header = ‘Declining lufer population' description = 'Why is the lufer population declining in our area and what are the consequences for us' tag=’lufer' content=’ Increased human demand for fish and subsidies for fishing fleets have resulted in too many boats chasing too few fish. Two-thirds of the world's fish stocks are either fished at their limit or over fished. Balıkesir Water Production Header Işık estimated that 70 percent of the lufer population is fully used, overused or in crisis.’" | Registered user (teacher) prepares his/her topic and filled form is displayed |  |  |  |
+| 3 | Registered user (teacher) clicks the “create topic” button. | Submit button | The topic is published. |  |  |  |
 
 **Postconditions:**
   * The topic will be visible by everyone using the system.
@@ -74,7 +75,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Edit own post
 
-**Related Requirement(s):** To improve the content of a topic/comment
+**Description:** To improve the content of a topic/comment
 
 **Precondition(s):**
   * User must be logged in.
@@ -85,9 +86,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User clicks the edit post button at the bottom of his/her post.  | URL | The system goes to the page where user can edit his/her post. | N/A | N/A | N/A |
-| 2 | User edits/deletes the content he/she shared including all written information and media content. | "header = ‘Declining lufer population' description = 'Why is the lufer population declining in our area?’ tag=’lufer' content=’ Increased human demand for fish and subsidies for fishing fleets have resulted in too many boats chasing too few fish. Two-thirds of the world's fish stocks are either fished at their limit or over fished. Balıkesir Water Production Header Işık estimated that 70 percent of the lufer population is fully used, overused or in crisis.’" | Registered user (teacher) edits his/her topic. | N/A | N/A | N/A |
-| 3 | Clicks Save button. | Save button | Saves the changes and edited topic is published. | N/A | N/A | N/A |
+| 1 | User clicks the edit post button at the bottom of his/her post.  | URL | The system goes to the page where user can edit his/her post. |  |  |  |
+| 2 | User edits/deletes the content he/she shared including all written information and media content. | "header = ‘Declining lufer population' description = 'Why is the lufer population declining in our area?’ tag=’lufer' content=’ Increased human demand for fish and subsidies for fishing fleets have resulted in too many boats chasing too few fish. Two-thirds of the world's fish stocks are either fished at their limit or over fished. Balıkesir Water Production Header Işık estimated that 70 percent of the lufer population is fully used, overused or in crisis.’" | Registered user (teacher) edits his/her topic. |  |  |  |
+| 3 | Clicks Save button. | Save button | Saves the changes and edited topic is published. |  |  |  |
 
 **Postconditions:**
   * The content in the previous topic/comment will be replaced by the new content.
@@ -98,7 +99,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Delete own post
 
-**Related Requirement(s):** To delete a post the user doesn’t want to showcase anymore.
+**Description:** To delete a post the user doesn’t want to showcase anymore.
 
 **Precondition(s):**
   * User must be logged in.
@@ -109,8 +110,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Registered User (teacher) clicks the delete button at the bottom of his/her post.  | URL | The system opens a mesage box which asks the user if he/she really wants to delete for confirmation. | N/A | N/A | N/A |
-| 2 | “Yes” button is clicked | Yes button | In case of Yes, the system deletes the post. | N/A | N/A | N/A |
+| 1 | Registered User (teacher) finds the delete button at the bottom of his/her post.  | URL | The system opens a mesage box which asks the user if he/she really wants to delete for confirmation. |  |  |  |
+| 2 | “Yes” button is clicked | Yes button | In case of Yes, the system deletes the post. |  |  |  |
 
 **Postconditions:**
   * The post will be deleted forever and no user will have access to it.
