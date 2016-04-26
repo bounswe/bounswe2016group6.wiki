@@ -10,7 +10,7 @@ Our test project is deployed in our amazon server. You can visit the webpage fro
 [here](http://ec2-54-186-213-92.us-west-2.compute.amazonaws.com:8080/TestProject/).
 
 Additionally, you can connect to the server via SSH. Instructions for doing so is
-explained in [Local Setup for Connecting to the Linux Machine](...). Note that
+explained in [Local Setup for Connecting to the Linux Machine](https://github.com/bounswe/bounswe2016group6/wiki/Dev-Test-Tools-Setup#local-setup-for-connecting-to-the-linux-machine). Note that
 only the group members may connect to the server via SSH with the shared private
 key file.
 
