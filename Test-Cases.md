@@ -141,24 +141,25 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 7###
 
-**Title:** Login 
+**Title:** Teaching  Collaboration  
+**Precondition(s):** 
+  *User must be a teacher
+  * Inviting teacher should be following the invited teacher.
 
-**Precondition(s):**
-  * User must be registered to system
-  * User must be on the login page
 
 **Steps**
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Enter your email | mark@creately.com | email is entered | N/A | N/A | N/A |
-| 2 | Enter your Password | 123456 | Password is entered | N/A | N/A | N/A |
-| 3 | Press sign in button | Sign in button |User clicks that | N/A | N/A | N/A |
+| 1 | Upon topic creation, hosting teacher must press invite collaborators button.	| invite collaborators button | Button is pressed  and new page opens.| N/A | N/A | N/A |
+| 2 | Hosting teacher choose collaborators and press the send button.|Send Button | Button is pressed  and request is sended to collaborators.| N/A | N/A | N/A |
+ 
 
 **Postconditions:**
-  * User will login the system. 
-  
---- 
+ * Collaborators will get message about request
+
+---
+
 
 ### Test Case 8###
 
