@@ -182,7 +182,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 9###
 
-**Title:** Tagging
+**Title:** Tagging  
 **Precondition(s):** 
   * User must be logged in
   * User must have edit access on the related topic
