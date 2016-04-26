@@ -182,4 +182,123 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Postconditions:**
   * Rated post's new rating will be calculated based on the new upvote/downvote.
+
+---  
+
+### Test Case 11 ###
+
+**Test Title:** Rating another user
+
+**Related Requirement(s):** Rating another user
+
+**Precondition(s):**
+  * User has logged in to his account.
+  * User is on the page of the user who he/she is going to rate.
+  * User has an average user rating of 3.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User rates other user by selecting from 1 to 5 and writing the reason behin his/hers rating.  |  | Rated user's new rating is updated based on the entered rating by the
+rater user. |  |  |   |
+
+
+**Postconditions:**
+  * Rated user's new rating will be calculated based on the entered rating by the
+rater user.
+
+### Test Case 12 ###
+
+---  
+
+**Title:** Rating other users posts
+
+**Precondition(s):**
+  * User must be logged in.
+  * User must be on the page that related what he or she wants rate.
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User votes the post  | Up arrow button or Down arrow button  |Rated post's new rating will be calculated based on the new upvote/downvote. |  |  |   |
+
+
+**Postconditions:**
+  * Rated post's new rating will be calculated based on the new upvote/downvote.
+
+---  
+
+### Test Case 13 ###
+
+**Title:** Sharing media contents
+
+**Precondition(s):**
+  * User must be logged in
+  * The post must belong to the user
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User goes to the page where his/her topic/comment is  | URL  |Page of the users topic/comment |  |  |   |
+| 2 | User goes to the edit page of his/hers topic/comment  | Edit button  | Edit page is open |  |  |   |
+| 3 | User adds the media he/she wants | Add button  | Media content is added to edit page |  |  |   |
+| 4 | User saves the changes he/she made. | Save button  |Edit page replaces original page |  |  |   |
+
+
+**Postconditions:**
+  * Media is added to the post and can be seen by everyone using the system.
+
+---  
+
+### Test Case 14 ###
+
+**Title:** Adding a comment to a topic or comment
+
+**Precondition(s):**
+  * User must be logged in
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User goes to the page where the topic/comment he/she wants to comment on | URL  | Page of the topic/comment |  |  |   |
+| 2 | User clicks the reply button.  | Reply button  | A text box appears |  |  |   |
+| 3 | User writes the comment | Some text  |  |  |  |   |
+| 4 | User saves the comment he/she made. | Save button  | Comment is saved |  |  |   |
+
+
+**Postconditions:**
+  * The comment will be visible by everyone using the system.
+  * The comment will be saved to contributions page of the commenting user.
+
+---  
+
+### Test Case 15 ###
+
+**Title:** Messaging
+
+**Precondition(s):**
+  * User must be logged in
+  * Users should be following each other in order to message
+
+**Steps**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User goes to the messaging tab of the website. | Message button  |  |  |  |   |
+| 2 | The user selects who he/she wants to message with.  |   | Message recipient selected and a new text box appears |  |  |   |
+| 3 | User writes his message and sends it. | Some text and Send Button  | Message is sent |  |  |   |
+One of the users clicks to the messaging tab of the website.
+
+
+**Postconditions:**
+  * None
+
+---  
+
+
+
   
