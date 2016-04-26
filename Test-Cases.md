@@ -202,7 +202,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ---  
 
-### Test Case 10 ###
+### Test Case 11 ###
 
 **Test Title:** Rating another user
 
@@ -225,7 +225,7 @@ rater user. |  |  |   |
   * Rated user's new rating will be calculated based on the entered rating by the
 rater user.
 
-### Test Case 11 ###
+### Test Case 12 ###
 
 ---  
 
@@ -247,7 +247,7 @@ rater user.
 
 ---  
 
-### Test Case 12 ###
+### Test Case 13 ###
 
 **Title:** Sharing media contents
 
@@ -270,7 +270,7 @@ rater user.
 
 ---  
 
-### Test Case 13 ###
+### Test Case 14 ###
 
 **Title:** Adding a comment to a topic or comment
 
@@ -293,7 +293,7 @@ rater user.
 
 ---  
 
-### Test Case 14 ###
+### Test Case 15 ###
 
 **Title:** Messaging
 
