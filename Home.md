@@ -7,6 +7,8 @@ Welcome to the wiki page of CMPE352 Spring 2016 course project at Bogazici Unive
 
 If you are interested in what you have heard so far, read on! You can see the [recent news](https://github.com/bounswe/bounswe2016group6/wiki#recent-news) about our project and follow what is going on, navigate our project index on the right or continue reading on to have a better idea of the project. Regardless, have fun in your stay and of course, you are very much welcomed to contribute to any part of the project, so don't hesitate to do so!
 ## Recent News
+* Work on test cases has begun! Check it out at [test cases](https://github.com/bounswe/bounswe2016group6/wiki/Test-Cases).
+* Documentation on testing and development tools is done. Check it out at [development and testing documentation](https://github.com/bounswe/bounswe2016group6/wiki/Dev-Test-Tools-Setup).
 * Minor modifications are done to our requirements document during requirements revision. Check out what is new in [requirements](https://github.com/bounswe/bounswe2016group6/wiki/Requirements).
 * Work on website mockups have started! Keep up with it by checking the [mockup page](https://github.com/bounswe/bounswe2016group6/wiki/Website-Mockups).
 * We have started the work on the design of the project. You can follow the project design by following the links:
