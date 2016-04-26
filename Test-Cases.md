@@ -182,20 +182,28 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 9###
 
-**Title:** Change Language 
+**Title:** Tagging
+**Precondition(s):** 
+  * User must be logged in
+  * User must have edit access on the related topic
+  * User must be on the edit page of the topic 
 
-**Precondition(s):**
-  
+
 **Steps**
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User choose one of the flag top right corner of the any page | Flag Buttons | The website language changes into chosen  | N/A | N/A | N/A |
+| 1 | User will click edit tags button in the Edit page.|Edit Tag button  | User goes to edit tags section.| N/A | N/A | N/A |
+| 2 | User clicks new tag and adds a tag or clicks remove tag and removes a selected tag.	|New Tag and remove Tag button  | User goes to related page.| N/A | N/A | N/A |
+| 3 |Adding or removing a tag and press conclude button.	|Conclude Button |If a tag is added ,the system will try to match the given tags with the tags in the database. If some tags differ, the system will create new tags.| N/A | N/A | N/A |
+
+
 
 **Postconditions:**
-  * Website's language changes
+ * The tag will be added to the post or remove from the post.
 
----  
+---
+
 
 ### Test Case 11 ###
 
