@@ -60,7 +60,8 @@
 --- 
 
 ###Milestones
-* [Milestone Report 1](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Reports)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Report-1)
+* [Milestone Report 2](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Report-2)
 
 ###Peer Reviews
 * [Reviews for Group 12](https://github.com/bounswe/bounswe2016group6/wiki/Reviews)
