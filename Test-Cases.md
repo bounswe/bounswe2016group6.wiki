@@ -204,9 +204,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 11 ###
 
-**Test Title:** Rating another user
+**Test Title:** Rating a user
 
-**Related Requirement(s):** Rating another user
+**Description:** Rating another user
 
 **Precondition(s):**
   * User has logged in to his account.
@@ -229,7 +229,9 @@ rater user.
 
 ---  
 
-**Title:** Rating other users posts
+**Title:** Rating a post
+
+**Description:** Rating other users posts
 
 **Precondition(s):**
   * User must be logged in.
@@ -250,6 +252,8 @@ rater user.
 ### Test Case 13 ###
 
 **Title:** Sharing media contents
+
+**Description:** Share images, videos and other media content to enrich the informativeness of a post
 
 **Precondition(s):**
   * User must be logged in
@@ -272,7 +276,9 @@ rater user.
 
 ### Test Case 14 ###
 
-**Title:** Adding a comment to a topic or comment
+**Title:** Adding a comment
+
+**Description:** Adding a comment to a topic or comment
 
 **Precondition(s):**
   * User must be logged in
@@ -296,6 +302,8 @@ rater user.
 ### Test Case 15 ###
 
 **Title:** Messaging
+
+**Description:** Making communication between the users of the system easier
 
 **Precondition(s):**
   * User must be logged in
