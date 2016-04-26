@@ -44,6 +44,10 @@
 * [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)  
 * [Website Mockups](https://github.com/bounswe/bounswe2016group6/wiki/Website-Mockups)
 
+---
+
+### Project Testing
+* [Test Cases](https://github.com/bounswe/bounswe2016group6/wiki/Test-Cases)  
 ---  
 
 ### Initial Plan
