@@ -7,7 +7,7 @@
 * [Issues: How To Use](https://github.com/bounswe/bounswe2016group6/wiki/Issues:-How-To-Use)  
 * [Git: General Information](https://github.com/bounswe/bounswe2016group6/wiki/Git:-General-Information)  
 * [Agile Development and Teamwork](https://github.com/bounswe/bounswe2016group6/wiki/Agile-Development-and-Teamwork)  
-* [Dev/Test Tools Setup](https://github.com/bounswe/bounswe2016group6/wiki/Dev-Test-Tools-Setup#local-setup-for-connecting-to-the-linux-machine)  
+* [Dev/Test Tools Setup](https://github.com/bounswe/bounswe2016group6/wiki/Dev-Test-Tools-Setup)  
 
 ---  
 
