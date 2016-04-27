@@ -249,8 +249,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User rates other user by selecting from 1 to 5 and writing the reason behin his/hers rating.  |  | Rated user's new rating is updated based on the entered rating by the
-rater user. |  |  |   |
+| 1 | User rates other user by selecting from 1 to 5 and writing the reason behin his/hers rating.  |  | Rated user's new rating is updated based on the entered rating by the rater user. |  |  |   |
 
 
 **Postconditions:**
