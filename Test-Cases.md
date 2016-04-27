@@ -123,7 +123,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Post Removal  
 **Description:** Removing a post from the system if it has non-related, malicious or bad content.  
-**Related requirement:** Requirement  
+**Related requirement:**  
 **Precondition(s):**  
   * The post must be reported by at least one user.
   * Moderator should check the post and only if he/she finds it inappropriate, then the post may be deleted.
@@ -146,7 +146,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Teaching  Collaboration  
 **Description:** Multiple teachers can collaborate on the same topic.  
-**Related requirement:**   
+**Related requirement:**  1.1.1.2 
 **Precondition(s):** 
   * User must be a teacher.  
   * Inviting teacher should be following the invited teacher.
@@ -168,9 +168,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 8###
 
-**Title:** View a post
+**Title:** View a post  
 **Description:** Viewing a post  
-**Related requirement:**   
+**Related requirement:** 1.1.1.9   
 **Precondition(s):** 
   * None
 
@@ -191,7 +191,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Tagging  
 **Description:** Adding or removing tags from a topic.  
-**Related requirement:**   
+**Related requirement:**  1.1.1.1 
 **Precondition(s):** 
   * User must be logged in
   * User must have edit access on the related topic
