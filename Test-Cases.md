@@ -502,7 +502,7 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:** Registered user(Student, teacher) views his/her previous contributions in order to find them easily.
 
-**Related Requirement(s):** 1.1.1.6, 1.1.4.1, 1.1.6.2.1
+**Related Requirement(s):** 1.1.1.6, 1.1.4.1 and 1.1.6.2.1
 
 **Preconditions:**
 
