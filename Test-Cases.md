@@ -146,7 +146,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Teaching  Collaboration  
 **Description:** Multiple teachers can collaborate on the same topic.  
-**Related requirement:**  1.1.1.2 
+**Related requirement:**  1.1.1.2   
 **Precondition(s):** 
   * User must be a teacher.  
   * Inviting teacher should be following the invited teacher.
@@ -191,7 +191,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Title:** Tagging  
 **Description:** Adding or removing tags from a topic.  
-**Related requirement:**  1.1.1.1 
+**Related requirement:**  1.1.1.1   
 **Precondition(s):** 
   * User must be logged in
   * User must have edit access on the related topic
