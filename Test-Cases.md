@@ -473,6 +473,7 @@ One of the users clicks to the messaging tab of the website.
 **Description:** Signing up to the system.
 
 **Related Requirements:** 1.1.5.3, 1.1.5.4
+
 **Precondition(s):**
 
   * User must give an e-mail address and password.
