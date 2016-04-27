@@ -144,7 +144,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 7###
 
 **Title:** Teaching  Collaboration  
-**Description:** Multiple teachers can collaborate on the same topic.  
+**Description:** Multiple teachers can collaborate on the same topic.
 **Precondition(s):** 
   * User must be a teacher.  
   * Inviting teacher should be following the invited teacher.
@@ -166,8 +166,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 8###
 
-**Title:** View a post  
-**Description:** Viewing a post  
+**Title:** View a post
+**Description:** Viewing a post
 **Precondition(s):** 
   * None
 
@@ -187,7 +187,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 9###
 
 **Title:** Tagging  
-**Description:** Adding or removing tags from a topic.  
+**Description:** Adding or removing tags from a topic.
 **Precondition(s):** 
   * User must be logged in
   * User must have edit access on the related topic
@@ -212,7 +212,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 10###
 
 **Title:** Report Post  
-**Description:** Reporting posts that contain bad content.  
+**Description:** Reporting posts that contain bad content.
 **Precondition(s):** 
   * User must be logged in
 
@@ -559,6 +559,8 @@ Comments:
 **Description:** Saving documents and media content to mobile app for offline
 usage.
 
+**Related requirement:** Requirement 2.1.3
+
 **Precondition(s):**
   * User must be logged in
   * User must be in the mobile platform.
@@ -583,6 +585,8 @@ usage.
 **Title:** Setting Topic Preferences
 
 **Description:** Choosing topics that the user is more interested in to get more related recommendations.
+
+**Related requirement:** Requirement 1.1.2.1
 
 **Precondition(s):**
   * User must be logged in
