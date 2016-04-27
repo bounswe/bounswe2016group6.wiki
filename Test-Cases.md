@@ -522,6 +522,30 @@ One of the users clicks to the messaging tab of the website.
 * None
 
 ---
+### Test Case 28###
+
+**Title:** Change Language
+
+**Description:** The user changes the language of the system in order to understand what is going on.
+
+**Preconditions:**
+
+**Steps:**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 |In any page of the system, the user selects one of the language flags | Turkish is selected | The page is shown in Turkish | | PASS | language Preference is stored |
+	
+**Postconditions:**
+* The language of the website will be changed.
+
+**Constraints:**
+* Only English and Turkish languages will be supported.
+
+Comments:
+* The system should remember the language preference registered user. (Store only the ones that change the default language)
+
+---
 
 ### Test Case 29 ###
 
