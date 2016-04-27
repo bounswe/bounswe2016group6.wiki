@@ -122,7 +122,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 6###
 
 **Title:** Post Removal  
-**Description:** Removing a post from the system if it has non-related, malicious or bad content.
+**Description:** Removing a post from the system if it has non-related, malicious or bad content.  
+**Related requirement:** Requirement  
 **Precondition(s):**  
   * The post must be reported by at least one user.
   * Moderator should check the post and only if he/she finds it inappropriate, then the post may be deleted.
@@ -144,7 +145,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 7###
 
 **Title:** Teaching  Collaboration  
-**Description:** Multiple teachers can collaborate on the same topic.
+**Description:** Multiple teachers can collaborate on the same topic.  
+**Related requirement:**   
 **Precondition(s):** 
   * User must be a teacher.  
   * Inviting teacher should be following the invited teacher.
@@ -167,7 +169,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 8###
 
 **Title:** View a post
-**Description:** Viewing a post
+**Description:** Viewing a post  
+**Related requirement:**   
 **Precondition(s):** 
   * None
 
@@ -187,7 +190,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 9###
 
 **Title:** Tagging  
-**Description:** Adding or removing tags from a topic.
+**Description:** Adding or removing tags from a topic.  
+**Related requirement:**   
 **Precondition(s):** 
   * User must be logged in
   * User must have edit access on the related topic
@@ -212,7 +216,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ### Test Case 10###
 
 **Title:** Report Post  
-**Description:** Reporting posts that contain bad content.
+**Description:** Reporting posts that contain bad content.  
+**Related requirement:**   
 **Precondition(s):** 
   * User must be logged in
 
