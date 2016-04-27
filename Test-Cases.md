@@ -490,8 +490,8 @@ One of the users clicks to the messaging tab of the website.
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User enters to profile page| N/A | Previous 5 contribution are listed in profile page | N/A | N/A | N/A |
-| 2 | User clicks view all button | N/A | All the contributions he/she made are shown | N/A | N/A | N/A |
+| 1 | User enters to profile page| N/A | Previous 5 contribution are listed in profile page | N/A | PASS | N/A |
+| 2 | User clicks view all button | N/A | All the contributions he/she made are shown | N/A | PASS | N/A |
 
 **Postconditions:**
 
