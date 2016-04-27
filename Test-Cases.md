@@ -362,6 +362,8 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:**  Preparing of a test which will be solved by the students to test their knowledge in the topic
 
+**Related Requirement:** 1.1.2.3
+
 **Precondition(s):**
 
   * User must be logged in
@@ -392,6 +394,8 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:** Solving a test in order to assess the knowledge in the topic.
 
+**Related Requirement:** 1.1.2.3
+
 **Precondition(s):**
 
   * User must be logged in.
@@ -415,6 +419,8 @@ One of the users clicks to the messaging tab of the website.
 **Title:** Getting Automatic Test from System
 
 **Description:** Getting automatic test for self-assessment.
+
+**Related Requirement:** 1.1.2.3
 
 **Precondition(s):**
 
@@ -440,6 +446,8 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:** Following topics and users to get notifications about them and see what is going on.
 
+**Related Requirements:** 1.1.3.1, 1.1.3.2
+
 **Precondition(s):**
 
   * User must be logged in.
@@ -464,6 +472,7 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:** Signing up to the system.
 
+**Related Requirements:** 1.1.5.3, 1.1.5.4
 **Precondition(s):**
 
   * User must give an e-mail address and password.
@@ -484,6 +493,8 @@ One of the users clicks to the messaging tab of the website.
 * An account will be created for the user with the information provided by the user.
 
 ---  
+
+  
 ### Test Case 26###
 
 **Title:** View Contribution History
