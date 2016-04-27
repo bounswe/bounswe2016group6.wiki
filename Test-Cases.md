@@ -474,6 +474,54 @@ One of the users clicks to the messaging tab of the website.
 * An account will be created for the user with the information provided by the user.
 
 ---  
+### Test Case 26###
+
+**Title:** View Contribution History
+
+**Description:** Registered user(Student, teacher) views his/her previous contributions in order to find them easily.
+
+**Related Requirement(s):**
+
+**Preconditions:**
+
+* User must be logged in 
+
+**Steps:**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 | User enters to profile page| N/A | Previous 5 contribution are listed in profile page | N/A | N/A | N/A |
+| 2 | User clicks view all button | N/A | All the contributions he/she made are shown | N/A | N/A | N/A |
+
+**Postconditions:**
+
+* User sees a contribution that matches the given searching query.
+
+---
+
+### Test Case 27###
+
+**Title:** Getting Notification
+
+**Description:** Registered user is notified about followed topics, users, replies, etc.
+
+**Preconditions:**
+
+* Notifications are on for the user.
+* User follows teacher @joshiGuy who adds a new topic 
+
+**Steps:**
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
+| 1 |@joshiGuy adds a new topic|topic_title="Drastic change in Lufer Population in Bosphorus."||||
+| 2 | Test notification is sent to the user |message="A new topic has been added by @joshiguy. Check it out!"|| PASS ||
+
+**Postconditions:**
+
+* None
+
+---
 
 ### Test Case 29 ###
 
