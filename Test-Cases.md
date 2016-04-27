@@ -502,7 +502,7 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:** Registered user(Student, teacher) views his/her previous contributions in order to find them easily.
 
-**Related Requirement(s):**
+**Related Requirement(s):** 1.1.1.6, 1.1.4.1, 1.1.6.2.1
 
 **Preconditions:**
 
@@ -527,6 +527,8 @@ One of the users clicks to the messaging tab of the website.
 
 **Description:** Registered user is notified about followed topics, users, replies, etc.
 
+**Related Requirements:** 1.1.1.8, 1.1.4.5.1, 1.1.4.6 and 2.1.2
+
 **Preconditions:**
 
 * Notifications are on for the user.
@@ -549,6 +551,8 @@ One of the users clicks to the messaging tab of the website.
 **Title:** Change Language
 
 **Description:** The user changes the language of the system in order to understand what is going on.
+
+**Related Requirement: 1.2.1.1
 
 **Preconditions:**
 
