@@ -77,7 +77,10 @@ The system is a Web and Android application that involves creating a learning sp
         * 1.1.1.7.2.1 Image file may be in .jpeg or .png formats.  
 		* 1.1.1.7.2.2 Guest users may not download image files.  
 * **1.1.1.8 The system shall send notifications whenever a user’s followed teacher creates new content.**  
-* **1.1.1.9 Guest users shall be able to view any topic in the system.**  
+* **1.1.1.9 Guest users shall be able to view any topic in the system.
+* **1.1.1.10 The logged in user shall be able to edit his/her posts.
+* **1.1.1.11 The logged in user shall be able to delete his/her posts. 
+ 
 
 ### 1.1.2 Learning
 * **1.1.2.1 Students shall be able to set their topic preferences.**  
