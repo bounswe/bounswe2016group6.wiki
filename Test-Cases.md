@@ -10,6 +10,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Description:** Guest or registered user attempts to search for a case.
 
+**Related Requirement:** Requirement 1.1.6.1.1
+
 **Precondition(s):**
   * User is viewing the page and able to see the search bar.
 
@@ -33,6 +35,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Description:** User gets recommendation from the system in order to find his preferred topics more easily.
 
+** Related Requirement:** Requirement 1.1.7.3.1
+
 **Precondition(s):**
   * User should have set topic preferences or should have viewed at least 5 different topics.
 
@@ -52,6 +56,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Title:** Topic Creation
 
 **Description:** Create a topic to share information and create awareness about the created topic.
+
+**Requirement:** Requirement 1.1.1.1
 
 **Precondition(s):**
   * User must be logged in to the system.
@@ -77,6 +83,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Description:** To improve the content of a topic/comment
 
+**Related Requirement:** Requirement 1.1.1.10
+
 **Precondition(s):**
   * User must be logged in.
   * User should be in the page where he/she created the topic/comment.
@@ -100,6 +108,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Title:** Delete own post
 
 **Description:** To delete a post the user doesn’t want to showcase anymore.
+
+**Related Requirement:** Requirement 1.1.1.10
 
 **Precondition(s):**
   * User must be logged in.
