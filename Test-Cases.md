@@ -35,7 +35,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Description:** User gets recommendation from the system in order to find his preferred topics more easily.
 
-** Related Requirement:** Requirement 1.1.7.3.1
+**Related Requirement:** Requirement 1.1.7.3.1
 
 **Precondition(s):**
   * User should have set topic preferences or should have viewed at least 5 different topics.
