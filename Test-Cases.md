@@ -109,7 +109,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Description:** To delete a post the user doesn’t want to showcase anymore.
 
-**Related Requirement:** Requirement 1.1.1.10
+**Related Requirement:** Requirement 1.1.1.11
 
 **Precondition(s):**
   * User must be logged in.
