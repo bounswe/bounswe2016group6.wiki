@@ -250,6 +250,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Description:** Rating another user
 
+**Related Requirement:** Requirement 1.1.7.1
+
 **Precondition(s):**
   * User has logged in to his account.
   * User is on the page of the user who he/she is going to rate.
@@ -274,6 +276,8 @@ rater user.
 
 **Description:** Rating other users posts
 
+**Related Requirement:** Requirement 1.1.7.2
+
 **Precondition(s):**
   * User must be logged in.
   * User must be on the page that related what he or she wants rate.
@@ -295,6 +299,8 @@ rater user.
 **Title:** Sharing media contents
 
 **Description:** Share images, videos and other media content to enrich the informativeness of a post
+
+**Related Requirement:** Requirement 1.1.1.7
 
 **Precondition(s):**
   * User must be logged in
@@ -321,6 +327,8 @@ rater user.
 
 **Description:** Adding a comment to a topic or comment
 
+**Related Requirement:** Requirement 1.1.8
+
 **Precondition(s):**
   * User must be logged in
 
@@ -345,6 +353,8 @@ rater user.
 **Title:** Messaging
 
 **Description:** Making communication between the users of the system easier
+
+**Related Requirement:** Requirement 1.1.3.3
 
 **Precondition(s):**
   * User must be logged in
