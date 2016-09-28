@@ -21,7 +21,7 @@
 * [Meeting 7 - 29.03.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-7:-29.03.2016)
 * [Meeting 8 - 05.04.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-8:-05.04.2016)
 * [Meeting 9 - 24.04.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-9:-24.04.2016)
-* [Meeting 10 - 24.04.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-10:--27.09.2016)
+* [Meeting 10 - 27.09.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-10:--27.09.2016)
 
 ---  
 
