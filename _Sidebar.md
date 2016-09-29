@@ -76,3 +76,4 @@
 * [Ali Can Erkilic] (https://github.com/bounswe/bounswe2016group6/wiki/Ali-Can-Erkilic)  
 * [Utku Alhan] (https://github.com/bounswe/bounswe2016group6/wiki/Utku-Alhan)  
 * [Azmi Özgen] (https://github.com/bounswe/bounswe2016group6/wiki/Azmi-Özgen)  
+* [Arda Akdemir] (https://github.com/bounswe/bounswe2016group6/wiki/Arda-Akdemir)
