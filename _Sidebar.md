@@ -78,3 +78,4 @@
 * [Utku Alhan] (https://github.com/bounswe/bounswe2016group6/wiki/Utku-Alhan)  
 * [Azmi Özgen] (https://github.com/bounswe/bounswe2016group6/wiki/Azmi-Özgen)  
 * [Arda Akdemir] (https://github.com/bounswe/bounswe2016group6/wiki/Arda-Akdemir)
+* [Güfte Seren Sürmeli] (https://github.com/bounswe/bounswe2016group6/wiki/Güfte-Seren-Sürmeli)
