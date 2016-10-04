@@ -1,7 +1,7 @@
 **Location**: Bogazici University CMPE Student Lounge  
 **Date**: Tuesday Sep 27 2016 @ 17:00
 
-## Attendies
+## Attendees
 
 * Melih Demiroren
 * Esra Alınca
