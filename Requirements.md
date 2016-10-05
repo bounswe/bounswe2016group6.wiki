@@ -86,8 +86,8 @@ The system is a Web and Android application that involves creating a learning sp
 
 ### 1.1.3 Account
 * **1.1.3.1 User profile page shall consist of**  
-  * User's most interested, contributed topics.    
-  * User's profile photo.  
+  *1.1.3.1.1 User's most interested, contributed topics.    
+  *1.1.3.1.2 User's profile photo.  
 * **1.1.3.2 Users shall be able to deactivate their accounts through _deactivate your account_ page under profile page**  
   * 1.1.3.2.1 Users shall retype their password to deactivate their account.  
 * **1.1.3.3 Users shall be able to display the topics they follow on their account page.**  
@@ -101,8 +101,8 @@ The system is a Web and Android application that involves creating a learning sp
 
 ### 1.1.4. Login & Registration
 * **1.1.4.1 Users may login with either of**
-  * username and password
-  * e-mail and password
+  *1.1.4.1.1 username and password
+  *1.1.4.1.2 e-mail and password
 * **1.1.4.2 Users should be able to get a new password when they wish by going through the steps of _Forgot Your Password_ mechanism.**  
   * 1.1.4.2.1 User shall enter his/her e-mail address in _Forgot Your Password_ page.  
   * 1.1.4.2.2 The system checks whether the given e-mail address is valid (correct and in the database).  
