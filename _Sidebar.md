@@ -46,6 +46,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Sequence-Diagrams)  
 * [Activity Diagrams](https://github.com/bounswe/bounswe2016group6/wiki/Activity-Diagrams)  
 * [Website Mockups](https://github.com/bounswe/bounswe2016group6/wiki/Website-Mockups)
+* [Android Mockups](https://github.com/bounswe/bounswe2016group6/wiki/Android-Mockups)
 
 ---
 
