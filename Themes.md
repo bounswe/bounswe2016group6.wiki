@@ -1,6 +1,5 @@
 * [Course Management](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#course-management)
 * [Learning](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#learning)
-* [User Interaction](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#user-interaction)
 * [Account](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#account)
 * [Login & Registration](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#login--registration)
 * [Search](https://github.com/bounswe/bounswe2016group6/wiki/User-Stories#search)
