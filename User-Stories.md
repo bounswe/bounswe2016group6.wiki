@@ -1,7 +1,6 @@
 Below are user stories grouped in accordance with themes
 * [Topic Management](#topic-management)
 * [Learning](#learning)
-* [User Interaction](#user-interaction)
 * [Account](#account)
 * [Login & Registration](#login--registration)
 * [Search](#search)
@@ -12,7 +11,7 @@ Below are user stories grouped in accordance with themes
 
 # Topic Management
 
-1. As a teacher, I want to be able to create new topics so that I can share my knowledge on the topic with my students.
+* As a teacher, I want to be able to create new topics so that I can share my knowledge on the topic with my students.
   - name of the topic must be given
   - keywords and tags must be given
   - topic description must be given
@@ -44,11 +43,6 @@ Below are user stories grouped in accordance with themes
 * As a student, I want to be presented with a test about topics I choose (if I don’t choose any topic, the system will present a test based on my past activity) by the system so that I can check my understanding of the material by myself.
 * As a student, I want to see my own learning statistics such as activity reports, test results, graphs showing my performance overall as well as my performance in each topic I have taken/am taking.
 
-# User Interaction 
-
-1. As a user, I want to follow other users who are interested in topics as mine so that I can see the topics other people preferring. 
-* As a student, I want to be able to follow topics, teachers and other students so that in case of new activity such as new topic material, new discussion, new topics I can get notified.
-* As a user, I want to be able to send messages to other users and get messages from other users so that I can instantly communicate about certain topics I have in my mind.
 
 # Account
 
