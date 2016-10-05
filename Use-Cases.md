@@ -149,32 +149,9 @@ to these keywords for better understanding of the use cases in our
 * The post will be removed from the posts lists of the user who created it.
 
 **Comments**:  
-* Moderators have the authorization to ban the creator of the post or send warnings to the creator of the post via e-mail.  
+* Moderators have the authorization to ban the creator of the post or send warnings to the creator of the post via e-mail.   
   
-###7. Teaching Collaboration  
-**Actor(s)**: Teacher
-
-**Goal**: Multiple teachers collaborate on the same topic to give more accurate information from several points of view about the topic.
-
-**Preconditions**:  
-* Inviting teacher should be following the invited teacher.
-
-**Steps**:  
-* Upon topic creation, hosting teacher may press **invite collaborators** button to invite people he/she is following.  
-* After topic creation, hosting teacher may press **invite collaborators** button in the topic page.  
-* An invitation will be sent to the specified user.  
-* If the user doesn’t accept the invitation, hosting teacher will be notified about the situation.  
-* If the user accepts the invitation, invited teacher will be able to edit all the content in the topic he/she is invited to.
-
-**Postconditions**:  
-* The post will belong to both the hosting and the invited teacher.  
-* The post will be listed in the posts list of both of the collaborators.
-
-**Comments**:  
-* Above steps are for only 2 collaborators. For multiple collaborators, the steps are the same.  
-* The precondition about teacher following each other is a restriction of our system. If multiple teachers are collaborating, it is more than likely they will need to converse with each other. The following is needed so that they can message with each other as well.  
-  
-###8. View a Post  
+###7. View a Post  
 **Actor(s)**: Registered user, nonregistered user
 
 **Goal**: View a post
@@ -189,7 +166,7 @@ to these keywords for better understanding of the use cases in our
 **Postconditions**:  
 * None  
   
-###9. Tagging  
+###8. Tagging  
 **Actor(s)**: Registered user, moderator
 
 **Goal**: To add related tags to a topic so that it can be found by other users searching for similar topics
@@ -206,31 +183,8 @@ to these keywords for better understanding of the use cases in our
 
 **Postconditions**:  
 * The tag will be added to the post.  
-  
-###10. Report Post  
-**Actor(s)**: Registered users
-
-**Goal**: To report posts that contain bad content
-
-**Preconditions**:  
-* User must be logged in.
-
-**Steps**:  
-* User clicks the report button at the bottom of the post he/she wants to report.  
-* A new report box appears.  
-* Users selects the report reason from the dropdown list.  
-  * bad language  
-  * bad content  
-  * unrelated tag  
-  * other  
-* In case of **other**, user enters the reason behind report.  
-* User clicks report button on the report box.  
-* Report is filed and sent for moderators to view.
-
-**Postconditions**:  
-* Reported user will not get notified about the report unless moderator finds the post inappropriate and contacts with the user directly.  
-  
-###11. Rating Users  
+    
+###9. Rating Users  
 **Actor(s)**: Registered users
 
 **Goal**: Rating other users
@@ -253,7 +207,7 @@ rater user.
 **Constraints**:  
 * Rating user must himself/herself have an average user rating of 3.  
 
-###12. Rating Posts  
+###10. Rating Posts  
 **Actor(s)**: Registered users
 
 **Goal**: Rating other people posts
@@ -272,7 +226,7 @@ rater user.
 **Constraints**:
 * Rating user must himself/herself have a user rating of 3.  
   
-###13. Media Content Sharing  
+###11. Media Content Sharing  
 **Actor(s)**: Student or teacher
 
 **Goal**: Share images, videos and other media content to enrich the informativeness of a post
@@ -295,7 +249,7 @@ rater user.
 * Image format = .jpeg, .bmp, .png, .gif  
 * Document format = .pdf, .doc, .docx, .txt  
 
-###14. Add a Comment  
+###12. Add a Comment  
 **Actor(s)**: Registered User
 
 **Goal**: Adding a comment to a topic or comment
@@ -314,26 +268,8 @@ rater user.
 * The comment will be visible by everyone using the system.  
 * The comment will be saved to contributions page of the commenting user.  
   
-###15. Messaging  
-**Actor(s)**: Registered users
-
-**Goal**: To make communication between the users of the system easier
-
-**Preconditions**:  
-* Users must be logged in  
-* Users should be following each other in order to message
-
-**Steps**:  
-* One of the users clicks to the messaging tab of the website.  
-* The user selects who he/she wants to message with.  
-* A new text box in which the users can message with each other appears.  
-* User writes his message and clicks send button in order to send a message.  
-* Message sent by the other user will automatically be shown in this text box.
-
-**Postconditions**:  
-* None  
   
-###16. Test Preparation  
+###13. Test Preparation  
 **Actor(s)**: Teacher
 
 **Goal**: Preparation of a test which will be solved by the students to test their knowledge in the topic
@@ -360,7 +296,7 @@ rater user.
 **Constraints**:  
 * A test can have at most 25 questions.  
   
-###17. Solving a Test  
+###14. Solving a Test  
 **Actor(s)**: Student
 
 **Goal**: To solve a test in order to assess the knowledge in the topic
@@ -380,7 +316,7 @@ rater user.
 **Postconditions**:
 * Student's performance statistics will be updated with the results taken from this test
   
-###18. Getting Automatic Test from System  
+###15. Getting Automatic Test from System  
 **Actor(s)**: Student
 
 **Goal**: Getting automatic tests for self-assessment
@@ -398,23 +334,23 @@ rater user.
 **Postconditions**:  
 * After test completion, according to the correct answer percentages with respect to topics, the system will the algorithms for generating automatic tests.  
   
-###19. Following  
+###16. Following  
 **Actor(s)**: Registered users
 
-**Goal**: Follow topics and users to get notifications about them and see what is going on
+**Goal**: Follow topics to get notifications about them and see what is going on
 
 **Preconditions**:  
 * The user should be logged in.
 
 **Steps**:  
-* User goes to a topic’s page or user’s page.  
-* User clicks the follow button to follow the topic or the user
+* User goes to a topic’s page.  
+* User clicks the follow button to follow the topic.
 
 **Postconditions**:  
 * Followed user will be added to the following list of the following user.  
 * Followed user will get a notification according to his/her notification preferences.  
   
-###20. Registration  
+###17. Registration  
 **Actor(s)**: Guest
 
 **Goal**: Signing up to the system
@@ -439,7 +375,7 @@ rater user.
 * Given password must be at least 5 characters, at most 20 characters.  
 * If the user chooses to become a teacher, he/she will have a 5 post trial time. If his/her posts are received with downvotes, teacher privilege will be taken away from the user.  
   
-###21. Update the Profile  
+###18. Update the Profile  
 **Actor(s)**: Registered User
 
 **Goal**: Edit the profile, account information
@@ -456,7 +392,7 @@ rater user.
 **Postconditions**:  
 * System updates user’s profile and other users can see the updated profile.  
   
-###22. Login  
+###19. Login  
 **Actor(s)**: Registered user
 
 **Goal**: Login to the system
@@ -472,7 +408,7 @@ rater user.
 * User will sign-in the system.  
 * User is headed to the homepage.  
   
-###23. Forgot My Password  
+###20. Forgot My Password  
 **Actor(s)**: Registered user
 
 **Goal**: Create a new password over the previous one
@@ -488,7 +424,7 @@ rater user.
 **Postconditions**:  
 * Password of the user with the given e-mail is updated.  
   
-###24. Delete Account  
+###21. Delete Account  
 **Actor(s)**: Registered user
 
 **Goal**: User deletes his own account
@@ -505,7 +441,7 @@ rater user.
 * All contributions of the user is deleted from the system  
 * User is deleted from all lists he/she was in. (follower list, contributer list, …)  
   
-###25. Ban Account  
+###22. Ban Account  
 **Actor(s)**: Moderator
 
 **Goal**: Suspending an account for a time which detected by act causing the ban.
@@ -521,7 +457,7 @@ rater user.
 
 * The user's account is deleted from the system. Steps for account deletion is carried out according to **Account Deletion** use case.  
   
-###26. View Contribution History  
+###23. View Contribution History  
 **Actor(s)**: Student, teacher
 
 **Goal**: To view previous collaborations in order to find them easily
@@ -540,7 +476,7 @@ rater user.
 **Comments**:  
 * If user doesn’t have any contributions, list will be empty.  
   
-###27. Getting Notification  
+###24. Getting Notification  
 **Actor(s)**: Registered user
 
 **Goal**: To get notified about followed topics, users, replies, etc.
@@ -556,7 +492,7 @@ rater user.
 **Postconditions**:  
 * None  
   
-###28. Change Language  
+###25. Change Language  
 **Actor(s)**: Everyone visiting the page
 
 **Goal**: To change the language of the system in order to understand what is going on.
@@ -577,7 +513,7 @@ rater user.
 * The system may remember the language preference of a nonregistered user from the IP address and show all the pages in that language. (Store only the ones that change the default language)  
 * The system should remember the language preference registered user. (Store only the ones that change the default language)
   
-###29. Save Content to Mobile App  
+###26. Save Content to Mobile App  
 **Actor(s)**: Registered user
 
 **Goal**: Save content in order to view them offline.
@@ -596,7 +532,7 @@ rater user.
 * Only topics can be saved. Specific parts of a topic cannot be saved.  
 * All saved material must be encrypted.  
   
-###30. Setting Topic Preferences  
+###27. Setting Topic Preferences  
 **Actor(s)**: Registered user
 
 **Goal**: Choosing topics that the user is interested in to get more related recommendations
