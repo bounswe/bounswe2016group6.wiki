@@ -154,30 +154,6 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ### Test Case 7###
 
-**Title:** Teaching  Collaboration  
-**Description:** Multiple teachers can collaborate on the same topic.  
-**Related requirement:**  1.1.1.2   
-**Precondition(s):** 
-  * User must be a teacher.  
-  * Inviting teacher should be following the invited teacher.
-
-
-**Steps**
-
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Upon topic creation, hosting teacher must press invite collaborators button.	| invite collaborators button | Button is pressed  and new page opens.| N/A | N/A | N/A |
-| 2 | Hosting teacher choose collaborators and press the send button.|Send Button | Button is pressed  and request is sended to collaborators.| N/A | N/A | N/A |
- 
-
-**Postconditions:**
- * Collaborators will get message about request
-
----
-
-
-### Test Case 8###
-
 **Title:** View a post  
 **Description:** Viewing a post  
 **Related requirement:** 1.1.1.9   
@@ -197,7 +173,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 ---
 
 
-### Test Case 9###
+### Test Case 8###
 
 **Title:** Tagging  
 **Description:** Adding or removing tags from a topic.  
@@ -223,28 +199,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 ---
 
-### Test Case 10###
 
-**Title:** Report Post  
-**Description:** Reporting posts that contain bad content.  
-**Related requirement:**   
-**Precondition(s):** 
-  * User must be logged in
-
-**Steps**
-
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User clicks the report button at the bottom of the post he/she wants to report.	|Report Button| A new report box appears.| N/A | N/A | N/A |
-| 2 | Users selects the report reason from the dropdown list and User clicks report button on the report box.	|Dropdown list ,report button  | Report is filed and sent for moderators to view.| N/A | N/A | N/A |
-
-**Postconditions:**
- * Reported user will not get notified about the report unless moderator finds the post inappropriate and contacts with the user directly.
-
----
-
-
-### Test Case 11 ###
+### Test Case 9 ###
 
 **Test Title:** Rating a user
 
@@ -268,7 +224,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
   * Rated user's new rating will be calculated based on the entered rating by the
 rater user.
 
-### Test Case 12 ###
+### Test Case 10 ###
 
 ---  
 
@@ -294,7 +250,7 @@ rater user.
 
 ---  
 
-### Test Case 13 ###
+### Test Case 11 ###
 
 **Title:** Sharing media contents
 
@@ -321,7 +277,7 @@ rater user.
 
 ---  
 
-### Test Case 14 ###
+### Test Case 12 ###
 
 **Title:** Adding a comment
 
@@ -348,34 +304,8 @@ rater user.
 
 ---  
 
-### Test Case 15 ###
 
-**Title:** Messaging
-
-**Description:** Making communication between the users of the system easier
-
-**Related Requirement:** Requirement 1.1.3.3
-
-**Precondition(s):**
-  * User must be logged in
-  * Users should be following each other in order to message
-
-**Steps**
-
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User goes to the messaging tab of the website. | Message button  |  |  |  |   |
-| 2 | The user selects who he/she wants to message with.  |   | Message recipient selected and a new text box appears |  |  |   |
-| 3 | User writes his message and sends it. | Some text and Send Button  | Message is sent |  |  |   |
-One of the users clicks to the messaging tab of the website.
-
-
-**Postconditions:**
-  * None
-
----  
-
-### Test Case 16###
+### Test Case 13###
 
 **Title:** Test Preparation
 
@@ -407,7 +337,7 @@ One of the users clicks to the messaging tab of the website.
 
 ---  
 
-### Test Case 17###
+### Test Case 14###
 
 **Title:** Solving a Test
 
@@ -433,7 +363,7 @@ One of the users clicks to the messaging tab of the website.
 
 ---  
 
-### Test Case 18###
+### Test Case 15###
 
 **Title:** Getting Automatic Test from System
 
@@ -459,11 +389,11 @@ One of the users clicks to the messaging tab of the website.
 
 ---  
 
-### Test Case 19###
+### Test Case 16###
 
 **Title:** Following
 
-**Description:** Following topics and users to get notifications about them and see what is going on.
+**Description:** Following topics to get notifications about them and see what is going on.
 
 **Related Requirements:** 1.1.3.1, 1.1.3.2
 
@@ -475,8 +405,8 @@ One of the users clicks to the messaging tab of the website.
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User goes to a topic’s page or user’s page. | N/A | N/A | N/A | N/A | N/A |
-| 2 | User follows a topic or a user | 'Follow' button | N/A | N/A | N/A | N/A |
+| 1 | User goes to a topic’s page. | N/A | N/A | N/A | N/A | N/A |
+| 2 | User follows a topic. | 'Follow' button | N/A | N/A | N/A | N/A |
 
 **Postconditions:**
 
@@ -485,7 +415,7 @@ One of the users clicks to the messaging tab of the website.
 
 ---  
 
-### Test Case 20###
+### Test Case 17###
 
 **Title:** Registration
 
@@ -515,7 +445,7 @@ One of the users clicks to the messaging tab of the website.
 ---  
 
   
-### Test Case 26###
+### Test Case 18###
 
 **Title:** View Contribution History
 
@@ -540,7 +470,7 @@ One of the users clicks to the messaging tab of the website.
 
 ---
 
-### Test Case 27###
+### Test Case 19###
 
 **Title:** Getting Notification
 
@@ -565,7 +495,7 @@ One of the users clicks to the messaging tab of the website.
 * None
 
 ---
-### Test Case 28###
+### Test Case 20###
 
 **Title:** Change Language
 
@@ -592,7 +522,7 @@ Comments:
 
 ---
 
-### Test Case 29 ###
+### Test Case 21 ###
 
 **Title:** Save Content to Mobile App
 
@@ -620,7 +550,7 @@ usage.
 
 ---
 
-### Test Case 30 ###
+### Test Case 22 ###
 
 **Title:** Setting Topic Preferences
 
