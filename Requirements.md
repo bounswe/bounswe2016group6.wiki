@@ -37,49 +37,40 @@ The system is a Web and Android application that involves creating a learning sp
    * 1.1.1.1.4 The system shall associate the teacher and his/her topic  
      * 1.1.1.1.4.1 Whenever a topic is viewed, its teacher shall be seen  
      * 1.1.1.1.4.2 Whenever a teacher is viewed, all of his/her topics shall be seen  
-   * 1.1.1.1.5 Associated topics shall be related via semantic tagging.
-* **1.1.1.2 Teachers shall be able to teach topics cooperatively with other teachers.**  
-  * 1.1.1.2.1 Whenever a teacher is creating a topic, there shall be an option to invite other teachers to collaborate.  
-    * 1.1.1.2.1.1 A teacher may invite as many teachers as he/she wants.  
-    * 1.1.1.2.1.2 A teacher may invite only the teachers he/she is following.  
-    * 1.1.1.2.1.3 An invited teacher may or may not accept the collaboration invitation.  
-    * 1.1.1.2.2 If the invited teacher accepts the invitation, then both teachers will have the same level of total modification access to the new topic.  
-* **1.1.1.3 Teachers shall be able to create materials about a topic.**  
-  * 1.1.1.3.1 Materials related to a topic shall only be seen under that topic.  
-  * 1.1.1.3.2 Materials may be documents.  
-    * 1.1.1.3.2.1 Documents shall be in .pdf, .doc, .docx, .txt formats  
-  * 1.1.1.3.3 Materials may be images.  
-    * 1.1.1.3.3.1 Images shall be in .jpeg, .png, .bmp, .gif formats  
-    * 1.1.1.3.3.2 Image size shall be less than 10 Megabytes  
-  * 1.1.1.3.4 Materials may be videos.  
-    * 1.1.1.3.4.1 Videos shall be in .mp4, .avi, .mpeg formats.  
-    * 1.1.1.3.4.2 Video size shall be less than 1 Gigabytes  
-* **1.1.1.4 Teachers shall be able to do post quizzes to their topics.**  
-  * 1.1.1.4.1 Teachers shall post the quiz when creating or editing a topic they have posted.  
-    * 1.1.1.4.1.1 Correct answers to each question shall be given when preparing the quiz.  
-  * 1.1.1.4.2 Students shall be able to see the results of their quizzes immediately after they complete the quiz.  
-  * 1.1.1.4.3 Teachers shall be able to see the results of a quiz he/she gave.  
-    * 1.1.1.4.3.1 Teacher shall be able to see the overall success rate of a quiz.  
-      * 1.1.1.4.3.1.1 Results shall be visualized by graphs.  
-      * 1.1.1.4.3.1.2 Teacher shall be able to see success rate of each question in the quiz.  
-  * 1.1.1.4.4 Quizzes may contain at most 20 questions.  
-  * 1.1.1.4.5 Quizzes should consist of multiple-choice questions.  
-* **1.1.1.5 Teachers shall be able to create glossaries about their topics.**  
-  * 1.1.1.5.1 Glossary shall be searchable. Searching the glossary is the same as searching for topics detailed in requirement 1.1.6.1.  
-    * 1.1.1.5.1.1 Search shall look all the semantic tags set by the system.  
-  * 1.1.1.5.2 Teacher shall set cross-references to other definitions in the glossary or in other glossaries in the system.  
-* **1.1.1.6 Students shall be able to contribute to the discussions under a topic.**  
-  * 1.1.1.6.1 Students may share written materials and/or media  
-    * 1.1.1.6.1.1 Constraints about sharing are the same as 1.1.1.3.  
-* **1.1.1.7 Teachers shall be able to see the feedback about his/her topics with visualizations.**  
-  * 1.1.1.7.1 Feedback shall consist of number of visitors, popularity, rating.  
-  * 1.1.1.7.2 Visualizations should be downloadable as image files.  
-        * 1.1.1.7.2.1 Image file may be in .jpeg or .png formats.  
-		* 1.1.1.7.2.2 Guest users may not download image files.  
-* **1.1.1.8 The system shall send notifications whenever a user’s followed teacher creates new content.**  
-* **1.1.1.9 Guest users shall be able to view any topic in the system.
-* **1.1.1.10 The logged in user shall be able to edit his/her posts.
-* **1.1.1.11 The logged in user shall be able to delete his/her posts. 
+   * 1.1.1.1.5 Associated topics shall be related via semantic tagging.  
+* **1.1.1.2 Teachers shall be able to create materials about a topic.**  
+  * 1.1.1.2.1 Materials related to a topic shall only be seen under that topic.  
+  * 1.1.1.2.2 Materials may be documents.  
+    * 1.1.1.2.2.1 Documents shall be in .pdf, .doc, .docx, .txt formats  
+  * 1.1.1.2.3 Materials may be images.  
+    * 1.1.1.2.3.1 Images shall be in .jpeg, .png, .bmp, .gif formats  
+    * 1.1.1.2.3.2 Image size shall be less than 5 Megabytes  
+  * 1.1.1.2.4 Materials may be videos.  
+    * 1.1.1.2.4.1 Videos shall be in .mp4, .avi, .mpeg formats.  
+    * 1.1.1.2.4.2 Video size shall be less than 1 Gigabytes  
+* **1.1.1.3 Teachers shall be able to do post quizzes to their topics.**  
+  * 1.1.1.3.1 Teachers shall post the quiz when creating or editing a topic they have posted.  
+    * 1.1.1.3.1.1 Correct answers to each question shall be given when preparing the quiz.  
+  * 1.1.1.3.2 Students shall be able to see the results of their quizzes immediately after they complete the quiz.  
+  * 1.1.1.3.3 Teachers shall be able to see the results of a quiz he/she gave.  
+    * 1.1.1.3.3.1 Teacher shall be able to see the overall success rate of a quiz.  
+      * 1.1.1.3.3.1.1 Results shall be visualized by graphs.  
+      * 1.1.1.3.3.1.2 Teacher shall be able to see success rate of each question in the quiz.  
+  * 1.1.1.3.4 Quizzes may contain at most 20 questions.  
+  * 1.1.1.3.5 Quizzes should consist of multiple-choice questions.  
+* **1.1.1.4 Teachers shall be able to create glossaries about their topics.**  
+  * 1.1.1.4.1 Glossary shall be searchable. Searching the glossary is the same as searching for topics detailed in requirement 1.1.5.1.  
+    * 1.1.1.4.1.1 Search shall look all the semantic tags set by the system.  
+  * 1.1.1.4.2 Teacher shall set cross-references to other definitions in the glossary or in other glossaries in the system.  
+* **1.1.1.5 Students shall be able to contribute to the discussions under a topic.**  
+  * 1.1.1.5.1 Students may share written materials and/or media  
+    * 1.1.1.5.1.1 Constraints about sharing are the same as 1.1.1.3.  
+* **1.1.1.6 Teachers shall be able to see the feedback about his/her topics with visualizations.**  
+  * 1.1.1.6.1 Feedback shall consist of number of visitors, popularity, rating.  
+* **1.1.1.7 The system shall send notifications whenever a user’s followed teacher creates new content.**  
+* **1.1.1.8 Guest users shall be able to view any topic in the system.
+* **1.1.1.9 The logged in user shall be able to edit his/her posts.
+* **1.1.1.10 The logged in user shall be able to delete his/her posts. 
  
 
 ### 1.1.2 Learning
@@ -93,92 +84,67 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.2.3.1 If user specifies the topics of the test, the system shall provide a test about those topics.  
   * 1.1.2.3.2 If user doesn’t specify any topics, the system shall provide a test about the user’s 5 most visited topics.  
 
-### 1.1.3 User Interaction 
-* **1.1.3.1 Users shall be able to follow other users.**  
-  * 1.1.3.1.1 Following a user is a one way relation; A follows B doesn't mean B follows A.  
-  * 1.1.3.1.2 Following a user shall be through sending follow requests to other users.  
-   * 1.1.3.1.2.1 A user may or may not accept the follow request sent to him/her.  
-* **1.1.3.2 Users shall be able to follow topics.**  
-* **1.1.3.3 Users shall be able to send messages to other users.**  
-  * 1.1.3.3.1 Users may start a new conversation only with the users they follow.  
-  * 1.1.3.3.2 A user should be able to reply to messages sent to him/her even though he/she doesn't follow the sender.  
-
-### 1.1.4 Account
-* **1.1.4.1 User profile page shall consist of**  
-  * User's most interested, visited, contributed topics.  
-  * User's success rate at the topics he/she took quizzes listed from the most successful to the least successful.  
+### 1.1.3 Account
+* **1.1.3.1 User profile page shall consist of**  
+  * User's most interested, contributed topics.    
   * User's profile photo.  
-* **1.1.4.2 Users shall be able to deactivate their accounts through _deactivate your account_ page under profile page**  
-  * 1.1.4.2.1 Users shall retype their password to deactivate their account.  
-  * 1.1.4.2.2 The system shall delete all previous user information about deactivated accounts.  
-* **1.1.4.3 Users shall be able to display the topics they follow on their account page.**  
-  * 1.1.4.3.1 The system will automatically display users’ topics in reverse chronological order of their recent activity.  
-* **1.1.4.4 Users shall be able to edit their preferences on their account page.**  
-  * 1.1.4.4.1 Users shall be able to select whether they want to share their real name.  
-  * 1.1.4.4.2 Users shall be able to select whether they want to share their e-mail address.  
-  * 1.1.4.4.3 Users shall be able to select whether they want to display their topics of interest.  
-* **1.1.4.5 Students shall be automatically promoted to teacher status if they have more than 10 answers which are teacher-endorsed, or up-voted by more than 50% of their classmates.**  
-  * 1.1.4.5.1 The system shall notify the user of their promotion.  
-* **1.1.4.6 The system shall send rating notifications to users.**  
-  * 1.1.4.6.1 Users shall be able to customize this setting.  
-* **1.1.4.7 Registered users shall be able to customize their homepage so that they see topics that they are more interested in.**  
-* **1.1.4.8 Guest users shall see the most popular topics in the homepage.**  
+* **1.1.3.2 Users shall be able to deactivate their accounts through _deactivate your account_ page under profile page**  
+  * 1.1.3.2.1 Users shall retype their password to deactivate their account.  
+* **1.1.3.3 Users shall be able to display the topics they follow on their account page.**  
+  * 1.1.3.3.1 The system will automatically display users’ topics in reverse chronological order of their recent activity.  
+* **1.1.3.4 Users shall be able to edit their preferences on their account page.**  
+  * 1.1.3.4.1 Users shall be able to select whether they want to share their real name.  
+  * 1.1.3.4.2 Users shall be able to select whether they want to share their e-mail address.  
+  * 1.1.3.4.3 Users shall be able to select whether they want to display their topics of interest.    
+* **1.1.3.5 Registered users shall be able to customize their homepage so that they see topics that they are more interested in.**  
+* **1.1.3.6 Guest users shall see the most popular topics in the homepage.**  
 
-### 1.1.5. Login & Registration
-* **1.1.5.1 Users may login with either of**
+### 1.1.4. Login & Registration
+* **1.1.4.1 Users may login with either of**
   * username and password
   * e-mail and password
-  * Google account
-  * Facebook account
-* **1.1.5.2 Users should be able to get a new password when they wish by going through the steps of _Forgot Your Password_ mechanism.**  
-  * 1.1.5.2.1 User shall enter his/her e-mail address in _Forgot Your Password_ page.  
-  * 1.1.5.2.2 The system checks whether the given e-mail address is valid (correct and in the database).  
-  * 1.1.5.2.3 A one-time e-mail is sent to the given e-mail address.  
-  * 1.1.5.2.4 User shall click the link in the sent e-mail.  
-  * 1.1.5.2.5 User shall enter the new password twice to reset his/her password.  
-* **1.1.5.3 Non-registered users shall be given the option to signup as a teacher to the system.**  
-  * 1.1.5.3.1 After signing up as a teacher, students will have a 
-* **1.1.5.4 The system shall require a two-step sign-up mechanism from users.**  
-  * 1.1.5.4.1 In the first step, the user shall provide his/her e-mail address.  
-  * 1.1.5.4.2 In the second step, the user shall enter the one-time-pass sent to his/her e-mail.  
+* **1.1.4.2 Users should be able to get a new password when they wish by going through the steps of _Forgot Your Password_ mechanism.**  
+  * 1.1.4.2.1 User shall enter his/her e-mail address in _Forgot Your Password_ page.  
+  * 1.1.4.2.2 The system checks whether the given e-mail address is valid (correct and in the database).  
+  * 1.1.4.2.3 A one-time e-mail is sent to the given e-mail address.  
+  * 1.1.4.2.4 User shall click the link in the sent e-mail.  
+  * 1.1.4.2.5 User shall enter the new password twice to reset his/her password.  
+* **1.1.4.3 Non-registered users shall be given the option to signup as a teacher to the system.**  
+  * 1.1.4.3.1 After signing up as a teacher, students will have a 
 
-### 1.1.6 Search
-* **1.1.6.1 Registered and non-registered users shall be able to search through all topics.**  
-  * 1.1.6.1.1 Users shall be able to do a basic search.  
-    * 1.1.6.1.1.1 User shall enter what he/she wants to search for and searches.  
-  * 1.1.6.1.2 Users shall be able to do a advanced search.  
-    * 1.1.6.1.2.1 Filtering by tags will be allowed.  
-    * 1.1.6.1.2.2 Users should be able to select to search through followed/not followed topics (or both).  
-    * 1.1.6.1.2.3 Combining multiple search terms with Boolean operators AND, OR, NOT should be supported.  
-    * 1.1.6.1.2.4 Filtering by dates shall be supported.  
-    * 1.1.6.1.2.5 Search results will be displayed in order of relevance to search terms and users’ interests.  
-  * 1.1.6.1.3 Search term shall contain more than 2, less than 100 characters.  
-* **1.1.6.2 Registered users shall be able to see their previous searches.**  
-  * 1.1.6.2.1 The system shall display a link to the previous search history on the users’ search page.  
+### 1.1.5 Search
+* **1.1.5.1 Registered and non-registered users shall be able to search through all topics.**  
+  * 1.1.5.1.1 Users shall be able to do a basic search.  
+    * 1.1.5.1.1.1 User shall enter what he/she wants to search for and searches.  
+  * 1.1.5.1.2 Users shall be able to do a advanced search.  
+    * 1.1.5.1.2.1 Filtering by tags will be allowed.  
+    * 1.1.5.1.2.2 Users should be able to select to search through followed/not followed topics (or both).  
+    * 1.1.5.1.2.3 Combining multiple search terms with Boolean operators AND, OR, NOT should be supported.  
+    * 1.1.5.1.2.4 Filtering by dates shall be supported.  
+    * 1.1.5.1.2.5 Search results will be displayed in order of relevance to search terms and users’ interests.  
+  * 1.1.5.1.3 Search term shall contain more than 2, less than 100 characters.  
+* **1.1.5.2 Registered users shall be able to see their previous searches.**  
+  * 1.1.5.2.1 The system shall display a link to the previous search history on the users’ search page.  
 
-### 1.1.7 Rating
-* **1.1.7.1 Students shall be able to rate teachers.**  
-  * 1.1.7.1.1 Rating system shall be scaled from 1 to 5. 1 is insufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.  
-  * 1.1.7.1.2 Rating shall consist of a brief summary and description.  
-  * 1.1.7.1.3 Only registered users shall rate teachers.  
-* **1.1.7.2 Users shall be able to rate topics and comments created by other users.**  
-  * 1.1.7.2.1 Rating of topics and comments shall be based on upvotes and downvotes.  
-  * 1.1.7.2.2 User must have contributed to at least 5 different topics in order to vote other user's topics or comments.  
-* **1.1.7.3 Students shall be able to get recommendations about topics and/or teachers.**  
-  * 1.1.7.3.1 Students should see their recommendations on their homepage.  
-  * 1.1.7.3.2 Recommendations shall be given according to past activity of the student.  
-    * 1.1.7.3.2.1 Data about the student's most visited, preferred, interested topics will be collected by the system.  
-    * 1.1.7.3.2.2 According to the collected data, the system shall generate the most relevant semantic tags that interest the user.  
-    * 1.1.7.3.2.3 The topics and the students will be ordered with respect to their relevancy to the generated semantic tags.  
+### 1.1.6 Rating
+* **1.1.6.1 Students shall be able to rate teachers.**  
+  * 1.1.6.1.1 Rating system shall be scaled from 1 to 5. 1 is insufficient, 2 is not bad, 3 is moderate, 4 is sufficient, 5 is very good.  
+  * 1.1.6.1.2 Rating shall consist of a brief summary and description.  
+  * 1.1.6.1.3 Only registered users shall rate teachers.  
+* **1.1.6.2 Users shall be able to rate topics and comments created by other users.**  
+  * 1.1.6.2.1 Rating of topics and comments shall be based on upvotes and downvotes.  
+  * 1.1.6.2.2 User must have contributed to at least 5 different topics in order to vote other user's topics or comments.  
+* **1.1.6.3 Students shall be able to get recommendations about topics and/or teachers.**  
+  * 1.1.6.3.1 Students should see their recommendations on their homepage.  
+  * 1.1.6.3.2 Recommendations shall be given according to past activity of the student.  
+    * 1.1.6.3.2.1 Data about the student's most visited, preferred, interested topics will be collected by the system.  
+    * 1.1.6.3.2.2 According to the collected data, the system shall generate the most relevant semantic tags that interest the user.  
+    * 1.1.6.3.2.3 The topics and the students will be ordered with respect to their relevancy to the generated semantic tags.  
 
-### 1.1.8 Comment
-* **1.1.8.1 Teachers shall be able to delete comments belonging to his/her topic**
-  * 1.1.8.1.1 Teachers shall not be able to delete comments not belonging to their topics.  
-* **1.1.8.2 The students shall be able to put comments or questions on materials.**  
-  * 1.1.8.2.1 Only registered students can put comments or questions.  
-* **1.1.8.3 Users shall be able to save selected comments.**  
-  * 1.1.8.3.1 Saved comments shall be accessed from user’s page.  
-
+### 1.1.7 Comment
+  
+* **1.1.7.1 The students shall be able to put comments or questions on topics.**  
+  * 1.1.7.1.1 Only registered students can put comments or questions.  
 
 ## 1.2 Non-functional Requirements
 
@@ -192,10 +158,9 @@ The system is a Web and Android application that involves creating a learning sp
 * **1.2.1.3 The system shall be available to users 99% of the time.**
 * **1.2.1.4 In the event of a failure, the system shall be up within 2 hours.**
 * **1.2.1.5 There shall be weekly backups of the system.**
-* **1.2.1.6 All passwords stored in the database must be hashed and encrypted.**
 
 ### 1.2.2 Security
-* **1.2.2.1 All materials uploaded to the system shall be encrypted.**  
+* **1.2.2.1 All passwords stored in the database must be hashed and encrypted.**  
 
 # 2.Mobile Application Requirements
 ### 2.1 Functional Requirements:
