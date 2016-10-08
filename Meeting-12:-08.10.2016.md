@@ -1,5 +1,6 @@
-**Location:** Bogazici University CMPE Student Lounge
-**Date:** Saturday Oct 08 2016 @ 14:00
+*Location: Bogazici University CMPE Student Lounge*
+
+*Date: Saturday Oct 08 2016 @ 14:00*
 
 ## Attendees
 
