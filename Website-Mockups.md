@@ -5,7 +5,7 @@
 ![signup login](http://imgur.com/1IB4mPT.png)
 
 ##Profile Page
-![profile page](http://imgur.com/KpeLIjn.jpg)
+![profile page](http://imgur.com/a/HCe4B.jpg)
 
 ##Landing Page of Registered User
 ![home page](http://imgur.com/wGJM9BL.jpg)
