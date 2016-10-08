@@ -15,5 +15,8 @@
 ##Topic Creation
 ![topic creation](http://i.imgur.com/8480KMl.png) 
 
+##Create Quiz Questions and Answers
+![question creation](http://i.imgur.com/20OHZyc.png) 
+
 ##Search Page
 ![search](http://i.imgur.com/rJ1MxH0.jpg)
