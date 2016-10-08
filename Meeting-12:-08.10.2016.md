@@ -1,5 +1,5 @@
-**Location**: BM Launge  
-**Date**: Tuesday Nov 08 2016 @ 14:00
+**Location:** Bogazici University CMPE Student Lounge
+**Date:** Saturday Oct 08 2016 @ 14:00
 
 ## Attendees
 
@@ -25,4 +25,3 @@
 * Ahmet Zorer: Will explain mobile application mock ups for a student scenerio in the presentation.
 * Esra Alınca: Will do introduction part of the presentation.
 * Ali Can Erkılıç, Arda Akdemir, Melih Demirören: Will prepare milestone report.
-
