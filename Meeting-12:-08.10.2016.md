@@ -16,7 +16,7 @@
 
 * Ahmet Zorer, Muaz Ekici: Prepared mobile mock ups for a student scenerio.
 * Erhan Çağırıcı: Prepared project plan.
-* Esra Alınca: Prepared presentation (Presentation includes description of the project, group members and distribution of tasks) and a web application quiz mock up.
+* Esra Alınca: Prepared presentation (Presentation includes description of the project, group members and distribution of tasks) and prepared a web application quiz mock up.
 * Güfte Seren Sürmeli, Esra Alınca: Checked other web application mock ups and changed them according to edited requirements.
 
 ## What will be done after meeting
