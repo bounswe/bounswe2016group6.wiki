@@ -24,5 +24,5 @@
 * Erhan Çağırıcı: Will explain web application mock ups for a teacher scenerio in the presentation.
 * Ahmet Zorer: Will explain mobile application mock ups for a student scenerio in the presentation.
 * Esra Alınca: Will do introduction part of the presentation.
-* Güfte Seren Sürmeli, Melih Demirören: Milestone report.
+* Ali Can Erkılıç, Arda Akdemir, Melih Demirören: Will prepare milestone report.
 
