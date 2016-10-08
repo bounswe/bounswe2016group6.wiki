@@ -74,9 +74,9 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.2.2.2 If user doesn’t specify any topics, the system shall provide a test about the user’s 5 most visited topics.  
 
 ### 1.1.3 Account
-* **1.1.3.1 User profile page shall consist of**  
-  *1.1.3.1.1 User's most interested, contributed topics and teachers.    
-  *1.1.3.1.2 User's profile photo.  
+* **1.1.3.1 User profile page shall consist of**
+  * 1.1.3.1.1 User's most interested, contributed topics and teachers.    
+  * 1.1.3.1.2 User's profile photo.  
 * **1.1.3.2 Users shall be able to deactivate their accounts through _deactivate your account_ page under profile page**  
   * 1.1.3.2.1 Users shall retype their password to deactivate their account.  
 * **1.1.3.3 Users shall be able to display the topics and teachers they follow on their account page.**  
@@ -90,9 +90,9 @@ The system is a Web and Android application that involves creating a learning sp
 
 ### 1.1.4. Login & Registration
 * **1.1.4.1 Users may login with either of**
-  *1.1.4.1.1 username and password
-  *1.1.4.1.2 e-mail and password
-* **1.1.4.2 Logged in users shall be able to logout
+  * 1.1.4.1.1 username and password
+  * 1.1.4.1.2 e-mail and password
+* **1.1.4.2 Logged in users shall be able to logout**
 * **1.1.4.3 Users should be able to recover his/her password by going through the steps of _Forgot Your Password_ mechanism.**  
 * **1.1.4.4 Non-registered users shall be given the option to signup as a teacher to the system.**  
 
