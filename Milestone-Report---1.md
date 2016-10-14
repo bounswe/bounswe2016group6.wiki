@@ -57,9 +57,9 @@ All the objectives were met. To elaborate some issues:
 * Division of the team into appropriate subgroups and assigning the subgroup's tasks are done.
 
 * Presentation is done, but considering the mockups and the scenario we should take further action. 
-  *As far as web application concerned, there was a lack of scenario and therefore the demonstration of the website mockups did not please the customer. The demonstration was like a modular explanation of the website but it should have been based upon a solid scenario. Further action will be taken on this.  
+  * As far as web application concerned, there was a lack of scenario and therefore the demonstration of the website mockups did not please the customer. The demonstration was like a modular explanation of the website but it should have been based upon a solid scenario. Further action will be taken on this.  
 
-  *As far as android application concerned, the scenario was told and the demonstration of mockups was done accordingly. Android mockups were sufficiently good but still, we will meet to assess them and do modifications if necessary. 
+  * As far as android application concerned, the scenario was told and the demonstration of mockups was done accordingly. Android mockups were sufficiently good but still, we will meet to assess them and do modifications if necessary. 
 
 ### Tools and technologies
 
