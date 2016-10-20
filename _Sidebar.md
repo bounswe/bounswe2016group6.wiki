@@ -24,6 +24,7 @@
 * [Meeting 10 - 27.09.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-10:--27.09.2016)
 * [Meeting 11 - 04.10.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-11:-04.10.2016)
 * [Meeting 12 - 08.10.2016](https://github.com/bounswe/bounswe2016group6/wiki/Meeting-12:-08.10.2016)
+* [Android Meeting 1 - 20.10.2016](https://github.com/bounswe/bounswe2016group6/wiki/Android-Meeting-1:-20.10.2016)
 
 ---  
 
