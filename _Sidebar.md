@@ -73,7 +73,7 @@
 * [Reviews for Group 12](https://github.com/bounswe/bounswe2016group6/wiki/Reviews)
 
 ### Members
-* [Ahmet Zorer] (https://github.com/bounswe/bounswe2016group6/wiki/Ahmet-Zorer)  
+* [Ahmet Zorer] (https://github.com/ahmetcj4)  
 * [Ali Can Erkilic] (https://github.com/bounswe/bounswe2016group6/wiki/Ali-Can-Erkilic)
 * [Arda Akdemir] (https://github.com/bounswe/bounswe2016group6/wiki/Arda-Akdemir)
 * [Erhan Çağırıcı] (https://github.com/bounswe/bounswe2016group6/wiki/Erhan-Çağırıcı)    
