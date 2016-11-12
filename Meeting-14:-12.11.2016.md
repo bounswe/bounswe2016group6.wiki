@@ -34,6 +34,5 @@ The main objective of this session was to synchronize our knowledge about the la
 * Muaz Ekici: Quiz page design in Android will go on.
 * Güfte Seren Sürmeli: Add new topic functionality in frontend.
 * Ali Can Erkılıç: Frontend design will go on.
-* Melih Demirören: [12/11 18:20] Melih Demiroren: Semantic search research,
-recommendation, developing tag system in backend.
+* Melih Demiroren: Semantic search research, recommendation, developing tag system in backend.
 
