@@ -19,10 +19,10 @@ The main objective of this session was to synchronize our knowledge about the la
 * Erhan Çağırıcı: Question model is created. Helped to other group members for coordination.
 * Ahmet Zorer: Guillotine menu library is added. Add new topic pages created and implemented.
 * Arda Akdemir: Profile page made and search bar is added to homepage in frontend.
-* Güfte Seren Sürmeli: Databaseden birşeyleri frontendde göstermek - edit topic'in frontendi
+* Güfte Seren Sürmeli: Edit topic functionality in frontend.
 * Muaz Ekici: Quiz page design in Android. 
 * Esra Alınca: Profile page is added. Guillotine menu is added to homepage. 
-* Ali Can Erkılıç: Adding comment functionality to frontend.
+* Ali Can Erkılıç: Adding comment functionality to frontend. Connected carousel and view topic in homepage.
 * Melih Demirören: Search implementation in backend.
 
 ## What will be done after meeting
@@ -34,6 +34,6 @@ The main objective of this session was to synchronize our knowledge about the la
 * Muaz Ekici: Quiz page design in Android will go on.
 * Güfte Seren Sürmeli: Add new topic functionality in frontend.
 * Ali Can Erkılıç: Frontend design will go on.
-* Melih Demirören: Search implementation in backend will go on.
-
+* Melih Demirören: [12/11 18:20] Melih Demiroren: Semantic search research, Recommendation
+recommendation, developing tag system in backend.
 
