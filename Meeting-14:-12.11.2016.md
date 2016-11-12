@@ -23,7 +23,7 @@ The main objective of this session was to synchronize our knowledge about the la
 * Muaz Ekici: Quiz page design in Android. 
 * Esra Alınca: Profile page is added. Guillotine menu is added to homepage. 
 * Ali Can Erkılıç: Adding comment functionality to frontend.
-* Melih Demirören: 
+* Melih Demirören: Search implementation in backend.
 
 ## What will be done after meeting
 
@@ -34,6 +34,6 @@ The main objective of this session was to synchronize our knowledge about the la
 * Muaz Ekici: Quiz page design in Android will go on.
 * Güfte Seren Sürmeli: Add new topic functionality in frontend.
 * Ali Can Erkılıç: Frontend design will go on.
-* Melih Demirören:
+* Melih Demirören: Search implementation in backend will go on.
 
 
