@@ -14,7 +14,7 @@
 * Ali Can Erkılıç
  
 ## What was done at the meeting
-The main objective of this session was to synchronize our knowledge about the latest improvements about the project. Erhan explained how the database system is working and how should the communication with backend be made to other members. 
+
 
 * Erhan Çağırıcı: Question model is created. Helped to other group members for coordination.
 * Ahmet Zorer: Guillotine menu library is added. Add new topic pages created and implemented.
