@@ -21,7 +21,7 @@ The main objective of this session was to synchronize our knowledge about the la
 * Arda Akdemir: Profile page made and search bar is added to homepage in frontend.
 * Güfte Seren Sürmeli: Edit topic functionality in frontend.
 * Muaz Ekici: Quiz page design in Android. 
-* Esra Alınca: Profile page is added. Guillotine menu is added to homepage. 
+* Esra Alınca: Profile page is added and guillotine menu is added to homepage in Android.
 * Ali Can Erkılıç: Adding comment functionality to frontend. Connected carousel and view topic in homepage.
 * Melih Demirören: Search implementation in backend.
 
