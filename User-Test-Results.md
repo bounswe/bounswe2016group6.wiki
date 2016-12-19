@@ -1,4 +1,4 @@
-We have tested the website with real users. The documents of the test is below: 
+We have tested the website with real users. The documents of the test are below: 
 
 * [Test with first user.](https://drive.google.com/open?id=0B9p9oNiz4eyOZjRMYURWQ3Rvd00)
 
