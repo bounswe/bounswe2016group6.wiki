@@ -68,6 +68,12 @@
 
 --- 
 
+### Manuals
+*[Android Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpSTNYdDJsQnJwTTg)
+*[Web Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpSTNYdDJsQnJwTTg)
+
+---
+
 ###Milestones
 * [Milestone Report 1 (Spring 2016)](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Report-1)
 * [Milestone Report 2 (Spring 2016)](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Report-2)
