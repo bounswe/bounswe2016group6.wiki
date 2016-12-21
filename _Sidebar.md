@@ -74,8 +74,12 @@
 * [Milestone Report 1 (Fall 2016)](https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Report---1)
 * [Milestone Report 2 (Fall 2016)] (https://github.com/bounswe/bounswe2016group6/wiki/Milestone-Report-2-(Fall-2016))
 
+---  
+
 ###Peer Reviews
 * [Reviews for Group 12](https://github.com/bounswe/bounswe2016group6/wiki/Reviews)
+
+---  
 
 ### Members
 * [Ahmet Zorer] (https://github.com/ahmetcj4)  
@@ -85,7 +89,10 @@
 * [Esra Alınca] (https://github.com/bounswe/bounswe2016group6/wiki/Esra-Alınca)
 * [Güfte Seren Sürmeli] (https://github.com/bounswe/bounswe2016group6/wiki/Güfte-Seren-Sürmeli)
 * [Melih Demirören] (https://github.com/bounswe/bounswe2016group6/wiki/Melih-Demir%C3%B6ren)
-* [Muaz Ekici] (https://github.com/bounswe/bounswe2016group6/wiki/Muaz-Ekici)  
+* [Muaz Ekici] (https://github.com/bounswe/bounswe2016group6/wiki/Muaz-Ekici) 
+
+---  
+ 
 * [~~Azmi Özgen~~] (https://github.com/bounswe/bounswe2016group6/wiki/Azmi-Özgen) 
 * [~~Eşref Özdemir~~] (https://github.com/bounswe/bounswe2016group6/wiki/E%C5%9Fref-%C3%96zdemir)
 * [~~Utku Alhan~~] (https://github.com/bounswe/bounswe2016group6/wiki/Utku-Alhan)   
