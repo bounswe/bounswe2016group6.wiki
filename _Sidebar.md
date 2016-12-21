@@ -69,8 +69,8 @@
 --- 
 
 ### Manuals
-* [Android Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpSTNYdDJsQnJwTTg)
-* [Web Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpSTNYdDJsQnJwTTg)
+* [Android Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpNGx2eHRIbXVzQW8)
+* [Web Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpNGx2eHRIbXVzQW8)
 
 ---
 
