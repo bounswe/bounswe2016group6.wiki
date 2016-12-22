@@ -70,7 +70,7 @@
 
 ### Manuals
 * [Android Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpNGx2eHRIbXVzQW8)
-* [Web Manual](https://drive.google.com/open?id=0B46FXMd7ZbGpNGx2eHRIbXVzQW8)
+* [Web Manual](https://drive.google.com/open?id=0B9p9oNiz4eyOcWl5WWp3RVdTYkU)
 
 ---
 
