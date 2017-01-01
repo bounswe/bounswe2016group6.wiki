@@ -46,8 +46,7 @@ The system is a Web and Android application that involves creating a learning sp
   * 1.1.1.3.2 Students shall be able to see the results of their quizzes immediately after they complete the quiz.  
   * 1.1.1.3.3 Teachers shall be able to see the results of a quiz he/she gave.  
     * 1.1.1.3.3.1 Teacher shall be able to see the overall success rate of a quiz.  
-      * 1.1.1.3.3.1.1 Results shall be visualized by graphs.  
-      * 1.1.1.3.3.1.2 Teacher shall be able to see success rate of each question in the quiz.  
+      * 1.1.1.3.3.1.1 Teacher shall be able to see success rate of each question in the quiz.  
   * 1.1.1.3.4 Quizzes may contain at most 20 questions.  
   * 1.1.1.3.5 Quizzes should consist of multiple-choice questions.  
 * **1.1.1.4 Teachers shall be able to create glossaries about their topics.**  
@@ -55,13 +54,10 @@ The system is a Web and Android application that involves creating a learning sp
     * 1.1.1.4.1.1 Search shall look all the semantic tags set by the system.  
   * 1.1.1.4.2 Teacher shall set cross-references to other definitions in the glossary or in other glossaries in the system.  
 * **1.1.1.5 Students shall be able to contribute to the discussions under a topic.**  
-  * 1.1.1.5.1 Students may share written materials and/or media.  
-* **1.1.1.6 Teachers shall be able to see the feedback about his/her topics with graphs.**  
-  * 1.1.1.6.1 Feedback shall consist of number of visitors, popularity, rating.  
-* **1.1.1.7 The system shall send notifications whenever a user’s followed teacher creates new content.**  
-* **1.1.1.8 Guest users shall be able to view any topic in the system.
-* **1.1.1.9 The logged in user shall be able to edit his/her posts.
-* **1.1.1.10 The logged in user shall be able to delete his/her posts. 
+  * 1.1.1.5.1 Students may share written materials and/or media.   
+* **1.1.1.6 The system shall send notifications whenever a user’s followed teacher creates new content.**  
+* **1.1.1.7 Guest users shall be able to view any topic in the system.
+* **1.1.1.8 The logged in user shall be able to edit his/her posts.
  
 
 ### 1.1.2 Learning
